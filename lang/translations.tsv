@@ -1,0 +1,935 @@
+# fr	en	es	de	it
+Le lancement en administrateur a été refusé ou annulé	Running as administrator was refused or cancelled	Se rechazó o canceló la ejecución como administrador	Start als Administrator abgelehnt oder abgebrochen	Avvio come amministratore rifiutato o annullato
+Mode administrateur disponible seulement sous Windows	Administrator mode is only available on Windows	El modo administrador solo está disponible en Windows	Administratormodus nur unter Windows verfügbar	Modalità amministratore disponibile solo su Windows
+Détails	Details	Detalles	Details	Dettagli
+Liste	List	Lista	Liste	Elenco
+Vignettes	Thumbnails	Miniaturas	Miniaturen	Miniature
+Nom	Name	Nombre	Name	Nome
+Modifié le	Date modified	Modificado el	Geändert am	Ultima modifica
+Type	Type	Tipo	Typ	Tipo
+Taille	Size	Tamaño	Größe	Dimensione
+Croissant	Ascending	Ascendente	Aufsteigend	Crescente
+Décroissant	Descending	Descendente	Absteigend	Decrescente
+Affichage	View	Vista	Ansicht	Visualizzazione
+Trier par	Sort by	Ordenar por	Sortieren nach	Ordina per
+Grouper par	Group by	Agrupar por	Gruppieren nach	Raggruppa per
+Actualiser	Refresh	Actualizar	Aktualisieren	Aggiorna
+Coller\tCtrl+V	Paste\tCtrl+V	Pegar\tCtrl+V	Einfügen\tStrg+V	Incolla\tCtrl+V
+Annuler la dernière opération\tCtrl+Z	Undo last operation\tCtrl+Z	Deshacer la última operación\tCtrl+Z	Letzten Vorgang rückgängig\tStrg+Z	Annulla l'ultima operazione\tCtrl+Z
+Ajouter les 3 scripts d'exemple	Add the 3 sample scripts	Añadir los 3 scripts de ejemplo	Die 3 Beispielskripte hinzufügen	Aggiungi i 3 script di esempio
+Gérer les scripts…	Manage scripts…	Gestionar scripts…	Skripte verwalten…	Gestisci script…
+Scripts	Scripts	Scripts	Skripte	Script
+Ajouter à l'arborescence	Add to the tree	Añadir al árbol	Zum Baum hinzufügen	Aggiungi all'albero
+Ajouter aux favoris	Add to favorites	Añadir a favoritos	Zu Favoriten hinzufügen	Aggiungi ai preferiti
+Nouveau	New	Nuevo	Neu	Nuovo
+Ouvrir dans un nouvel onglet	Open in a new tab	Abrir en una pestaña nueva	In neuem Tab öffnen	Apri in una nuova scheda
+Copier vers l'autre panneau	Copy to the other pane	Copiar al otro panel	In den anderen Bereich kopieren	Copia nell'altro riquadro
+Déplacer vers l'autre panneau	Move to the other pane	Mover al otro panel	In den anderen Bereich verschieben	Sposta nell'altro riquadro
+Renommer…	Rename…	Cambiar nombre…	Umbenennen…	Rinomina…
+Renommage avancé…	Advanced rename…	Renombrado avanzado…	Erweitertes Umbenennen…	Rinomina avanzata…
+Aucune	None	Ninguna	Keine	Nessuna
+Étiquette	Label	Etiqueta	Etikett	Etichetta
+Note…	Note…	Nota…	Notiz…	Nota…
+Nouvelle collection…	New collection…	Nueva colección…	Neue Sammlung…	Nuova raccolta…
+Ajouter à une collection	Add to a collection	Añadir a una colección	Zu einer Sammlung hinzufügen	Aggiungi a una raccolta
+Ajouter aux scripts	Add to scripts	Añadir a los scripts	Zu Skripten hinzufügen	Aggiungi agli script
+Retirer de la collection	Remove from collection	Quitar de la colección	Aus Sammlung entfernen	Rimuovi dalla raccolta
+Empreintes de fichiers…	File checksums…	Huellas de archivos…	Datei-Prüfsummen…	Impronte dei file…
+Convertir les images…	Convert images…	Convertir imágenes…	Bilder konvertieren…	Converti immagini…
+Modifier les métadonnées	Edit metadata	Editar metadatos	Metadaten bearbeiten	Modifica metadati
+Archiver en ZIP…	Compress to ZIP…	Comprimir en ZIP…	Als ZIP packen…	Comprimi in ZIP…
+Extraire l'archive	Extract archive	Extraer el archivo	Archiv entpacken	Estrai archivio
+Calculer la taille des dossiers	Calculate folder sizes	Calcular tamaño de carpetas	Ordnergrößen berechnen	Calcola dimensioni cartelle
+Suppression sécurisée…	Secure delete…	Borrado seguro…	Sicher löschen…	Eliminazione sicura…
+Depuis une archive ou un serveur, utilisez « Copier vers l'autre panneau »	From an archive or a server, use “Copy to the other pane”	Desde un archivo comprimido o un servidor, use «Copiar al otro panel»	Aus einem Archiv oder Server „In den anderen Bereich kopieren“ verwenden	Da un archivio o un server, usa «Copia nell'altro riquadro»
+coupé(s)	cut	cortado(s)	ausgeschnitten	tagliato/i
+copié(s)	copied	copiado(s)	kopiert	copiato/i
+{} élément(s) {verb} — collez ici ou dans l'Explorateur (Ctrl+V)	{} item(s) {verb} — paste here or in Explorer (Ctrl+V)	{} elemento(s) {verb} — pegue aquí o en el Explorador (Ctrl+V)	{} Element(e) {verb} — hier oder im Explorer einfügen (Strg+V)	{} elemento/i {verb} — incolla qui o in Esplora file (Ctrl+V)
+Le presse-papiers de Windows est occupé	The Windows clipboard is busy	El portapapeles de Windows está ocupado	Die Windows-Zwischenablage ist belegt	Gli appunti di Windows sono occupati
+Aucun fichier à coller	No file to paste	Ningún archivo para pegar	Keine Datei zum Einfügen	Nessun file da incollare
+Dossier introuvable : {text}	Folder not found: {text}	Carpeta no encontrada: {text}	Ordner nicht gefunden: {text}	Cartella non trovata: {text}
+Restaurez d'abord cet élément (clic droit)	Restore this item first (right-click)	Primero restaure este elemento (clic derecho)	Dieses Element zuerst wiederherstellen (Rechtsklick)	Ripristina prima questo elemento (clic destro)
+On ne peut pas copier dans la corbeille	You can't copy into the Recycle Bin	No se puede copiar en la papelera	In den Papierkorb kann nicht kopiert werden	Non si può copiare nel Cestino
+On ne peut qu'ajouter des fichiers du disque à une collection	Only files on disk can be added to a collection	Solo se pueden añadir a una colección archivos del disco	Nur Dateien vom Datenträger können zu einer Sammlung hinzugefügt werden	Si possono aggiungere a una raccolta solo file su disco
+{added} élément(s) ajouté(s) à la collection « {name} »	{added} item(s) added to the collection “{name}”	{added} elemento(s) añadido(s) a la colección «{name}»	{added} Element(e) zur Sammlung „{name}“ hinzugefügt	{added} elemento/i aggiunto/i alla raccolta «{name}»
+Ouvrez d'abord un disque ou un dossier, puis déposez-y les fichiers	Open a drive or a folder first, then drop the files there	Abra primero una unidad o carpeta y suelte allí los archivos	Zuerst ein Laufwerk oder einen Ordner öffnen, dann die Dateien dort ablegen	Apri prima un'unità o una cartella, poi rilascia lì i file
+Avec un téléphone, seule la copie est possible (supprimez ensuite l'original si besoin)	With a phone, only copying is possible (delete the original afterwards if needed)	Con un teléfono solo se puede copiar (borre luego el original si quiere)	Mit einem Telefon ist nur Kopieren möglich (Original ggf. danach löschen)	Con un telefono si può solo copiare (poi elimina l'originale se serve)
+Copiez d'abord sur le disque, puis de là vers la destination	Copy to the disk first, then from there to the destination	Copie primero al disco y desde ahí al destino	Zuerst auf den Datenträger kopieren, dann von dort ans Ziel	Copia prima sul disco, poi da lì alla destinazione
+Les archives 7z et RAR sont en lecture seule	7z and RAR archives are read-only	Los archivos 7z y RAR son de solo lectura	7z- und RAR-Archive sind schreibgeschützt	Gli archivi 7z e RAR sono di sola lettura
+Dans une archive, on ne peut que copier des fichiers du disque	In an archive, you can only copy files from disk	En un archivo comprimido solo se pueden copiar archivos del disco	In ein Archiv können nur Dateien vom Datenträger kopiert werden	In un archivio si possono solo copiare file dal disco
+Depuis une archive, seule la copie est possible	From an archive, only copying is possible	Desde un archivo comprimido solo se puede copiar	Aus einem Archiv ist nur Kopieren möglich	Da un archivio si può solo copiare
+Extrayez d'abord sur le disque	Extract to the disk first	Extraiga primero al disco	Zuerst auf den Datenträger entpacken	Estrai prima sul disco
+Téléchargez d'abord sur le disque	Download to the disk first	Descargue primero al disco	Zuerst auf den Datenträger herunterladen	Scarica prima sul disco
+Sélectionnez d'abord un ou plusieurs éléments	Select one or more items first	Seleccione primero uno o varios elementos	Zuerst ein oder mehrere Elemente auswählen	Seleziona prima uno o più elementi
+Dans la corbeille, utilisez le clic droit (Restaurer, Supprimer, Propriétés…)	In the Recycle Bin, use right-click (Restore, Delete, Properties…)	En la papelera, use el clic derecho (Restaurar, Eliminar, Propiedades…)	Im Papierkorb den Rechtsklick verwenden (Wiederherstellen, Löschen, Eigenschaften…)	Nel Cestino usa il clic destro (Ripristina, Elimina, Proprietà…)
+Ouvrez d'abord un disque ou un dossier	Open a drive or a folder first	Abra primero una unidad o carpeta	Zuerst ein Laufwerk oder einen Ordner öffnen	Apri prima un'unità o una cartella
+Pas possible dans une archive (dans un ZIP : supprimer, renommer, créer un dossier ou coller)	Not possible in an archive (in a ZIP: delete, rename, create a folder or paste)	No es posible en un archivo comprimido (en un ZIP: eliminar, renombrar, crear carpeta o pegar)	In einem Archiv nicht möglich (in ZIP: löschen, umbenennen, Ordner anlegen oder einfügen)	Non possibile in un archivio (in uno ZIP: eliminare, rinominare, creare cartella o incollare)
+Cette commande ne fonctionne pas sur un serveur FTP	This command doesn't work on an FTP server	Este comando no funciona en un servidor FTP	Dieser Befehl funktioniert nicht auf einem FTP-Server	Questo comando non funziona su un server FTP
+Sur un téléphone : copier, coller, renommer, supprimer et créer un dossier	On a phone: copy, paste, rename, delete and create a folder	En un teléfono: copiar, pegar, renombrar, eliminar y crear carpeta	Auf einem Telefon: kopieren, einfügen, umbenennen, löschen, Ordner anlegen	Su un telefono: copia, incolla, rinomina, elimina e crea cartella
+Une collection regroupe des éléments de plusieurs dossiers : cette commande n'y est pas possible	A collection gathers items from several folders: this command isn't possible there	Una colección reúne elementos de varias carpetas: este comando no es posible ahí	Eine Sammlung vereint Elemente aus mehreren Ordnern: dieser Befehl ist dort nicht möglich	Una raccolta riunisce elementi di più cartelle: questo comando non è possibile
+La destination est le même dossier	The destination is the same folder	El destino es la misma carpeta	Das Ziel ist derselbe Ordner	La destinazione è la stessa cartella
+Chemins copiés dans le presse-papiers	Paths copied to the clipboard	Rutas copiadas al portapapeles	Pfade in die Zwischenablage kopiert	Percorsi copiati negli appunti
+Sélectionnez d'abord un élément	Select an item first	Seleccione primero un elemento	Zuerst ein Element auswählen	Seleziona prima un elemento
+Rien à annuler	Nothing to undo	Nada que deshacer	Nichts rückgängig zu machen	Niente da annullare
+Nouveau fichier.txt	New file.txt	Archivo nuevo.txt	Neue Datei.txt	Nuovo file.txt
+Sélectionnez une archive ZIP, 7z ou RAR	Select a ZIP, 7z or RAR archive	Seleccione un archivo ZIP, 7z o RAR	Ein ZIP-, 7z- oder RAR-Archiv auswählen	Seleziona un archivio ZIP, 7z o RAR
+Calcul des tailles de dossiers…	Calculating folder sizes…	Calculando tamaños de carpetas…	Ordnergrößen werden berechnet…	Calcolo dimensioni delle cartelle…
+Sélectionnez d'abord un fichier	Select a file first	Seleccione primero un archivo	Zuerst eine Datei auswählen	Seleziona prima un file
+Aucune image dans ce dossier	No image in this folder	No hay imágenes en esta carpeta	Kein Bild in diesem Ordner	Nessuna immagine in questa cartella
+Tapez d'abord le début d'un nom pour le chercher	Type the beginning of a name first to search for it	Escriba primero el principio de un nombre para buscarlo	Zuerst den Anfang eines Namens eintippen	Digita prima l'inizio di un nome
+Aucun autre nom ne commence par « {wanted} »	No other name starts with “{wanted}”	Ningún otro nombre empieza por «{wanted}»	Kein weiterer Name beginnt mit „{wanted}“	Nessun altro nome inizia con «{wanted}»
+Aucun filtre à remettre	No filter to restore	Ningún filtro que restaurar	Kein Filter wiederherzustellen	Nessun filtro da ripristinare
+Windows ne partage que des fichiers du disque (pas les dossiers)	Windows only shares files on disk (not folders)	Windows solo comparte archivos del disco (no carpetas)	Windows teilt nur Dateien (keine Ordner)	Windows condivide solo file su disco (non cartelle)
+Impossible d'ouvrir une nouvelle fenêtre : {e}	Couldn't open a new window: {e}	No se pudo abrir una ventana nueva: {e}	Neues Fenster konnte nicht geöffnet werden: {e}	Impossibile aprire una nuova finestra: {e}
+Sélectionnez un ou plusieurs fichiers	Select one or more files	Seleccione uno o varios archivos	Eine oder mehrere Dateien auswählen	Seleziona uno o più file
+Sélectionnez une ou plusieurs images	Select one or more images	Seleccione una o varias imágenes	Ein oder mehrere Bilder auswählen	Seleziona una o più immagini
+Modifiez les champs dans le volet des métadonnées, puis cliquez sur Enregistrer	Edit the fields in the metadata pane, then click Save	Modifique los campos en el panel de metadatos y pulse Guardar	Felder im Metadatenbereich ändern, dann auf Speichern klicken	Modifica i campi nel riquadro metadati, poi clicca Salva
+Cette fenêtre est déjà lancée en administrateur	This window is already running as administrator	Esta ventana ya se ejecuta como administrador	Dieses Fenster läuft bereits als Administrator	Questa finestra è già avviata come amministratore
+Ouvrir	Open	Abrir	Öffnen	Apri
+Ouvrir avec le programme par défaut	Open with the default program	Abrir con el programa predeterminado	Mit Standardprogramm öffnen	Apri con il programma predefinito
+Ctrl+Maj+C	Ctrl+Shift+C	Ctrl+Mayús+C	Strg+Umschalt+C	Ctrl+Maiusc+C
+Ctrl+Maj+M	Ctrl+Shift+M	Ctrl+Mayús+M	Strg+Umschalt+M	Ctrl+Maiusc+M
+Copier vers…	Copy to…	Copiar a…	Kopieren nach…	Copia in…
+Copier	Copy	Copiar	Kopieren	Copia
+Ctrl+C	Ctrl+C	Ctrl+C	Strg+C	Ctrl+C
+Couper	Cut	Cortar	Ausschneiden	Taglia
+Ctrl+X	Ctrl+X	Ctrl+X	Strg+X	Ctrl+X
+Copier le chemin	Copy path	Copiar ruta	Pfad kopieren	Copia percorso
+Ctrl+F2	Ctrl+F2	Ctrl+F2	Strg+F2	Ctrl+F2
+Supprimer (corbeille)	Delete (Recycle Bin)	Eliminar (papelera)	Löschen (Papierkorb)	Elimina (Cestino)
+Suppr	Del	Supr	Entf	Canc
+Supprimer définitivement	Delete permanently	Eliminar definitivamente	Endgültig löschen	Elimina definitivamente
+Maj+Suppr	Shift+Del	Mayús+Supr	Umschalt+Entf	Maiusc+Canc
+Ctrl+G	Ctrl+G	Ctrl+G	Strg+G	Ctrl+G
+Modifier les métadonnées…	Edit metadata…	Editar metadatos…	Metadaten bearbeiten…	Modifica metadati…
+Propriétés	Properties	Propiedades	Eigenschaften	Proprietà
+Alt+Entrée	Alt+Enter	Alt+Intro	Alt+Eingabe	Alt+Invio
+Menu Windows…	Windows menu…	Menú de Windows…	Windows-Menü…	Menu di Windows…
+{added} élément(s) ajouté(s) à « {name} »	{added} item(s) added to “{name}”	{added} elemento(s) añadido(s) a «{name}»	{added} Element(e) zu „{name}“ hinzugefügt	{added} elemento/i aggiunto/i a «{name}»
+Supprimer le fichier (corbeille)	Delete file (Recycle Bin)	Eliminar archivo (papelera)	Datei löschen (Papierkorb)	Elimina file (Cestino)
+Coller	Paste	Pegar	Einfügen	Incolla
+Ctrl+V	Ctrl+V	Ctrl+V	Strg+V	Ctrl+V
+Nouveau dossier…	New folder…	Carpeta nueva…	Neuer Ordner…	Nuova cartella…
+Nouveau fichier…	New file…	Archivo nuevo…	Neue Datei…	Nuovo file…
+Propriétés du dossier	Folder properties	Propiedades de la carpeta	Ordnereigenschaften	Proprietà cartella
+Ajouter ce dossier à l'arborescence	Add this folder to the tree	Añadir esta carpeta al árbol	Diesen Ordner zum Baum hinzufügen	Aggiungi questa cartella all'albero
+Fichier	File	Archivo	Datei	File
+Nouvel onglet	New tab	Pestaña nueva	Neuer Tab	Nuova scheda
+Ctrl+T	Ctrl+T	Ctrl+T	Strg+T	Ctrl+T
+Fermer l'onglet	Close tab	Cerrar pestaña	Tab schließen	Chiudi scheda
+Ctrl+W	Ctrl+W	Ctrl+W	Strg+W	Ctrl+W
+Dossier daté	Dated folder	Carpeta con fecha	Ordner mit Datum	Cartella con data
+Quitter	Quit	Salir	Beenden	Esci
+Édition	Edit	Editar	Bearbeiten	Modifica
+Annuler la dernière opération	Undo last operation	Deshacer la última operación	Letzten Vorgang rückgängig machen	Annulla l'ultima operazione
+Ctrl+Z	Ctrl+Z	Ctrl+Z	Strg+Z	Ctrl+Z
+Rétablir	Redo	Rehacer	Wiederholen	Ripeti
+Ctrl+Y	Ctrl+Y	Ctrl+Y	Strg+Y	Ctrl+Y
+Étiquette et note…	Label and note…	Etiqueta y nota…	Etikett und Notiz…	Etichetta e nota…
+Tout sélectionner	Select all	Seleccionar todo	Alles auswählen	Seleziona tutto
+Ctrl+A	Ctrl+A	Ctrl+A	Strg+A	Ctrl+A
+Tout désélectionner	Deselect all	Deseleccionar todo	Auswahl aufheben	Deseleziona tutto
+Inverser la sélection	Invert selection	Invertir selección	Auswahl umkehren	Inverti selezione
+Ctrl+I	Ctrl+I	Ctrl+I	Strg+I	Ctrl+I
+Sélectionner ou filtrer par motif…	Select or filter by pattern…	Seleccionar o filtrar por patrón…	Nach Muster auswählen oder filtern…	Seleziona o filtra per modello…
+Ctrl+S	Ctrl+S	Ctrl+S	Strg+S	Ctrl+S
+Sélectionner le même type	Select same type	Seleccionar el mismo tipo	Gleichen Typ auswählen	Seleziona stesso tipo
+Sélectionner : présents en face	Select: present on the other side	Seleccionar: presentes enfrente	Auswählen: auch gegenüber vorhanden	Seleziona: presenti di fronte
+Sélectionner : absents en face	Select: missing on the other side	Seleccionar: ausentes enfrente	Auswählen: gegenüber fehlend	Seleziona: assenti di fronte
+Sélectionner les dossiers vides	Select empty folders	Seleccionar carpetas vacías	Leere Ordner auswählen	Seleziona cartelle vuote
+Outils	Tools	Herramientas	Extras	Strumenti
+Scripts et extensions…	Scripts and extensions…	Scripts y extensiones…	Skripte und Erweiterungen…	Script ed estensioni…
+Rechercher…	Search…	Buscar…	Suchen…	Cerca…
+Ctrl+F	Ctrl+F	Ctrl+F	Strg+F	Ctrl+F
+Trouver les doublons…	Find duplicates…	Buscar duplicados…	Duplikate suchen…	Trova duplicati…
+Synchroniser les dossiers…	Synchronize folders…	Sincronizar carpetas…	Ordner synchronisieren…	Sincronizza cartelle…
+Comparer les deux panneaux (couleurs)	Compare both panes (colors)	Comparar los dos paneles (colores)	Beide Bereiche vergleichen (Farben)	Confronta i due riquadri (colori)
+Diaporama	Slideshow	Presentación	Diashow	Presentazione
+Imprimer ou enregistrer la liste…	Print or save the list…	Imprimir o guardar la lista…	Liste drucken oder speichern…	Stampa o salva l'elenco…
+Relancer en administrateur	Restart as administrator	Reiniciar como administrador	Als Administrator neu starten	Riavvia come amministratore
+Paramètres	Settings	Ajustes	Einstellungen	Impostazioni
+Afficher les éléments cachés	Show hidden items	Mostrar elementos ocultos	Versteckte Elemente anzeigen	Mostra elementi nascosti
+Tri numérique (2 avant 10)	Numeric sort (2 before 10)	Orden numérico (2 antes que 10)	Numerische Sortierung (2 vor 10)	Ordinamento numerico (2 prima di 10)
+Applications d'ouverture (images, vidéos, sons)…	Apps used to open (images, videos, sounds)…	Aplicaciones para abrir (imágenes, vídeos, sonidos)…	Programme zum Öffnen (Bilder, Videos, Töne)…	App di apertura (immagini, video, audio)…
+Mes boutons…	My buttons…	Mis botones…	Meine Schaltflächen…	I miei pulsanti…
+Couleurs automatiques…	Automatic colors…	Colores automáticos…	Automatische Farben…	Colori automatici…
+Pastilles Git dans les projets	Git badges in projects	Distintivos Git en proyectos	Git-Markierungen in Projekten	Indicatori Git nei progetti
+Orange : modifié, vert : nouveau. Git lit les réglages du projet : activez-le seulement si vous faites confiance aux projets que vous ouvrez.	Orange: modified, green: new. Git reads the project's settings: only enable this if you trust the projects you open.	Naranja: modificado, verde: nuevo. Git lee los ajustes del proyecto: actívelo solo si confía en los proyectos que abre.	Orange: geändert, grün: neu. Git liest die Projekteinstellungen: nur aktivieren, wenn Sie den geöffneten Projekten vertrauen.	Arancione: modificato, verde: nuovo. Git legge le impostazioni del progetto: attivalo solo se ti fidi dei progetti che apri.
+Toujours afficher la taille des dossiers	Always show folder sizes	Mostrar siempre el tamaño de las carpetas	Ordnergrößen immer anzeigen	Mostra sempre le dimensioni delle cartelle
+Retenir l'affichage et le tri de chaque dossier	Remember view and sort for each folder	Recordar vista y orden de cada carpeta	Ansicht und Sortierung je Ordner merken	Ricorda vista e ordine di ogni cartella
+Oublier les affichages retenus	Forget remembered views	Olvidar las vistas guardadas	Gemerkte Ansichten vergessen	Dimentica le viste salvate
+Affichages retenus effacés	Remembered views cleared	Vistas guardadas borradas	Gemerkte Ansichten gelöscht	Viste salvate cancellate
+Utiliser comme explorateur de fichiers par défaut	Use as default file explorer	Usar como explorador de archivos predeterminado	Als Standard-Dateimanager verwenden	Usa come gestore file predefinito
+Un double-clic sur un dossier, un lecteur ou la Corbeille l'ouvre ici, et « Vider la Corbeille » passe par l'application (réglage de votre compte, retirable en décochant)	Double-clicking a folder, a drive or the Recycle Bin opens it here, and “Empty Recycle Bin” goes through this app (a setting of your account, removable by unticking)	Un doble clic en una carpeta, unidad o la papelera la abre aquí, y «Vaciar papelera» pasa por la aplicación (ajuste de su cuenta, se quita desmarcando)	Doppelklick auf Ordner, Laufwerk oder Papierkorb öffnet hier, und „Papierkorb leeren“ läuft über diese App (Kontoeinstellung, durch Abwählen entfernbar)	Il doppio clic su una cartella, un'unità o il Cestino apre qui, e «Svuota Cestino» passa dall'app (impostazione del tuo account, rimovibile deselezionando)
+Les dossiers s'ouvrent maintenant dans cette application	Folders now open in this app	Las carpetas se abren ahora en esta aplicación	Ordner werden jetzt in dieser App geöffnet	Le cartelle ora si aprono in questa app
+Les dossiers s'ouvrent de nouveau dans l'Explorateur	Folders open in Explorer again	Las carpetas se abren de nuevo en el Explorador	Ordner werden wieder im Explorer geöffnet	Le cartelle si aprono di nuovo in Esplora file
+Dossiers en premier	Folders first	Carpetas primero	Ordner zuerst	Prima le cartelle
+Dossiers et fichiers mélangés	Folders and files mixed	Carpetas y archivos mezclados	Ordner und Dateien gemischt	Cartelle e file mescolati
+Fichiers en premier	Files first	Archivos primero	Dateien zuerst	Prima i file
+Arborescence	Folder tree	Árbol de carpetas	Ordnerbaum	Albero cartelle
+Personnaliser l'arborescence	Customize the tree	Personalizar el árbol	Baum anpassen	Personalizza l'albero
+Volet d'aperçu	Preview pane	Panel de vista previa	Vorschaubereich	Riquadro anteprima
+Volet des métadonnées	Metadata pane	Panel de metadatos	Metadatenbereich	Riquadro metadati
+Confirmer les glisser-déposer	Confirm drag and drop	Confirmar arrastrar y soltar	Ziehen und Ablegen bestätigen	Conferma trascinamento
+Ouverture des archives	Opening archives	Apertura de archivos comprimidos	Öffnen von Archiven	Apertura archivi
+Me demander à chaque fois	Ask me every time	Preguntar siempre	Jedes Mal fragen	Chiedi ogni volta
+Toujours dans cette application	Always in this app	Siempre en esta aplicación	Immer in dieser App	Sempre in questa app
+Toujours avec l'app par défaut	Always with the default app	Siempre con la app predeterminada	Immer mit der Standard-App	Sempre con l'app predefinita
+Thème	Theme	Tema	Design	Tema
+Celui de Windows	Same as Windows	El de Windows	Wie Windows	Come Windows
+Clair	Light	Claro	Hell	Chiaro
+Sombre	Dark	Oscuro	Dunkel	Scuro
+Colonnes	Columns	Columnas	Spalten	Colonne
+Rétablir les colonnes	Reset columns	Restablecer columnas	Spalten zurücksetzen	Ripristina colonne
+Dispositions	Layouts	Disposiciones	Layouts	Disposizioni
+Enregistrer la disposition actuelle…	Save current layout…	Guardar la disposición actual…	Aktuelles Layout speichern…	Salva la disposizione attuale…
+Gérer…	Manage…	Gestionar…	Verwalten…	Gestisci…
+Groupes d'onglets	Tab groups	Grupos de pestañas	Tabgruppen	Gruppi di schede
+Enregistrer les onglets du panneau actif…	Save the tabs of the active pane…	Guardar las pestañas del panel activo…	Tabs des aktiven Bereichs speichern…	Salva le schede del riquadro attivo…
+Remplacer les onglets	Replace tabs	Reemplazar pestañas	Tabs ersetzen	Sostituisci schede
+Ajouter aux onglets	Add to tabs	Añadir a las pestañas	Zu Tabs hinzufügen	Aggiungi alle schede
+Collections de fichiers…	File collections…	Colecciones de archivos…	Dateisammlungen…	Raccolte di file…
+Personnaliser la barre d'outils…	Customize the toolbar…	Personalizar la barra de herramientas…	Symbolleiste anpassen…	Personalizza la barra degli strumenti…
+Raccourcis clavier…	Keyboard shortcuts…	Atajos de teclado…	Tastenkürzel…	Scorciatoie da tastiera…
+Échanger les panneaux	Swap panes	Intercambiar paneles	Bereiche tauschen	Scambia riquadri
+Ctrl+U	Ctrl+U	Ctrl+U	Strg+U	Ctrl+U
+Même dossier dans l'autre panneau	Same folder in the other pane	Misma carpeta en el otro panel	Gleicher Ordner im anderen Bereich	Stessa cartella nell'altro riquadro
+Rechercher dans {}	Search in {}	Buscar en {}	Suchen in {}	Cerca in {}
+Volet des métadonnées (F9)	Metadata pane (F9)	Panel de metadatos (F9)	Metadatenbereich (F9)	Riquadro metadati (F9)
+Volet d'aperçu (F8)	Preview pane (F8)	Panel de vista previa (F8)	Vorschaubereich (F8)	Riquadro anteprima (F8)
+Deux panneaux côte à côte	Two panes side by side	Dos paneles lado a lado	Zwei Bereiche nebeneinander	Due riquadri affiancati
+Deux panneaux l'un sur l'autre	Two panes stacked	Dos paneles uno sobre otro	Zwei Bereiche übereinander	Due riquadri sovrapposti
+Un seul panneau	Single pane	Un solo panel	Ein Bereich	Un solo riquadro
+Vue à plat (fichiers de tous les sous-dossiers)	Flat view (files from all subfolders)	Vista plana (archivos de todas las subcarpetas)	Flache Ansicht (Dateien aller Unterordner)	Vista piatta (file di tutte le sottocartelle)
+Dossiers	Folders	Carpetas	Ordner	Cartelle
+Zoom arrière (Ctrl+-)	Zoom out (Ctrl+-)	Alejar (Ctrl+-)	Verkleinern (Strg+-)	Riduci (Ctrl+-)
+Zoom de l'affichage : cliquer pour revenir à 100 % (Ctrl+0)	View zoom: click to return to 100% (Ctrl+0)	Zoom de la vista: clic para volver al 100 % (Ctrl+0)	Zoom: Klick für 100 % (Strg+0)	Zoom: clic per tornare al 100% (Ctrl+0)
+Zoom avant (Ctrl+=)	Zoom in (Ctrl+=)	Acercar (Ctrl+=)	Vergrößern (Strg+=)	Ingrandisci (Ctrl+=)
+Éléments cachés	Hidden items	Elementos ocultos	Versteckte Elemente	Elementi nascosti
+Taille des dossiers	Folder sizes	Tamaño de carpetas	Ordnergrößen	Dimensioni cartelle
+Vue à plat	Flat view	Vista plana	Flache Ansicht	Vista piatta
+Aide	Help	Ayuda	Hilfe	Aiuto
+Dossier	Folder	Carpeta	Ordner	Cartella
+Collection de fichiers	File collection	Colección de archivos	Dateisammlung	Raccolta di file
+Trier	Sort	Ordenar	Sortieren	Ordina
+Afficher	View	Ver	Anzeigen	Visualizza
+Barre de Favoris.	Favorites bar.	Barra de favoritos.	Favoritenleiste.	Barra dei preferiti.
+Déposer des dossiers ici pour les ajouter aux Favoris.	Drop folders here to add them to Favorites.	Suelte carpetas aquí para añadirlas a Favoritos.	Ordner hier ablegen, um sie zu den Favoriten hinzuzufügen.	Rilascia qui le cartelle per aggiungerle ai Preferiti.
+Retirer des favoris	Remove from favorites	Quitar de favoritos	Aus Favoriten entfernen	Rimuovi dai preferiti
+Accès rapide	Quick access	Acceso rápido	Schnellzugriff	Accesso rapido
+Accueil	Home	Inicio	Start	Home
+Bureau	Desktop	Escritorio	Desktop	Desktop
+Documents	Documents	Documentos	Dokumente	Documenti
+Téléchargements	Downloads	Descargas	Downloads	Download
+Ajouter aux Favoris	Add to Favorites	Añadir a Favoritos	Zu Favoriten hinzufügen	Aggiungi ai Preferiti
+Rien à rétablir	Nothing to redo	Nada que rehacer	Nichts zu wiederholen	Niente da ripetere
+Renommage rétabli	Rename redone	Cambio de nombre rehecho	Umbenennung wiederholt	Rinomina ripetuta
+Vignettes actualisées	Thumbnails refreshed	Miniaturas actualizadas	Miniaturen aktualisiert	Miniature aggiornate
+{} élément(s)  (Maj : déplacer)	{} item(s)  (Shift: move)	{} elemento(s)  (Mayús: mover)	{} Element(e)  (Umschalt: verschieben)	{} elemento/i  (Maiusc: sposta)
+Une opération est en cours : fermez à nouveau pour l'interrompre et quitter	An operation is running: close again to stop it and quit	Hay una operación en curso: cierre otra vez para interrumpirla y salir	Ein Vorgang läuft: erneut schließen, um ihn abzubrechen und zu beenden	Operazione in corso: chiudi di nuovo per interromperla e uscire
+Clic droit : personnaliser l'arborescence	Right-click: customize the tree	Clic derecho: personalizar el árbol	Rechtsklick: Baum anpassen	Clic destro: personalizza l'albero
+Windows ne sait pas lire cette archive : {}	Windows can't read this archive: {}	Windows no puede leer este archivo: {}	Windows kann dieses Archiv nicht lesen: {}	Windows non riesce a leggere questo archivio: {}
+Archive illisible : {e}	Unreadable archive: {e}	Archivo ilegible: {e}	Archiv nicht lesbar: {e}	Archivio illeggibile: {e}
+Impossible de lire la corbeille : {e}	Couldn't read the Recycle Bin: {e}	No se pudo leer la papelera: {e}	Papierkorb konnte nicht gelesen werden: {e}	Impossibile leggere il Cestino: {e}
+Fichier plus gros que (Mo)	File bigger than (MB)	Archivo mayor que (MB)	Datei größer als (MB)	File più grande di (MB)
+Fichier moins gros que (Mo)	File smaller than (MB)	Archivo menor que (MB)	Datei kleiner als (MB)	File più piccolo di (MB)
+Extension	Extension	Extensión	Dateiendung	Estensione
+Le nom contient	Name contains	El nombre contiene	Name enthält	Il nome contiene
+Modifié depuis moins de (jours)	Modified less than (days) ago	Modificado hace menos de (días)	Geändert vor weniger als (Tagen)	Modificato da meno di (giorni)
+Pas modifié depuis (jours)	Not modified for (days)	Sin modificar desde hace (días)	Nicht geändert seit (Tagen)	Non modificato da (giorni)
+Couleurs automatiques	Automatic colors	Colores automáticos	Automatische Farben	Colori automatici
+Le nom prend la couleur de la première règle qui correspond.	The name takes the color of the first matching rule.	El nombre toma el color de la primera regla que coincida.	Der Name erhält die Farbe der ersten passenden Regel.	Il nome prende il colore della prima regola corrispondente.
+Retirer	Remove	Quitar	Entfernen	Rimuovi
+Aucune règle pour l'instant.	No rule yet.	Aún no hay reglas.	Noch keine Regel.	Ancora nessuna regola.
+Ajouter la règle	Add rule	Añadir regla	Regel hinzufügen	Aggiungi regola
+Fermer	Close	Cerrar	Schließen	Chiudi
+Précédent	Back	Atrás	Zurück	Indietro
+Suivant	Forward	Adelante	Vorwärts	Avanti
+Dossier parent	Parent folder	Carpeta superior	Übergeordneter Ordner	Cartella superiore
+Parent	Up	Subir	Hoch	Su
+Dossier personnel	Home folder	Carpeta personal	Persönlicher Ordner	Cartella personale
+Onglet	Tab	Pestaña	Tab	Scheda
+Fermer onglet	Close tab	Cerrar pestaña	Tab schließen	Chiudi scheda
+Déplacer	Move	Mover	Verschieben	Sposta
+Copier vers	Copy to	Copiar a	Kopieren nach	Copia in
+Chemin	Path	Ruta	Pfad	Percorso
+Supprimer	Delete	Eliminar	Löschen	Elimina
+Suppr. définitive	Perm. delete	Borrar def.	Endg. löschen	Elim. definitiva
+Effacer	Erase	Borrar	Vernichten	Cancella
+Renommer	Rename	Cambiar nombre	Umbenennen	Rinomina
+Renommage avancé	Advanced rename	Renombrado avanzado	Erweitertes Umbenennen	Rinomina avanzata
+Renommage	Renaming	Renombrado	Umbenennung	Rinomina
+Annuler	Cancel	Cancelar	Abbrechen	Annulla
+Nouveau dossier	New folder	Carpeta nueva	Neuer Ordner	Nuova cartella
+Nouveau fichier	New file	Archivo nuevo	Neue Datei	Nuovo file
+Archiver en ZIP	Compress to ZIP	Comprimir en ZIP	Als ZIP packen	Comprimi in ZIP
+Archiver	Compress	Comprimir	Packen	Comprimi
+Extraire	Extract	Extraer	Entpacken	Estrai
+Tailles	Sizes	Tamaños	Größen	Dimensioni
+Tout	All	Todo	Alle	Tutto
+Rien	None	Nada	Nichts	Niente
+Inverser	Invert	Invertir	Umkehren	Inverti
+Sélectionner par motif	Select by pattern	Seleccionar por patrón	Nach Muster auswählen	Seleziona per modello
+Motif	Pattern	Patrón	Muster	Modello
+Cachés	Hidden	Ocultos	Versteckte	Nascosti
+Aperçu	Preview	Vista previa	Vorschau	Anteprima
+Métadonnées	Metadata	Metadatos	Metadaten	Metadati
+Échanger	Swap	Intercambiar	Tauschen	Scambia
+Même dossier	Same folder	Misma carpeta	Gleicher Ordner	Stessa cartella
+Rechercher	Search	Buscar	Suchen	Cerca
+Trouver les doublons	Find duplicates	Buscar duplicados	Duplikate suchen	Trova duplicati
+Doublons	Duplicates	Duplicados	Duplikate	Duplicati
+Synchroniser les dossiers	Synchronize folders	Sincronizar carpetas	Ordner synchronisieren	Sincronizza cartelle
+Synchroniser	Synchronize	Sincronizar	Synchronisieren	Sincronizza
+Empreintes	Checksums	Huellas	Prüfsummen	Impronte
+Ctrl+Maj+H	Ctrl+Shift+H	Ctrl+Mayús+H	Strg+Umschalt+H	Ctrl+Maiusc+H
+Convertir	Convert	Convertir	Konvertieren	Converti
+Imprimer	Print	Imprimir	Drucken	Stampa
+Ctrl+P	Ctrl+P	Ctrl+P	Strg+P	Ctrl+P
+Collection	Collection	Colección	Sammlung	Raccolta
+Favoris	Favorites	Favoritos	Favoriten	Preferiti
+Répéter la dernière recherche rapide	Repeat last quick search	Repetir la última búsqueda rápida	Letzte Schnellsuche wiederholen	Ripeti l'ultima ricerca rapida
+Maj+F3	Shift+F3	Mayús+F3	Umschalt+F3	Maiusc+F3
+Restaurer le filtre	Restore filter	Restaurar filtro	Filter wiederherstellen	Ripristina filtro
+Filtre	Filter	Filtro	Filter	Filtro
+Ctrl+Maj+8	Ctrl+Shift+8	Ctrl+Mayús+8	Strg+Umschalt+8	Ctrl+Maiusc+8
+Gestionnaire de tâches	Task manager	Administrador de tareas	Aufgabenverwaltung	Gestione attività
+Tâches	Tasks	Tareas	Aufgaben	Attività
+Ctrl+Maj+F1	Ctrl+Shift+F1	Ctrl+Mayús+F1	Strg+Umschalt+F1	Ctrl+Maiusc+F1
+Nouvelle fenêtre (Win+Maj+E partout dans Windows)	New window (Win+Shift+E anywhere in Windows)	Ventana nueva (Win+Mayús+E en todo Windows)	Neues Fenster (Win+Umschalt+E überall in Windows)	Nuova finestra (Win+Maiusc+E ovunque in Windows)
+Nouvelle fenêtre	New window	Ventana nueva	Neues Fenster	Nuova finestra
+Ctrl+N	Ctrl+N	Ctrl+N	Strg+N	Ctrl+N
+Partager…	Share…	Compartir…	Teilen…	Condividi…
+Partager	Share	Compartir	Teilen	Condividi
+Rétablir (refaire ce qui a été annulé)	Redo (apply again what was undone)	Rehacer (repetir lo deshecho)	Wiederholen (Rückgängiges erneut ausführen)	Ripeti (rifai ciò che è stato annullato)
+Menu « Nouveau »	“New” menu	Menú «Nuevo»	Menü „Neu“	Menu «Nuovo»
+Menu « Trier »	“Sort” menu	Menú «Ordenar»	Menü „Sortieren“	Menu «Ordina»
+Menu « Afficher »	“View” menu	Menú «Ver»	Menü „Anzeigen“	Menu «Visualizza»
+Menu « ••• » (autres commandes)	“•••” menu (more commands)	Menú «•••» (más comandos)	Menü „•••“ (weitere Befehle)	Menu «•••» (altri comandi)
+Bouton « Détails » (volet des métadonnées)	“Details” button (metadata pane)	Botón «Detalles» (panel de metadatos)	Schaltfläche „Details“ (Metadatenbereich)	Pulsante «Dettagli» (riquadro metadati)
+Zoom de l'affichage (− / +)	View zoom (− / +)	Zoom de la vista (− / +)	Zoom (− / +)	Zoom (− / +)
+Espace : pousse la suite à droite	Space: pushes the rest to the right	Espacio: empuja el resto a la derecha	Abstand: schiebt den Rest nach rechts	Spazio: spinge il resto a destra
+Retour arrière	Backspace	Retroceso	Rücktaste	Backspace
+Entrée	Enter	Intro	Eingabe	Invio
+Échap	Esc	Échap	Échap	Échap
+Inser	Ins	Insert	Einfg	Ins
+Début	Home	Inicio	Pos1	Home
+Fin	End	Fin	Ende	Fine
+Pg. préc.	PgUp	Re Pág	Bild auf	Pag su
+Pg. suiv.	PgDn	Av Pág	Bild ab	Pag giù
+Espace	Space	Espacio	Leertaste	Spazio
+Ctrl	Ctrl	Ctrl	Strg	Ctrl
+Maj	Shift	Mayús	Umschalt	Maiusc
+Comparaison :	Comparison:	Comparación:	Vergleich:	Confronto:
+■ seulement de ce côté	■ only on this side	■ solo en este lado	■ nur auf dieser Seite	■ solo da questo lato
+■ plus récent	■ newer	■ más reciente	■ neuer	■ più recente
+■ plus ancien	■ older	■ más antiguo	■ älter	■ più vecchio
+■ taille différente	■ different size	■ tamaño distinto	■ andere Größe	■ dimensione diversa
+(sans couleur : identique)	(no color: identical)	(sin color: idéntico)	(ohne Farbe: identisch)	(senza colore: identico)
+Arrêter la comparaison	Stop comparing	Detener comparación	Vergleich beenden	Termina confronto
+Sélectionnez d'abord un ou plusieurs fichiers	Select one or more files first	Seleccione primero uno o varios archivos	Zuerst eine oder mehrere Dateien auswählen	Seleziona prima uno o più file
+Les boutons sur mesure fonctionnent sur les dossiers du disque	Custom buttons work on folders on disk	Los botones personalizados funcionan en carpetas del disco	Eigene Schaltflächen funktionieren in Ordnern auf dem Datenträger	I pulsanti personalizzati funzionano nelle cartelle su disco
+Choisissez un programme (.exe), pas un script .bat ou .cmd	Choose a program (.exe), not a .bat or .cmd script	Elija un programa (.exe), no un script .bat o .cmd	Ein Programm (.exe) wählen, kein .bat- oder .cmd-Skript	Scegli un programma (.exe), non uno script .bat o .cmd
+Impossible de lancer « {} » : {e}	Couldn't launch “{}”: {e}	No se pudo iniciar «{}»: {e}	„{}“ konnte nicht gestartet werden: {e}	Impossibile avviare «{}»: {e}
+Mes boutons	My buttons	Mis botones	Meine Schaltflächen	I miei pulsanti
+Un bouton lance le programme choisi sur les fichiers sélectionnés.	A button runs the chosen program on the selected files.	Un botón ejecuta el programa elegido sobre los archivos seleccionados.	Eine Schaltfläche startet das gewählte Programm mit den ausgewählten Dateien.	Un pulsante avvia il programma scelto sui file selezionati.
+Aucun bouton pour l'instant.	No button yet.	Aún no hay botones.	Noch keine Schaltfläche.	Ancora nessun pulsante.
+Nom du bouton	Button name	Nombre del botón	Name der Schaltfläche	Nome del pulsante
+Ouvrir dans le bloc-notes	Open in Notepad	Abrir en el Bloc de notas	Im Editor öffnen	Apri nel Blocco note
+Programme	Program	Programa	Programm	Programma
+Paramètres (facultatif)	Parameters (optional)	Parámetros (opcional)	Parameter (optional)	Parametri (facoltativo)
+{fichier} : le fichier sélectionné · {fichiers} : tous · {dossier} : le dossier affiché. Vide : les fichiers sélectionnés.	{fichier}: the selected file · {fichiers}: all · {dossier}: the shown folder. Empty: the selected files.	{fichier}: el archivo seleccionado · {fichiers}: todos · {dossier}: la carpeta mostrada. Vacío: los archivos seleccionados.	{fichier}: die ausgewählte Datei · {fichiers}: alle · {dossier}: der angezeigte Ordner. Leer: die ausgewählten Dateien.	{fichier}: il file selezionato · {fichiers}: tutti · {dossier}: la cartella mostrata. Vuoto: i file selezionati.
+Ajouter le bouton	Add button	Añadir botón	Schaltfläche hinzufügen	Aggiungi pulsante
+Ouvrir dans OpenPane	Open in OpenPane	Abrir en OpenPane	In OpenPane öffnen	Apri in OpenPane
+Windows a refusé la modification du réglage	Windows refused to change the setting	Windows rechazó el cambio del ajuste	Windows hat die Änderung abgelehnt	Windows ha rifiutato la modifica
+Disponible seulement sous Windows	Only available on Windows	Solo disponible en Windows	Nur unter Windows verfügbar	Disponibile solo su Windows
+Deux fichiers recevraient le même nom : {}	Two files would get the same name: {}	Dos archivos recibirían el mismo nombre: {}	Zwei Dateien bekämen denselben Namen: {}	Due file avrebbero lo stesso nome: {}
+Introuvable : {}	Not found: {}	No encontrado: {}	Nicht gefunden: {}	Non trovato: {}
+Ce nom existe déjà : {}	This name already exists: {}	Este nombre ya existe: {}	Dieser Name existiert bereits: {}	Questo nome esiste già: {}
+ce nom existe déjà	this name already exists	este nombre ya existe	dieser Name existiert bereits	questo nome esiste già
+… et {} autre(s)	… and {} more	… y {} más	… und {} weitere	… e altri {}
+Renommage avancé — {} élément(s)	Advanced rename — {} item(s)	Renombrado avanzado — {} elemento(s)	Erweitertes Umbenennen — {} Element(e)	Rinomina avanzata — {} elemento/i
+Jokers (* ?)	Wildcards (* ?)	Comodines (* ?)	Platzhalter (* ?)	Caratteri jolly (* ?)
+Rechercher / remplacer	Find / replace	Buscar / reemplazar	Suchen / ersetzen	Trova / sostituisci
+Expression régulière	Regular expression	Expresión regular	Regulärer Ausdruck	Espressione regolare
+Ancien nom	Old name	Nombre anterior	Alter Name	Nome precedente
+Nouveau nom	New name	Nombre nuevo	Neuer Name	Nuovo nome
+Casse	Case	Mayúsculas	Schreibweise	Maiuscole
+Ignorer l'extension	Ignore extension	Ignorar extensión	Dateiendung ignorieren	Ignora estensione
+Respecter la casse	Match case	Distinguir mayúsculas	Groß-/Kleinschreibung beachten	Maiuscole/minuscole
+Numéroter à partir de	Number starting at	Numerar desde	Nummerieren ab	Numera a partire da
+« # » place le numéro, sinon il est ajouté à la fin	“#” places the number, otherwise it is added at the end	«#» coloca el número; si no, se añade al final	„#“ setzt die Nummer, sonst wird sie angehängt	«#» posiziona il numero, altrimenti va in fondo
+{n}  (nom déjà pris)	{n}  (name already taken)	{n}  (nombre ya usado)	{n}  (Name bereits vergeben)	{n}  (nome già usato)
+Renommer {changed} élément(s)	Rename {changed} item(s)	Renombrar {changed} elemento(s)	{changed} Element(e) umbenennen	Rinomina {changed} elemento/i
+{} élément(s) renommé(s)	{} item(s) renamed	{} elemento(s) renombrado(s)	{} Element(e) umbenannt	{} elemento/i rinominato/i
+Créer	Create	Crear	Erstellen	Crea
+Créez le fichier sur le disque puis copiez-le sur le téléphone	Create the file on disk, then copy it to the phone	Cree el archivo en el disco y cópielo al teléfono	Datei auf dem Datenträger erstellen und aufs Telefon kopieren	Crea il file sul disco e copialo sul telefono
+Créez le fichier sur le disque puis copiez-le sur le serveur	Create the file on disk, then copy it to the server	Cree el archivo en el disco y cópielo al servidor	Datei auf dem Datenträger erstellen und auf den Server kopieren	Crea il file sul disco e copialo sul server
+Création impossible : {e}	Couldn't create: {e}	No se pudo crear: {e}	Erstellen nicht möglich: {e}	Impossibile creare: {e}
+Supprimer dans l'archive ?	Delete inside the archive?	¿Eliminar dentro del archivo?	Im Archiv löschen?	Eliminare nell'archivio?
+Il n'y a pas de corbeille dans une archive : action irréversible.	There is no Recycle Bin in an archive: this can't be undone.	No hay papelera en un archivo comprimido: acción irreversible.	In einem Archiv gibt es keinen Papierkorb: nicht umkehrbar.	In un archivio non c'è il Cestino: azione irreversibile.
+Afficher la taille des dossiers ?	Show folder sizes?	¿Mostrar el tamaño de las carpetas?	Ordnergrößen anzeigen?	Mostrare le dimensioni delle cartelle?
+Cette option consomme des ressources : pour connaître la taille d'un dossier, il faut parcourir tout son contenu.	This option uses resources: to know a folder's size, all of its content has to be scanned.	Esta opción consume recursos: para saber el tamaño de una carpeta hay que recorrer todo su contenido.	Diese Option kostet Leistung: Für die Größe eines Ordners muss sein gesamter Inhalt durchsucht werden.	Questa opzione consuma risorse: per conoscere la dimensione di una cartella va letto tutto il contenuto.
+Le disque et le processeur travaillent davantage, surtout dans les gros dossiers (disque C:, jeux) ou sur un disque dur.	The disk and processor work harder, especially in large folders (drive C:, games) or on a hard disk.	El disco y el procesador trabajan más, sobre todo en carpetas grandes (disco C:, juegos) o en un disco duro.	Datenträger und Prozessor arbeiten mehr, vor allem in großen Ordnern (Laufwerk C:, Spiele) oder auf einer Festplatte.	Disco e processore lavorano di più, soprattutto nelle cartelle grandi (disco C:, giochi) o su un disco rigido.
+Vous pouvez la décocher à tout moment.	You can turn it off at any time.	Puede desactivarla en cualquier momento.	Sie können sie jederzeit ausschalten.	Puoi disattivarla in qualsiasi momento.
+Activer	Enable	Activar	Aktivieren	Attiva
+Vider la corbeille ?	Empty the Recycle Bin?	¿Vaciar la papelera?	Papierkorb leeren?	Svuotare il Cestino?
+Tout son contenu sera supprimé définitivement.	All of its content will be permanently deleted.	Todo su contenido se eliminará definitivamente.	Der gesamte Inhalt wird endgültig gelöscht.	Tutto il contenuto sarà eliminato definitivamente.
+Vider la corbeille	Empty Recycle Bin	Vaciar papelera	Papierkorb leeren	Svuota Cestino
+Supprimer sur le téléphone ?	Delete on the phone?	¿Eliminar en el teléfono?	Auf dem Telefon löschen?	Eliminare sul telefono?
+Il n'y a pas de corbeille sur un téléphone : action irréversible.	There is no Recycle Bin on a phone: this can't be undone.	No hay papelera en un teléfono: acción irreversible.	Auf einem Telefon gibt es keinen Papierkorb: nicht umkehrbar.	Sul telefono non c'è il Cestino: azione irreversibile.
+Supprimer définitivement ?	Delete permanently?	¿Eliminar definitivamente?	Endgültig löschen?	Eliminare definitivamente?
+Envoyer à la corbeille ?	Move to the Recycle Bin?	¿Enviar a la papelera?	In den Papierkorb verschieben?	Spostare nel Cestino?
+Cette action est irréversible.	This can't be undone.	Esta acción es irreversible.	Dies kann nicht rückgängig gemacht werden.	Questa azione è irreversibile.
+Déposer les fichiers	Drop files	Soltar archivos	Dateien ablegen	Rilascia file
+{} élément(s) vers {}	{} item(s) to {}	{} elemento(s) a {}	{} Element(e) nach {}	{} elemento/i in {}
+Ne plus afficher (réactivable dans Paramètres)	Don't show again (can be re-enabled in Settings)	No volver a mostrar (se reactiva en Ajustes)	Nicht mehr anzeigen (in den Einstellungen reaktivierbar)	Non mostrare più (riattivabile nelle Impostazioni)
+Continuer	Continue	Continuar	Weiter	Continua
+Déplacer vers	Move to	Mover a	Verschieben nach	Sposta in
+Indiquez un dossier existant	Enter an existing folder	Indique una carpeta existente	Einen vorhandenen Ordner angeben	Indica una cartella esistente
+Créer une archive	Create an archive	Crear un archivo comprimido	Archiv erstellen	Crea un archivio
+{} élément(s), archive créée dans {}	{} item(s), archive created in {}	{} elemento(s), archivo creado en {}	{} Element(e), Archiv wird erstellt in {}	{} elemento/i, archivio creato in {}
+ZIP (lisible partout)	ZIP (readable everywhere)	ZIP (se abre en todas partes)	ZIP (überall lesbar)	ZIP (leggibile ovunque)
+7z (plus petit, plus lent)	7z (smaller, slower)	7z (más pequeño, más lento)	7z (kleiner, langsamer)	7z (più piccolo, più lento)
+Ce fichier existe déjà	This file already exists	Este archivo ya existe	Diese Datei existiert bereits	Questo file esiste già
+Sélectionner ou filtrer	Select or filter	Seleccionar o filtrar	Auswählen oder filtern	Seleziona o filtra
+Exemples : *.txt   rapport*   jpg png gif	Examples: *.txt   report*   jpg png gif	Ejemplos: *.txt   informe*   jpg png gif	Beispiele: *.txt   bericht*   jpg png gif	Esempi: *.txt   report*   jpg png gif
+Sélectionner	Select	Seleccionar	Auswählen	Seleziona
+N'afficher que ceux-là	Show only these	Mostrar solo estos	Nur diese anzeigen	Mostra solo questi
+Appliquer	Apply	Aplicar	Anwenden	Applica
+caché	hidden	oculto	versteckt	nascosto
+système	system	sistema	System	sistema
+lecture seule	read-only	solo lectura	schreibgeschützt	sola lettura
+Emplacement	Location	Ubicación	Speicherort	Posizione
+Modifié	Modified	Modificado	Geändert	Modificato
+Attributs	Attributes	Atributos	Attribute	Attributi
+{} éléments sélectionnés	{} items selected	{} elementos seleccionados	{} Elemente ausgewählt	{} elementi selezionati
+Taille : {} ({} octets) — {files} fichier(s), {dirs} dossier(s)	Size: {} ({} bytes) — {files} file(s), {dirs} folder(s)	Tamaño: {} ({} bytes) — {files} archivo(s), {dirs} carpeta(s)	Größe: {} ({} Bytes) — {files} Datei(en), {dirs} Ordner	Dimensione: {} ({} byte) — {files} file, {dirs} cartella/e
+Calcul de la taille…	Calculating size…	Calculando el tamaño…	Größe wird berechnet…	Calcolo dimensione…
+Ajouter un site FTP	Add an FTP site	Añadir un sitio FTP	FTP-Seite hinzufügen	Aggiungi un sito FTP
+Le mot de passe sera demandé à la connexion, sans être enregistré.	The password will be asked when connecting, and is not saved.	La contraseña se pedirá al conectar y no se guarda.	Das Passwort wird beim Verbinden abgefragt und nicht gespeichert.	La password sarà chiesta alla connessione e non viene salvata.
+Ajouter	Add	Añadir	Hinzufügen	Aggiungi
+Connexion au serveur réseau	Connect to network server	Conexión al servidor de red	Mit Netzwerkserver verbinden	Connessione al server di rete
+Windows utilise déjà les identifiants enregistrés. Saisissez-les ici s'ils manquent : ils sont gardés dans le gestionnaire d'identifiants de Windows.	Windows already uses saved credentials. Enter them here if missing: they are kept in the Windows Credential Manager.	Windows ya usa las credenciales guardadas. Introdúzcalas aquí si faltan: se guardan en el Administrador de credenciales de Windows.	Windows nutzt bereits gespeicherte Anmeldedaten. Falls sie fehlen, hier eingeben: Sie werden in der Windows-Anmeldeinformationsverwaltung gespeichert.	Windows usa già le credenziali salvate. Inseriscile qui se mancano: sono conservate in Gestione credenziali di Windows.
+Utilisateur	User	Usuario	Benutzer	Utente
+Mot de passe	Password	Contraseña	Passwort	Password
+Se connecter	Connect	Conectar	Verbinden	Connetti
+Connexion au serveur	Connect to server	Conexión al servidor	Mit Server verbinden	Connessione al server
+Connexion non chiffrée (utilisez ftps:// si le serveur le permet).	Unencrypted connection (use ftps:// if the server allows it).	Conexión sin cifrar (use ftps:// si el servidor lo permite).	Unverschlüsselte Verbindung (ftps:// verwenden, falls möglich).	Connessione non cifrata (usa ftps:// se il server lo permette).
+Supprimer sur le serveur ?	Delete on the server?	¿Eliminar en el servidor?	Auf dem Server löschen?	Eliminare sul server?
+Il n'y a pas de corbeille sur un serveur : action irréversible.	There is no Recycle Bin on a server: this can't be undone.	No hay papelera en un servidor: acción irreversible.	Auf einem Server gibt es keinen Papierkorb: nicht umkehrbar.	Sul server non c'è il Cestino: azione irreversibile.
+Annuler ?	Undo?	¿Deshacer?	Rückgängig machen?	Annullare?
+Annuler {what}.	Undo {what}.	Deshacer {what}.	Rückgängig machen: {what}.	Annulla {what}.
+Annuler l'opération	Undo the operation	Deshacer la operación	Vorgang rückgängig machen	Annulla l'operazione
+Ouvrir cette archive	Open this archive	Abrir este archivo	Dieses Archiv öffnen	Apri questo archivio
+Avec quoi voulez-vous l'ouvrir ?	What do you want to open it with?	¿Con qué quiere abrirlo?	Womit möchten Sie es öffnen?	Con cosa vuoi aprirlo?
+Toujours faire ce choix (modifiable dans Paramètres)	Always do this (can be changed in Settings)	Hacer siempre esto (modificable en Ajustes)	Immer so (in den Einstellungen änderbar)	Fai sempre così (modificabile nelle Impostazioni)
+Dans cette application	In this app	En esta aplicación	In dieser App	In questa app
+Avec l'app par défaut	With the default app	Con la app predeterminada	Mit der Standard-App	Con l'app predefinita
+En cours	Running	En curso	Läuft	In corso
+Interrompre	Stop	Interrumpir	Abbrechen	Interrompi
+Aucune tâche en cours.	No task running.	Ninguna tarea en curso.	Keine laufende Aufgabe.	Nessuna attività in corso.
+En attente	Waiting	En espera	Wartend	In attesa
+{} opération(s) peuvent être annulées (Ctrl+Z).	{} operation(s) can be undone (Ctrl+Z).	{} operación(es) se pueden deshacer (Ctrl+Z).	{} Vorgang/Vorgänge rückgängig machbar (Strg+Z).	{} operazione/i annullabile/i (Ctrl+Z).
+{APP_NAME} — gestionnaire de fichiers libre	{APP_NAME} — free file manager	{APP_NAME} — gestor de archivos libre	{APP_NAME} — freier Dateimanager	{APP_NAME} — gestore file libero
+Le panneau bleu est la source, le rouge la destination.	The blue pane is the source, the red one the destination.	El panel azul es el origen, el rojo el destino.	Der blaue Bereich ist die Quelle, der rote das Ziel.	Il riquadro blu è l'origine, il rosso la destinazione.
+Changer de panneau	Switch pane	Cambiar de panel	Bereich wechseln	Cambia riquadro
+Entrée / Retour arrière	Enter / Backspace	Intro / Retroceso	Eingabe / Rücktaste	Invio / Backspace
+Ouvrir / dossier parent	Open / parent folder	Abrir / carpeta superior	Öffnen / übergeordneter Ordner	Apri / cartella superiore
+Ctrl+Maj+C / Ctrl+Maj+M	Ctrl+Shift+C / Ctrl+Shift+M	Ctrl+Mayús+C / Ctrl+Mayús+M	Strg+Umschalt+C / Strg+Umschalt+M	Ctrl+Maiusc+C / Ctrl+Maiusc+M
+Copier / déplacer vers l'autre panneau	Copy / move to the other pane	Copiar / mover al otro panel	In anderen Bereich kopieren / verschieben	Copia / sposta nell'altro riquadro
+Ctrl+C, Ctrl+X, Ctrl+V	Ctrl+C, Ctrl+X, Ctrl+V	Ctrl+C, Ctrl+X, Ctrl+V	Strg+C, Strg+X, Strg+V	Ctrl+C, Ctrl+X, Ctrl+V
+Copier, couper, coller (aussi avec l'Explorateur)	Copy, cut, paste (also with Explorer)	Copiar, cortar, pegar (también con el Explorador)	Kopieren, ausschneiden, einfügen (auch mit dem Explorer)	Copia, taglia, incolla (anche con Esplora file)
+F2 / Ctrl+F2	F2 / Ctrl+F2	F2 / Ctrl+F2	F2 / Strg+F2	F2 / Ctrl+F2
+Renommer / renommage avancé	Rename / advanced rename	Renombrar / renombrado avanzado	Umbenennen / erweitert	Rinomina / rinomina avanzata
+Suppr / Maj+Suppr	Del / Shift+Del	Supr / Mayús+Supr	Entf / Umschalt+Entf	Canc / Maiusc+Canc
+Corbeille / suppression définitive	Recycle Bin / permanent delete	Papelera / borrado definitivo	Papierkorb / endgültig löschen	Cestino / eliminazione definitiva
+Actualiser, nouveau dossier, aperçu	Refresh, new folder, preview	Actualizar, carpeta nueva, vista previa	Aktualisieren, neuer Ordner, Vorschau	Aggiorna, nuova cartella, anteprima
+Ctrl+T / Ctrl+W	Ctrl+T / Ctrl+W	Ctrl+T / Ctrl+W	Strg+T / Strg+W	Ctrl+T / Ctrl+W
+Nouvel onglet / fermer	New tab / close	Pestaña nueva / cerrar	Neuer Tab / schließen	Nuova scheda / chiudi
+Ctrl+A, Ctrl+I, Ctrl+S	Ctrl+A, Ctrl+I, Ctrl+S	Ctrl+A, Ctrl+I, Ctrl+S	Strg+A, Strg+I, Strg+S	Ctrl+A, Ctrl+I, Ctrl+S
+Tout, inverser, par motif	All, invert, by pattern	Todo, invertir, por patrón	Alle, umkehren, nach Muster	Tutto, inverti, per modello
+* puis texte	* then text	* y luego texto	* dann Text	* poi testo
+Filtre rapide (Échap pour effacer)	Quick filter (Esc to clear)	Filtro rápido (Esc para borrar)	Schnellfilter (Esc zum Löschen)	Filtro rapido (Esc per cancellare)
+‹ Précédente	‹ Previous	‹ Anterior	‹ Zurück	‹ Precedente
+Page {} / {}	Page {} / {}	Página {} / {}	Seite {} / {}	Pagina {} / {}
+Suivante ›	Next ›	Siguiente ›	Weiter ›	Successiva ›
+PDF illisible (protégé par mot de passe ?) : {}	Unreadable PDF (password protected?): {}	PDF ilegible (¿protegido con contraseña?): {}	PDF nicht lesbar (passwortgeschützt?): {}	PDF illeggibile (protetto da password?): {}
+Aperçu PDF disponible seulement sous Windows	PDF preview only available on Windows	Vista previa de PDF solo en Windows	PDF-Vorschau nur unter Windows	Anteprima PDF solo su Windows
+La corbeille est déjà vide	The Recycle Bin is already empty	La papelera ya está vacía	Der Papierkorb ist bereits leer	Il Cestino è già vuoto
+1 élément sera supprimé	1 item will be deleted	1 elemento se eliminará	1 Element wird gelöscht	1 elemento sarà eliminato
+{count} éléments seront supprimés	{count} items will be deleted	{count} elementos se eliminarán	{count} Elemente werden gelöscht	{count} elementi saranno eliminati
+{what} définitivement.	{what} permanently.	{what} definitivamente.	{what} (endgültig).	{what} definitivamente.
+Vidage de la corbeille…	Emptying the Recycle Bin…	Vaciando la papelera…	Papierkorb wird geleert…	Svuotamento del Cestino…
+Corbeille vidée	Recycle Bin emptied	Papelera vaciada	Papierkorb geleert	Cestino svuotato
+{n} élément(s) supprimé(s).	{n} item(s) deleted.	{n} elemento(s) eliminado(s).	{n} Element(e) gelöscht.	{n} elemento/i eliminato/i.
+La corbeille n'a pas pu être vidée	The Recycle Bin couldn't be emptied	No se pudo vaciar la papelera	Der Papierkorb konnte nicht geleert werden	Impossibile svuotare il Cestino
+Liste de {safe}.txt	List of {safe}.txt	Lista de {safe}.txt	Liste von {safe}.txt	Elenco di {safe}.txt
+Étiquette et note	Label and note	Etiqueta y nota	Etikett und Notiz	Etichetta e nota
+{} éléments	{} items	{} elementos	{} Elemente	{} elementi
+Couleur :	Color:	Color:	Farbe:	Colore:
+Note :	Note:	Nota:	Notiz:	Nota:
+Enregistrer	Save	Guardar	Speichern	Salva
+Convertir {} image(s)	Convert {} image(s)	Convertir {} imagen(es)	{} Bild(er) konvertieren	Converti {} immagine/i
+Format	Format	Formato	Format	Formato
+Qualité JPEG	JPEG quality	Calidad JPEG	JPEG-Qualität	Qualità JPEG
+Inchangée	Unchanged	Sin cambios	Unverändert	Invariata
+Réduire à	Reduce to	Reducir a	Verkleinern auf	Riduci a
+Tenir dans	Fit within	Ajustar en	Einpassen in	Adatta a
+Rotation	Rotation	Rotación	Drehung	Rotazione
+Retourner	Flip	Voltear	Spiegeln	Capovolgi
+Horizontalement	Horizontally	Horizontalmente	Horizontal	Orizzontalmente
+Verticalement	Vertically	Verticalmente	Vertikal	Verticalmente
+Ajouter au nom	Append to name	Añadir al nombre	An Namen anhängen	Aggiungi al nome
+Dossier de sortie	Output folder	Carpeta de salida	Zielordner	Cartella di destinazione
+dossier de l'image	the image's folder	carpeta de la imagen	Ordner des Bildes	cartella dell'immagine
+Les originaux ne sont jamais modifiés ni remplacés.	The originals are never modified or replaced.	Los originales nunca se modifican ni reemplazan.	Die Originale werden nie geändert oder ersetzt.	Gli originali non vengono mai modificati o sostituiti.
+Le dossier de sortie n'existe pas	The output folder doesn't exist	La carpeta de salida no existe	Der Zielordner existiert nicht	La cartella di destinazione non esiste
+Suppression sécurisée	Secure delete	Borrado seguro	Sicheres Löschen	Eliminazione sicura
+Les fichiers sont écrasés puis supprimés : ils ne passent pas par la corbeille et ne pourront jamais être récupérés.	The files are overwritten then deleted: they don't go to the Recycle Bin and can never be recovered.	Los archivos se sobrescriben y se eliminan: no pasan por la papelera y no podrán recuperarse.	Die Dateien werden überschrieben und gelöscht: Sie landen nicht im Papierkorb und sind nie wiederherstellbar.	I file vengono sovrascritti ed eliminati: non passano dal Cestino e non si potranno mai recuperare.
+Sur un disque SSD ou un dossier synchronisé, l'écrasement ne garantit pas l'effacement de toutes les copies.	On an SSD or a synced folder, overwriting doesn't guarantee that every copy is erased.	En un SSD o una carpeta sincronizada, sobrescribir no garantiza que se borren todas las copias.	Auf SSDs oder synchronisierten Ordnern ist das Löschen aller Kopien nicht garantiert.	Su un SSD o una cartella sincronizzata, sovrascrivere non garantisce di cancellare tutte le copie.
+Passes d'écrasement :	Overwrite passes:	Pasadas de sobrescritura:	Überschreibdurchgänge:	Passaggi di sovrascrittura:
+Je comprends que c'est définitif	I understand this is permanent	Entiendo que es definitivo	Mir ist klar, dass dies endgültig ist	Capisco che è definitivo
+Effacer pour toujours	Erase forever	Borrar para siempre	Endgültig vernichten	Cancella per sempre
+Imprimer ou enregistrer la liste	Print or save the list	Imprimir o guardar la lista	Liste drucken oder speichern	Stampa o salva l'elenco
+Texte	Text	Texto	Text	Testo
+Tableur (CSV)	Spreadsheet (CSV)	Hoja de cálculo (CSV)	Tabelle (CSV)	Foglio di calcolo (CSV)
+Page web	Web page	Página web	Webseite	Pagina web
+Seulement les éléments sélectionnés	Selected items only	Solo los elementos seleccionados	Nur ausgewählte Elemente	Solo gli elementi selezionati
+{} élément(s)	{} item(s)	{} elemento(s)	{} Element(e)	{} elemento/i
+Fichier :	File:	Archivo:	Datei:	File:
+Envoi vers l'appareil lancé	Transfer to the device started	Envío al dispositivo iniciado	Übertragung zum Gerät gestartet	Invio al dispositivo avviato
+Impossible d'enregistrer : {e}	Couldn't save: {e}	No se pudo guardar: {e}	Speichern nicht möglich: {e}	Impossibile salvare: {e}
+Choisissez un dossier de l'appareil	Choose a folder on the device	Elija una carpeta del dispositivo	Einen Ordner auf dem Gerät wählen	Scegli una cartella del dispositivo
+Envoi vers le serveur lancé	Upload to the server started	Envío al servidor iniciado	Upload zum Server gestartet	Invio al server avviato
+Adresse du serveur incomplète	Incomplete server address	Dirección del servidor incompleta	Serveradresse unvollständig	Indirizzo del server incompleto
+Enregistré : {}	Saved: {}	Guardado: {}	Gespeichert: {}	Salvato: {}
+Ouvre la page dans le navigateur, avec la fenêtre d'impression	Opens the page in the browser, with the print window	Abre la página en el navegador con la ventana de impresión	Öffnet die Seite im Browser mit Druckfenster	Apre la pagina nel browser con la finestra di stampa
+Page envoyée au navigateur	Page sent to the browser	Página enviada al navegador	Seite an den Browser gesendet	Pagina inviata al browser
+Liste copiée dans le presse-papiers	List copied to the clipboard	Lista copiada al portapapeles	Liste in die Zwischenablage kopiert	Elenco copiato negli appunti
+Barre d'outils	Toolbar	Barra de herramientas	Symbolleiste	Barra degli strumenti
+Choisissez les boutons et leur ordre. Les séparateurs découpent la barre en groupes.	Choose the buttons and their order. Separators split the bar into groups.	Elija los botones y su orden. Los separadores dividen la barra en grupos.	Schaltflächen und Reihenfolge wählen. Trennlinien gliedern die Leiste.	Scegli i pulsanti e l'ordine. I separatori dividono la barra in gruppi.
+— séparateur —	— separator —	— separador —	— Trennlinie —	— separatore —
+Boutons affichés	Shown buttons	Botones mostrados	Angezeigte Schaltflächen	Pulsanti mostrati
+Descendre	Move down	Bajar	Nach unten	Sposta giù
+Monter	Move up	Subir	Nach oben	Sposta su
+Boutons disponibles	Available buttons	Botones disponibles	Verfügbare Schaltflächen	Pulsanti disponibili
+Ajouter un séparateur	Add a separator	Añadir un separador	Trennlinie hinzufügen	Aggiungi separatore
+Ajouter : {label}	Add: {label}	Añadir: {label}	Hinzufügen: {label}	Aggiungi: {label}
+Ajouter : {}	Add: {}	Añadir: {}	Hinzufügen: {}	Aggiungi: {}
+Rétablir (comme l'Explorateur)	Reset (like Explorer)	Restablecer (como el Explorador)	Zurücksetzen (wie Explorer)	Ripristina (come Esplora file)
+Raccourcis clavier	Keyboard shortcuts	Atajos de teclado	Tastenkürzel	Scorciatoie da tastiera
+Appuyez sur la combinaison voulue pour « {label} » (Échap pour annuler)…	Press the key combination for “{label}” (Esc to cancel)…	Pulse la combinación para «{label}» (Esc para cancelar)…	Tastenkombination für „{label}“ drücken (Esc bricht ab)…	Premi la combinazione per «{label}» (Esc per annullare)…
+Ajoutez Ctrl, Alt ou Maj à cette touche.	Add Ctrl, Alt or Shift to this key.	Añada Ctrl, Alt o Mayús a esta tecla.	Strg, Alt oder Umschalt hinzufügen.	Aggiungi Ctrl, Alt o Maiusc a questo tasto.
+Ce raccourci appartenait à « {other} ».	This shortcut belonged to “{other}”.	Este atajo pertenecía a «{other}».	Dieses Kürzel gehörte zu „{other}“.	Questa scorciatoia apparteneva a «{other}».
+Cliquez sur « Modifier », puis sur la touche voulue.	Click “Change”, then press the key you want.	Haga clic en «Modificar» y pulse la tecla deseada.	Auf „Ändern“ klicken, dann die Taste drücken.	Clicca «Modifica», poi premi il tasto.
+réservé	reserved	reservado	reserviert	riservato
+Modifier	Change	Modificar	Ändern	Modifica
+Aucun	None	Ninguno	Keines	Nessuna
+Tout rétablir	Reset all	Restablecer todo	Alles zurücksetzen	Ripristina tutto
+Nouvelle collection	New collection	Nueva colección	Neue Sammlung	Nuova raccolta
+Enregistrer la disposition	Save layout	Guardar disposición	Layout speichern	Salva disposizione
+Enregistrer les onglets en groupe	Save tabs as a group	Guardar pestañas como grupo	Tabs als Gruppe speichern	Salva le schede come gruppo
+Valider	OK	Aceptar	OK	OK
+Applications d'ouverture	Apps used to open	Aplicaciones para abrir	Programme zum Öffnen	App di apertura
+Un double-clic ouvre le fichier avec le programme choisi ici. Laissez vide pour utiliser celui de Windows (VLC, XnView MP… selon vos réglages Windows).	A double-click opens the file with the program chosen here. Leave empty to use the Windows one (VLC, XnView MP… depending on your Windows settings).	Un doble clic abre el archivo con el programa elegido aquí. Déjelo vacío para usar el de Windows (VLC, XnView MP… según sus ajustes).	Ein Doppelklick öffnet die Datei mit dem hier gewählten Programm. Leer lassen für das Windows-Programm (VLC, XnView MP… je nach Einstellungen).	Il doppio clic apre il file con il programma scelto qui. Lascia vuoto per usare quello di Windows (VLC, XnView MP… secondo le impostazioni).
+programme de Windows	Windows program	programa de Windows	Windows-Programm	programma di Windows
+Par défaut	Default	Predeterminado	Standard	Predefinito
+Dispositions enregistrées	Saved layouts	Disposiciones guardadas	Gespeicherte Layouts	Disposizioni salvate
+Collections de fichiers	File collections	Colecciones de archivos	Dateisammlungen	Raccolte di file
+Rien d'enregistré pour l'instant.	Nothing saved yet.	Aún no hay nada guardado.	Noch nichts gespeichert.	Ancora niente di salvato.
+Une collection porte déjà ce nom	A collection already has this name	Ya existe una colección con este nombre	Eine Sammlung mit diesem Namen existiert bereits	Esiste già una raccolta con questo nome
+Collection « {name} » créée	Collection “{name}” created	Colección «{name}» creada	Sammlung „{name}“ erstellt	Raccolta «{name}» creata
+Disposition « {name} » enregistrée	Layout “{name}” saved	Disposición «{name}» guardada	Layout „{name}“ gespeichert	Disposizione «{name}» salvata
+Groupe « {name} » enregistré	Group “{name}” saved	Grupo «{name}» guardado	Gruppe „{name}“ gespeichert	Gruppo «{name}» salvato
+Aucun dossier de ce groupe n'existe encore	No folder of this group exists anymore	Ya no existe ninguna carpeta de este grupo	Kein Ordner dieser Gruppe existiert mehr	Nessuna cartella di questo gruppo esiste più
+Jonction	Junction	Unión	Verknüpfungspunkt	Giunzione
+Fichier {}	{} file	Archivo {}	{}-Datei	File {}
+Impossible d'ouvrir le dossier : {e}	Couldn't open the folder: {e}	No se pudo abrir la carpeta: {e}	Ordner konnte nicht geöffnet werden: {e}	Impossibile aprire la cartella: {e}
+Disque amovible	Removable disk	Disco extraíble	Wechseldatenträger	Disco rimovibile
+Lecteur réseau	Network drive	Unidad de red	Netzlaufwerk	Unità di rete
+Lecteur CD	CD drive	Unidad de CD	CD-Laufwerk	Unità CD
+Disque local	Local disk	Disco local	Lokaler Datenträger	Disco locale
+Système	System	Sistema	System	Sistema
+Images	Images	Imágenes	Bilder	Immagini
+Vidéos	Videos	Vídeos	Videos	Video
+Sons	Sounds	Sonidos	Töne	Audio
+Impossible de lancer {} : {e}	Couldn't launch {}: {e}	No se pudo iniciar {}: {e}	{} konnte nicht gestartet werden: {e}	Impossibile avviare {}: {e}
+Windows n'a pas pu ouvrir ce fichier	Windows couldn't open this file	Windows no pudo abrir este archivo	Windows konnte diese Datei nicht öffnen	Windows non è riuscito ad aprire il file
+Adresse FTP invalide	Invalid FTP address	Dirección FTP no válida	Ungültige FTP-Adresse	Indirizzo FTP non valido
+Identifiants requis	Credentials required	Se necesitan credenciales	Anmeldedaten erforderlich	Credenziali richieste
+Serveur introuvable : {e}	Server not found: {e}	Servidor no encontrado: {e}	Server nicht gefunden: {e}	Server non trovato: {e}
+Serveur introuvable	Server not found	Servidor no encontrado	Server nicht gefunden	Server non trovato
+Connexion impossible : {e}	Couldn't connect: {e}	No se pudo conectar: {e}	Verbindung nicht möglich: {e}	Impossibile connettersi: {e}
+Chiffrement refusé : {e}	Encryption refused: {e}	Cifrado rechazado: {e}	Verschlüsselung abgelehnt: {e}	Cifratura rifiutata: {e}
+Identification refusée : {e}	Login refused: {e}	Identificación rechazada: {e}	Anmeldung abgelehnt: {e}	Accesso rifiutato: {e}
+Date de modification	Date modified	Fecha de modificación	Änderungsdatum	Data di modifica
+Sans date	No date	Sin fecha	Ohne Datum	Senza data
+Aujourd'hui	Today	Hoy	Heute	Oggi
+Hier	Yesterday	Ayer	Gestern	Ieri
+Ces 7 derniers jours	Last 7 days	Últimos 7 días	Letzte 7 Tage	Ultimi 7 giorni
+Ces 30 derniers jours	Last 30 days	Últimos 30 días	Letzte 30 Tage	Ultimi 30 giorni
+Plus tôt cette année	Earlier this year	Antes este año	Früher in diesem Jahr	Prima quest'anno
+Les années d'avant	Previous years	Años anteriores	Frühere Jahre	Anni precedenti
+Très gros (1 Go et plus)	Huge (1 GB and more)	Muy grandes (1 GB o más)	Sehr groß (ab 1 GB)	Enormi (1 GB e oltre)
+Gros (100 Mo à 1 Go)	Large (100 MB to 1 GB)	Grandes (100 MB a 1 GB)	Groß (100 MB bis 1 GB)	Grandi (da 100 MB a 1 GB)
+Moyens (1 à 100 Mo)	Medium (1 to 100 MB)	Medianos (1 a 100 MB)	Mittel (1 bis 100 MB)	Medi (da 1 a 100 MB)
+Petits (moins de 1 Mo)	Small (under 1 MB)	Pequeños (menos de 1 MB)	Klein (unter 1 MB)	Piccoli (meno di 1 MB)
+Empreintes de fichiers	File checksums	Huellas de archivos	Datei-Prüfsummen	Impronte dei file
+Calculer :	Compute:	Calcular:	Berechnen:	Calcola:
+Arrêter	Stop	Detener	Stoppen	Ferma
+Calculer	Compute	Calcular	Berechnen	Calcola
+Copier tout	Copy all	Copiar todo	Alles kopieren	Copia tutto
+Valeur attendue :	Expected value:	Valor esperado:	Erwarteter Wert:	Valore atteso:
+collez l'empreinte donnée par le site	paste the checksum given by the site	pegue la huella que da el sitio	Prüfsumme der Webseite einfügen	incolla l'impronta indicata dal sito
+en attente	waiting	en espera	wartet	in attesa
+Identique à la valeur attendue	Matches the expected value	Idéntico al valor esperado	Stimmt mit dem erwarteten Wert überein	Identico al valore atteso
+Différent de la valeur attendue	Differs from the expected value	Distinto del valor esperado	Weicht vom erwarteten Wert ab	Diverso dal valore atteso
+image illisible : {e}	unreadable image: {e}	imagen ilegible: {e}	Bild nicht lesbar: {e}	immagine illeggibile: {e}
+Ajouté à la file d'attente ({} en attente)	Added to the queue ({} waiting)	Añadido a la cola ({} en espera)	Zur Warteschlange hinzugefügt ({} wartend)	Aggiunto alla coda ({} in attesa)
+{title} terminée : {count} élément(s)	{title} finished: {count} item(s)	{title} terminada: {count} elemento(s)	{title} abgeschlossen: {count} Element(e)	{title} completata: {count} elemento/i
+{title} : {} erreur(s)	{title}: {} error(s)	{title}: {} error(es)	{title}: {} Fehler	{title}: {} errore/i
+{title} terminée	{title} finished	{title} terminada	{title} abgeschlossen	{title} completata
+ — en pause	 — paused	 — en pausa	 — angehalten	 — in pausa
+Reprendre	Resume	Reanudar	Fortsetzen	Riprendi
+Pause	Pause	Pausa	Pause	Pausa
+{} sur {} élément(s)	{} of {} item(s)	{} de {} elemento(s)	{} von {} Element(en)	{} di {} elemento/i
+ — {}/s — reste {} min {:02} s	 — {}/s — {} min {:02} s left	 — {}/s — quedan {} min {:02} s	 — {}/s — noch {} Min. {:02} s	 — {}/s — restano {} min {:02} s
+{} transférés	{} transferred	{} transferidos	{} übertragen	{} trasferiti
+{} opération(s) en attente	{} operation(s) waiting	{} operación(es) en espera	{} Vorgang/Vorgänge wartend	{} operazione/i in attesa
+Le fichier existe déjà	The file already exists	El archivo ya existe	Die Datei existiert bereits	Il file esiste già
+Existant	Existing	Existente	Vorhanden	Esistente
+Faire pareil pour les suivants	Do the same for the next ones	Hacer lo mismo con los siguientes	Für die folgenden ebenso	Fai lo stesso per i successivi
+Remplacer	Replace	Reemplazar	Ersetzen	Sostituisci
+Ignorer	Skip	Omitir	Überspringen	Ignora
+Garder les deux	Keep both	Conservar ambos	Beide behalten	Mantieni entrambi
+Renommer l'ancien	Rename the old one	Renombrar el antiguo	Alte umbenennen	Rinomina il vecchio
+Garder le plus récent	Keep the newest	Conservar el más reciente	Neuere behalten	Mantieni il più recente
+Précédent (Alt+←)	Back (Alt+←)	Atrás (Alt+←)	Zurück (Alt+←)	Indietro (Alt+←)
+Suivant (Alt+→)	Forward (Alt+→)	Adelante (Alt+→)	Vorwärts (Alt+→)	Avanti (Alt+→)
+Dossier parent (Retour arrière)	Parent folder (Backspace)	Carpeta superior (Retroceso)	Übergeordneter Ordner (Rücktaste)	Cartella superiore (Backspace)
+Actualiser (F5)	Refresh (F5)	Actualizar (F5)	Aktualisieren (F5)	Aggiorna (F5)
+Afficher deux panneaux	Show two panes	Mostrar dos paneles	Zwei Bereiche anzeigen	Mostra due riquadri
+Fermer ce panneau	Close this pane	Cerrar este panel	Diesen Bereich schließen	Chiudi questo riquadro
+Corbeille	Recycle Bin	Papelera	Papierkorb	Cestino
+Ce PC	This PC	Este equipo	Dieser PC	Questo PC
+Filtre : {}   ({} élément(s)) — Échap pour effacer	Filter: {}   ({} item(s)) — Esc to clear	Filtro: {}   ({} elemento(s)) — Esc para borrar	Filter: {}   ({} Element(e)) — Esc zum Löschen	Filtro: {}   ({} elemento/i) — Esc per cancellare
+Connexion au serveur…	Connecting to the server…	Conectando con el servidor…	Verbindung zum Server…	Connessione al server…
+Faire confiance à ce serveur	Trust this server	Confiar en este servidor	Diesem Server vertrauen	Considera attendibile
+Saisir les identifiants	Enter credentials	Introducir credenciales	Anmeldedaten eingeben	Inserisci credenziali
+Colonnes propres à ce dossier	Columns specific to this folder	Columnas propias de esta carpeta	Eigene Spalten für diesen Ordner	Colonne specifiche di questa cartella
+Les colonnes choisies ensuite ne changeront que dans ce dossier	Columns chosen afterwards will only change in this folder	Las columnas elegidas después solo cambiarán en esta carpeta	Danach gewählte Spalten gelten nur in diesem Ordner	Le colonne scelte dopo cambieranno solo in questa cartella
+calcul…	calculating…	calculando…	berechne…	calcolo…
+{} libres sur {}	{} free of {}	{} libres de {}	{} frei von {}	{} liberi su {}
+Dupliquer l'onglet	Duplicate tab	Duplicar pestaña	Tab duplizieren	Duplica scheda
+Nouvel onglet (Ctrl+T)	New tab (Ctrl+T)	Pestaña nueva (Ctrl+T)	Neuer Tab (Strg+T)	Nuova scheda (Ctrl+T)
+Tout est affiché : cliquer pour recacher les éléments cachés	Everything is shown: click to hide hidden items again	Se muestra todo: clic para volver a ocultar	Alles wird angezeigt: Klick blendet Verstecktes wieder aus	Tutto visibile: clic per nascondere di nuovo
+{} caché(s)	{} hidden	{} oculto(s)	{} versteckt	{} nascosto/i
+{} dossier(s), {files} fichier(s), {}	{} folder(s), {files} file(s), {}	{} carpeta(s), {files} archivo(s), {}	{} Ordner, {files} Datei(en), {}	{} cartella/e, {files} file, {}
+le renommage de {} élément(s)	renaming {} item(s)	el cambio de nombre de {} elemento(s)	Umbenennen von {} Element(en)	la rinomina di {} elemento/i
+le déplacement de {} élément(s)	moving {} item(s)	el traslado de {} elemento(s)	Verschieben von {} Element(en)	lo spostamento di {} elemento/i
+la création de {} élément(s) (envoyés à la corbeille)	creating {} item(s) (sent to the Recycle Bin)	la creación de {} elemento(s) (enviados a la papelera)	Erstellen von {} Element(en) (in den Papierkorb)	la creazione di {} elemento/i (nel Cestino)
+la suppression de {} élément(s)	deleting {} item(s)	la eliminación de {} elemento(s)	Löschen von {} Element(en)	l'eliminazione di {} elemento/i
+Déplacement	Move	Traslado	Verschieben	Spostamento
+Copie	Copy	Copia	Kopieren	Copia
+Suppression	Deletion	Eliminación	Löschen	Eliminazione
+Archivage	Compression	Compresión	Packen	Compressione
+Extraction	Extraction	Extracción	Entpacken	Estrazione
+Synchronisation	Synchronization	Sincronización	Synchronisierung	Sincronizzazione
+Téléchargement	Download	Descarga	Download	Download
+Vidage de la corbeille	Emptying the Recycle Bin	Vaciado de la papelera	Papierkorb leeren	Svuotamento del Cestino
+Envoi	Upload	Envío	Upload	Invio
+Modification de l'archive	Archive update	Modificación del archivo	Archivänderung	Modifica archivio
+Création	Creation	Creación	Erstellen	Creazione
+Conversion	Conversion	Conversión	Konvertierung	Conversione
+Annulation	Undo	Deshacer	Rückgängig	Annullamento
+Envoi à la corbeille : {}	Moving to the Recycle Bin: {}	Enviando a la papelera: {}	In den Papierkorb: {}	Spostamento nel Cestino: {}
+Envoyés, mais les originaux sont restés : {e}	Uploaded, but the originals remain: {e}	Enviados, pero los originales siguen: {e}	Gesendet, aber die Originale sind noch da: {e}	Inviati, ma gli originali sono rimasti: {e}
+Tout n'a pas été envoyé : les originaux sont gardés	Not everything was uploaded: the originals are kept	No se envió todo: se conservan los originales	Nicht alles gesendet: Originale bleiben	Non tutto è stato inviato: originali conservati
+Téléphone…	Phone…	Teléfono…	Telefon…	Telefono…
+Copié, mais resté sur le serveur : {remote} ({e})	Copied, but still on the server: {remote} ({e})	Copiado, pero sigue en el servidor: {remote} ({e})	Kopiert, aber noch auf dem Server: {remote} ({e})	Copiato, ma rimasto sul server: {remote} ({e})
+Dossier gardé sur le serveur (il n'est pas vide) : {remote}	Folder kept on the server (not empty): {remote}	Carpeta conservada en el servidor (no está vacía): {remote}	Ordner bleibt auf dem Server (nicht leer): {remote}	Cartella mantenuta sul server (non è vuota): {remote}
+Connexion coupée — nouvel essai {attempt}/{} dans {left} s : {remote}	Connection lost — retry {attempt}/{} in {left} s: {remote}	Conexión cortada — reintento {attempt}/{} en {left} s: {remote}	Verbindung unterbrochen — Versuch {attempt}/{} in {left} s: {remote}	Connessione interrotta — tentativo {attempt}/{} tra {left} s: {remote}
+« {name} » existe déjà sur le serveur : non envoyé	“{name}” already exists on the server: not uploaded	«{name}» ya existe en el servidor: no enviado	„{name}“ existiert bereits auf dem Server: nicht gesendet	«{name}» esiste già sul server: non inviato
+un élément porte déjà ce nom : non replacé	an item already has this name: not restored	ya hay un elemento con este nombre: no restaurado	Name bereits vergeben: nicht zurückgelegt	un elemento ha già questo nome: non ripristinato
+un élément porte déjà ce nom	an item already has this name	ya hay un elemento con este nombre	ein Element hat bereits diesen Namen	un elemento ha già questo nome
+introuvable dans la corbeille	not found in the Recycle Bin	no encontrado en la papelera	nicht im Papierkorb gefunden	non trovato nel Cestino
+les liens et jonctions sont ignorés	links and junctions are skipped	los enlaces y uniones se ignoran	Verknüpfungen werden übersprungen	collegamenti e giunzioni ignorati
+impossible de copier un dossier dans lui-même	can't copy a folder into itself	no se puede copiar una carpeta en sí misma	Ordner kann nicht in sich selbst kopiert werden	impossibile copiare una cartella in se stessa
+annulé	cancelled	cancelado	abgebrochen	annullato
+Créé	Created	Creado	Erstellt	Creato
+Dernier accès	Last access	Último acceso	Letzter Zugriff	Ultimo accesso
+Note	Note	Nota	Notiz	Nota
+Dimensions	Dimensions	Dimensiones	Abmessungen	Dimensioni
+Durée	Duration	Duración	Dauer	Durata
+Aucun partage visible (identifiants requis ?)	No visible share (credentials required?)	Ningún recurso compartido visible (¿faltan credenciales?)	Keine Freigabe sichtbar (Anmeldung nötig?)	Nessuna condivisione visibile (servono credenziali?)
+Cette collection n'existe plus	This collection no longer exists	Esta colección ya no existe	Diese Sammlung existiert nicht mehr	Questa raccolta non esiste più
+La connexion a été interrompue	The connection was interrupted	La conexión se interrumpió	Die Verbindung wurde unterbrochen	La connessione è stata interrotta
+Appareil : 	Device: 	Dispositivo: 	Gerät: 	Dispositivo:
+Téléphone : Windows seulement	Phone: Windows only	Teléfono: solo Windows	Telefon: nur Windows	Telefono: solo Windows
+« {part} » est introuvable : le téléphone est-il toujours branché et déverrouillé ?	“{part}” not found: is the phone still plugged in and unlocked?	No se encuentra «{part}»: ¿el teléfono sigue conectado y desbloqueado?	„{part}“ nicht gefunden: Ist das Telefon noch verbunden und entsperrt?	«{part}» non trovato: il telefono è ancora collegato e sbloccato?
+Rien à voir (sur un téléphone : déverrouillez-le et choisissez « Transfert de fichiers »)	Nothing to see (on a phone: unlock it and choose “File transfer”)	Nada que ver (en un teléfono: desbloquéelo y elija «Transferencia de archivos»)	Nichts zu sehen (Telefon entsperren und „Dateiübertragung“ wählen)	Niente da vedere (sul telefono: sbloccalo e scegli «Trasferimento file»)
+Opération interrompue	Operation interrupted	Operación interrumpida	Vorgang abgebrochen	Operazione interrotta
+Dossier inaccessible : {e}	Folder not accessible: {e}	Carpeta inaccesible: {e}	Ordner nicht zugänglich: {e}	Cartella inaccessibile: {e}
+ACCÈS RAPIDE	QUICK ACCESS	ACCESO RÁPIDO	SCHNELLZUGRIFF	ACCESSO RAPIDO
+Musique	Music	Música	Musik	Musica
+CE PC	THIS PC	ESTE EQUIPO	DIESER PC	QUESTO PC
+Réseau	Network	Red	Netzwerk	Rete
+Saisir…	Type…	Escribir…	Eingeben…	Digita…
+Taper ou coller une adresse	Type or paste an address	Escriba o pegue una dirección	Adresse eingeben oder einfügen	Digita o incolla un indirizzo
+Parcourir…	Browse…	Examinar…	Durchsuchen…	Sfoglia…
+Choisir un dossier	Choose a folder	Elegir una carpeta	Ordner wählen	Scegli una cartella
+Enregistrer sous	Save as	Guardar como	Speichern unter	Salva con nome
+Choisir un programme	Choose a program	Elegir un programa	Programm wählen	Scegli un programma
+Filtrer les noms…	Filter names…	Filtrar nombres…	Namen filtern…	Filtra nomi…
+Recherche…	Searching…	Buscando…	Suche…	Ricerca…
+Ouvrez d'abord un serveur dans la rubrique FTP/SFTP	Open a server in the FTP/SFTP section first	Abra primero un servidor en la sección FTP/SFTP	Zuerst im Bereich FTP/SFTP einen Server öffnen	Apri prima un server nella sezione FTP/SFTP
+Aucun programme ni dossier ici	No program or folder here	Ningún programa ni carpeta aquí	Kein Programm oder Ordner hier	Nessun programma o cartella qui
+Aucun sous-dossier ici	No subfolder here	Ninguna subcarpeta aquí	Kein Unterordner hier	Nessuna sottocartella qui
+Nom du fichier	File name	Nombre del archivo	Dateiname	Nome file
+Choisissez un emplacement	Choose a location	Elija una ubicación	Speicherort wählen	Scegli una posizione
+Nom du dossier	Folder name	Nombre de la carpeta	Ordnername	Nome cartella
+Choisir ce dossier	Choose this folder	Elegir esta carpeta	Diesen Ordner wählen	Scegli questa cartella
+Enregistrer ici	Save here	Guardar aquí	Hier speichern	Salva qui
+Choisir ce programme	Choose this program	Elegir este programa	Dieses Programm wählen	Scegli questo programma
+Pivoter à gauche	Rotate left	Girar a la izquierda	Nach links drehen	Ruota a sinistra
+Pivoter à droite	Rotate right	Girar a la derecha	Nach rechts drehen	Ruota a destra
+Réduire (ou molette)	Zoom out (or wheel)	Reducir (o rueda)	Verkleinern (oder Mausrad)	Riduci (o rotellina)
+Agrandir (ou molette)	Zoom in (or wheel)	Ampliar (o rueda)	Vergrößern (oder Mausrad)	Ingrandisci (o rotellina)
+Ajuster	Fit	Ajustar	Einpassen	Adatta
+Revenir à la taille du volet (ou double-clic)	Back to pane size (or double-click)	Volver al tamaño del panel (o doble clic)	Auf Bereichsgröße (oder Doppelklick)	Torna alla dimensione del riquadro (o doppio clic)
+Windows a refusé d'enregistrer cet identifiant	Windows refused to save this credential	Windows no quiso guardar esta credencial	Windows konnte die Anmeldedaten nicht speichern	Windows ha rifiutato di salvare la credenziale
+Copiez ou ouvrez ce fichier pour le voir.	Copy or open this file to see it.	Copie o abra este archivo para verlo.	Datei kopieren oder öffnen, um sie zu sehen.	Copia o apri questo file per vederlo.
+Fichier introuvable	File not found	Archivo no encontrado	Datei nicht gefunden	File non trovato
+Dossier — {n} élément(s)	Folder — {n} item(s)	Carpeta — {n} elemento(s)	Ordner — {n} Element(e)	Cartella — {n} elemento/i
+Image illisible ou trop grande	Image unreadable or too large	Imagen ilegible o demasiado grande	Bild nicht lesbar oder zu groß	Immagine illeggibile o troppo grande
+Lecture	Play	Reproducir	Abspielen	Riproduci
+Volume	Volume	Volumen	Lautstärke	Volume
+Lire avec l'app par défaut	Play with the default app	Reproducir con la app predeterminada	Mit Standard-App abspielen	Riproduci con l'app predefinita
+Sélectionnez un fichier pour l'afficher ici.	Select a file to show it here.	Seleccione un archivo para verlo aquí.	Datei auswählen, um sie hier anzuzeigen.	Seleziona un file per vederlo qui.
+Lire ici	Play here	Reproducir aquí	Hier abspielen	Riproduci qui
+Aucune image disponible pour ce fichier.	No picture available for this file.	No hay imagen disponible para este archivo.	Kein Bild für diese Datei verfügbar.	Nessuna immagine disponibile per questo file.
+Archive — {total} élément(s)\n{} décompressés, {} sur le disque ({gain} % gagnés)	Archive — {total} item(s)\n{} uncompressed, {} on disk ({gain}% saved)	Archivo — {total} elemento(s)\n{} descomprimidos, {} en disco ({gain} % ahorrado)	Archiv — {total} Element(e)\n{} entpackt, {} auf dem Datenträger ({gain} % gespart)	Archivio — {total} elemento/i\n{} decompressi, {} su disco ({gain}% risparmiato)
+Seuls les {} premiers sont listés.	Only the first {} are listed.	Solo se listan los primeros {}.	Nur die ersten {} werden angezeigt.	Sono elencati solo i primi {}.
+Lecture impossible : {e}	Couldn't read: {e}	No se pudo leer: {e}	Lesen nicht möglich: {e}	Impossibile leggere: {e}
+{} fichiers sélectionnés	{} files selected	{} archivos seleccionados	{} Dateien ausgewählt	{} file selezionati
+Métadonnées : sélectionnez un élément.	Metadata: select an item.	Metadatos: seleccione un elemento.	Metadaten: Element auswählen.	Metadati: seleziona un elemento.
+Sélectionnez au plus {} fichiers pour les modifier ensemble.	Select at most {} files to edit them together.	Seleccione como máximo {} archivos para editarlos juntos.	Höchstens {} Dateien zum gemeinsamen Bearbeiten auswählen.	Seleziona al massimo {} file per modificarli insieme.
+Seuls les champs que vous changez sont écrits, dans chacun des fichiers.	Only the fields you change are written, in each file.	Solo se escriben los campos que cambie, en cada archivo.	Nur geänderte Felder werden in jede Datei geschrieben.	Vengono scritti in ogni file solo i campi modificati.
+{} ({} octets)	{} ({} bytes)	{} ({} bytes)	{} ({} Bytes)	{} ({} byte)
+Propriétés étendues	Extended properties	Propiedades extendidas	Erweiterte Eigenschaften	Proprietà estese
+valeurs multiples	multiple values	varios valores	mehrere Werte	valori multipli
+séparés par ;	separated by ;	separados por ;	durch ; getrennt	separati da ;
+Propriétés standards	Standard properties	Propiedades estándar	Standardeigenschaften	Proprietà standard
+Archive	Archive	Archivo	Archiv	Archivio
+Compressé (géré par Windows)	Compressed (managed by Windows)	Comprimido (gestionado por Windows)	Komprimiert (von Windows verwaltet)	Compresso (gestito da Windows)
+Chiffré (géré par Windows)	Encrypted (managed by Windows)	Cifrado (gestionado por Windows)	Verschlüsselt (von Windows verwaltet)	Crittografato (gestito da Windows)
+Caché	Hidden	Oculto	Versteckt	Nascosto
+Lecture seule	Read-only	Solo lectura	Schreibgeschützt	Sola lettura
+Non indexé	Not indexed	No indexado	Nicht indiziert	Non indicizzato
+Date de création	Date created	Fecha de creación	Erstellungsdatum	Data di creazione
+JJ/MM/AAAA HH:MM:SS	DD/MM/YYYY HH:MM:SS	DD/MM/AAAA HH:MM:SS	TT/MM/JJJJ HH:MM:SS	GG/MM/AAAA HH:MM:SS
+Windows ne fournit pas d'autres informations.	Windows provides no other information.	Windows no ofrece más información.	Windows liefert keine weiteren Informationen.	Windows non fornisce altre informazioni.
+Métadonnées enregistrées	Metadata saved	Metadatos guardados	Metadaten gespeichert	Metadati salvati
+Suppression interrompue (fichier utilisé par un programme ?)	Deletion interrupted (file in use by a program?)	Eliminación interrumpida (¿archivo usado por un programa?)	Löschen abgebrochen (Datei in Benutzung?)	Eliminazione interrotta (file usato da un programma?)
+Windows n'a pas pu vider la corbeille (code {result:#x})	Windows couldn't empty the Recycle Bin (code {result:#x})	Windows no pudo vaciar la papelera (código {result:#x})	Windows konnte den Papierkorb nicht leeren (Code {result:#x})	Windows non ha potuto svuotare il Cestino (codice {result:#x})
+\n… (suite dans le document)	\n… (more in the document)	\n… (sigue en el documento)	\n… (mehr im Dokument)	\n… (continua nel documento)
+Ce document est vide.	This document is empty.	Este documento está vacío.	Dieses Dokument ist leer.	Questo documento è vuoto.
+[image dans un format non affichable]	[image in a format that can't be shown]	[imagen en un formato no visible]	[Bild in nicht darstellbarem Format]	[immagine in un formato non visualizzabile]
+Ko	KB	KB	KB	KB
+Mo	MB	MB	MB	MB
+Go	GB	GB	GB	GB
+To	TB	TB	TB	TB
+Po	PB	PB	PB	PB
+Ne pas changer	Don't change	No cambiar	Nicht ändern	Non cambiare
+Première lettre en majuscule	First letter uppercase	Primera letra en mayúscula	Erster Buchstabe groß	Prima lettera maiuscola
+Chaque Mot En Majuscule	Capitalize Each Word	Cada Palabra En Mayúscula	Jedes Wort Groß	Ogni Parola Maiuscola
+Extension en MAJUSCULES	UPPERCASE extension	Extensión en MAYÚSCULAS	Dateiendung GROSS	Estensione MAIUSCOLA
+extension en minuscules	lowercase extension	extensión en minúsculas	Dateiendung klein	estensione minuscola
+Expression invalide	Invalid expression	Expresión no válida	Ungültiger Ausdruck	Espressione non valida
+Numéro de départ invalide	Invalid starting number	Número inicial no válido	Ungültige Startnummer	Numero iniziale non valido
+Nom vide ou réservé	Empty or reserved name	Nombre vacío o reservado	Leerer oder reservierter Name	Nome vuoto o riservato
+Caractère interdit dans le nom	Forbidden character in the name	Carácter no permitido en el nombre	Unzulässiges Zeichen im Namen	Carattere non consentito nel nome
+Le nom ne peut pas finir par un point ou un espace	The name can't end with a dot or a space	El nombre no puede terminar en punto o espacio	Der Name darf nicht mit Punkt oder Leerzeichen enden	Il nome non può finire con un punto o uno spazio
+Les deux dossiers doivent exister	Both folders must exist	Las dos carpetas deben existir	Beide Ordner müssen existieren	Entrambe le cartelle devono esistere
+Les deux dossiers ne doivent pas se contenir	The two folders must not contain each other	Las dos carpetas no deben contenerse	Die Ordner dürfen sich nicht enthalten	Le due cartelle non devono contenersi
+Python (est-il installé ?)	Python (is it installed?)	Python (¿está instalado?)	Python (installiert?)	Python (è installato?)
+Windows n'a pas trouvé le programme (Python est-il installé ?)	Windows didn't find the program (is Python installed?)	Windows no encontró el programa (¿está instalado Python?)	Programm nicht gefunden (ist Python installiert?)	Programma non trovato (Python è installato?)
+Ce script n'existe plus	This script no longer exists	Este script ya no existe	Dieses Skript existiert nicht mehr	Questo script non esiste più
+Les scripts fonctionnent sur les dossiers du disque	Scripts work on folders on disk	Los scripts funcionan en carpetas del disco	Skripte funktionieren in Ordnern auf dem Datenträger	Gli script funzionano nelle cartelle su disco
+« {} » ne s'applique pas à cette sélection	“{}” doesn't apply to this selection	«{}» no se aplica a esta selección	„{}“ passt nicht zu dieser Auswahl	«{}» non si applica a questa selezione
+« {} » ouvert dans sa fenêtre (fermez-la pour l'arrêter)	“{}” opened in its window (close it to stop it)	«{}» abierto en su ventana (ciérrela para detenerlo)	„{}“ in eigenem Fenster geöffnet (zum Beenden schließen)	«{}» aperto nella sua finestra (chiudila per fermarlo)
+Script « {} » lancé…	Script “{}” started…	Script «{}» iniciado…	Skript „{}“ gestartet…	Script «{}» avviato…
+Script « {} » terminé	Script “{}” finished	Script «{}» terminado	Skript „{}“ beendet	Script «{}» terminato
+{} : terminé	{}: finished	{}: terminado	{}: fertig	{}: terminato
+{} : erreur	{}: error	{}: error	{}: Fehler	{}: errore
+Scripts et extensions	Scripts and extensions	Scripts y extensiones	Skripte und Erweiterungen	Script ed estensioni
+Chaque script PowerShell (.ps1) ou Python (.py) de ce dossier devient une commande : clic droit sur des fichiers → Scripts.	Each PowerShell (.ps1) or Python (.py) script in this folder becomes a command: right-click files → Scripts.	Cada script PowerShell (.ps1) o Python (.py) de esta carpeta se convierte en un comando: clic derecho en archivos → Scripts.	Jedes PowerShell- (.ps1) oder Python-Skript (.py) in diesem Ordner wird zum Befehl: Rechtsklick auf Dateien → Skripte.	Ogni script PowerShell (.ps1) o Python (.py) di questa cartella diventa un comando: clic destro sui file → Script.
+Lancer	Run	Ejecutar	Starten	Avvia
+Aucun script pour l'instant.	No script yet.	Aún no hay scripts.	Noch kein Skript.	Ancora nessuno script.
+Ajouter des exemples	Add examples	Añadir ejemplos	Beispiele hinzufügen	Aggiungi esempi
+{n} exemple(s) ajouté(s)	{n} example(s) added	{n} ejemplo(s) añadido(s)	{n} Beispiel(e) hinzugefügt	{n} esempio/i aggiunto/i
+Ouvrir le dossier des scripts	Open the scripts folder	Abrir la carpeta de scripts	Skriptordner öffnen	Apri la cartella degli script
+Un script ordinaire s'ouvre dans sa propre fenêtre. Pour qu'il reçoive les fichiers sélectionnés, mettez en tête « # nom: … » ou « # fichiers: jpg, png » ; « # barre: oui » ajoute un bouton ; « # fenetre: oui » garde la fenêtre.	A plain script opens in its own window. To pass it the selected files, put “# nom: …” or “# fichiers: jpg, png” at the top; “# barre: oui” adds a button; “# fenetre: oui” keeps the window.	Un script normal se abre en su propia ventana. Para que reciba los archivos seleccionados, ponga al principio «# nom: …» o «# fichiers: jpg, png»; «# barre: oui» añade un botón; «# fenetre: oui» mantiene la ventana.	Ein normales Skript öffnet ein eigenes Fenster. Damit es die ausgewählten Dateien erhält, oben „# nom: …“ oder „# fichiers: jpg, png“ eintragen; „# barre: oui“ fügt eine Schaltfläche hinzu; „# fenetre: oui“ behält das Fenster.	Uno script normale si apre in una finestra propria. Per passargli i file selezionati, scrivi in testa «# nom: …» o «# fichiers: jpg, png»; «# barre: oui» aggiunge un pulsante; «# fenetre: oui» tiene la finestra.
+Serveur SFTP jamais vu. Son empreinte : 	SFTP server never seen before. Its fingerprint: 	Servidor SFTP desconocido. Su huella: 	Unbekannter SFTP-Server. Fingerabdruck: 	Server SFTP mai visto. La sua impronta:
+Adresse SFTP invalide	Invalid SFTP address	Dirección SFTP no válida	Ungültige SFTP-Adresse	Indirizzo SFTP non valido
+Le serveur ne parle pas SSH : {e}	The server doesn't speak SSH: {e}	El servidor no habla SSH: {e}	Der Server spricht kein SSH: {e}	Il server non parla SSH: {e}
+Le serveur ne donne pas son identité	The server doesn't give its identity	El servidor no da su identidad	Der Server weist sich nicht aus	Il server non fornisce la sua identità
+ATTENTION : l'identité du serveur {host} a changé ; connexion refusée. Si c'est normal (serveur réinstallé), retirez sa ligne du fichier {}	WARNING: the identity of server {host} has changed; connection refused. If this is expected (server reinstalled), remove its line from the file {}	ATENCIÓN: la identidad del servidor {host} ha cambiado; conexión rechazada. Si es normal (servidor reinstalado), quite su línea del archivo {}	ACHTUNG: Die Identität des Servers {host} hat sich geändert; Verbindung abgelehnt. Falls beabsichtigt (neu installiert), seine Zeile aus der Datei {} entfernen	ATTENZIONE: l'identità del server {host} è cambiata; connessione rifiutata. Se è normale (server reinstallato), rimuovi la sua riga dal file {}
+Le serveur n'offre pas le SFTP : {e}	The server doesn't offer SFTP: {e}	El servidor no ofrece SFTP: {e}	Der Server bietet kein SFTP an: {e}	Il server non offre SFTP: {e}
+Partage disponible seulement sous Windows	Sharing only available on Windows	Compartir solo disponible en Windows	Teilen nur unter Windows	Condivisione disponibile solo su Windows
+Préparation du partage interrompue	Share preparation interrupted	Preparación del envío interrumpida	Vorbereitung des Teilens abgebrochen	Preparazione della condivisione interrotta
+Windows n'a pas pu ouvrir le partage : {}	Windows couldn't open sharing: {}	Windows no pudo abrir el panel de compartir: {}	Windows konnte das Teilen nicht öffnen: {}	Windows non ha potuto aprire la condivisione: {}
+Date de modification : écrivez JJ/MM/AAAA HH:MM:SS	Date modified: write DD/MM/YYYY HH:MM:SS	Fecha de modificación: escriba DD/MM/AAAA HH:MM:SS	Änderungsdatum: TT/MM/JJJJ HH:MM:SS eingeben	Data di modifica: scrivi GG/MM/AAAA HH:MM:SS
+Date de création : écrivez JJ/MM/AAAA HH:MM:SS	Date created: write DD/MM/YYYY HH:MM:SS	Fecha de creación: escriba DD/MM/AAAA HH:MM:SS	Erstellungsdatum: TT/MM/JJJJ HH:MM:SS eingeben	Data di creazione: scrivi GG/MM/AAAA HH:MM:SS
+Dates : {e}	Dates: {e}	Fechas: {e}	Daten: {e}	Date: {e}
+Attributs : {e}	Attributes: {e}	Atributos: {e}	Attribute: {e}	Attributi: {e}
+Windows seulement	Windows only	Solo Windows	Nur Windows	Solo Windows
+Rouge	Red	Rojo	Rot	Rosso
+Orange	Orange	Naranja	Orange	Arancione
+Jaune	Yellow	Amarillo	Gelb	Giallo
+Vert	Green	Verde	Grün	Verde
+Bleu	Blue	Azul	Blau	Blu
+Violet	Purple	Morado	Violett	Viola
+Rose	Pink	Rosa	Rosa	Rosa
+Gris	Grey	Gris	Grau	Grigio
+Indiquez un nom	Enter a name	Indique un nombre	Bitte einen Namen eingeben	Indica un nome
+Le nom ne peut pas contenir [ ] \\ / : ni de retour à la ligne	The name can't contain [ ] \\ / : or a line break	El nombre no puede contener [ ] \\ / : ni saltos de línea	Der Name darf [ ] \\ / : oder Zeilenumbrüche nicht enthalten	Il nome non può contenere [ ] \\ / : né a capo
+Ce nom existe déjà	This name already exists	Este nombre ya existe	Dieser Name existiert bereits	Questo nome esiste già
+Dans : {}	In: {}	En: {}	In: {}	In: {}
+*.txt, rapport, jpg png…	*.txt, report, jpg png…	*.txt, informe, jpg png…	*.txt, bericht, jpg png…	*.txt, report, jpg png…
+Contenant le texte	Containing the text	Que contenga el texto	Enthält den Text	Contenente il testo
+Sous-dossiers	Subfolders	Subcarpetas	Unterordner	Sottocartelle
+Instantanée	Instant	Instantánea	Sofort	Istantanea
+Utilise l'index de Windows : réponse immédiate, mais seulement dans les dossiers qu'il suit. Décochez pour tout parcourir.	Uses the Windows index: immediate answer, but only in the folders it tracks. Untick to scan everything.	Usa el índice de Windows: respuesta inmediata, pero solo en las carpetas que sigue. Desmarque para recorrer todo.	Nutzt den Windows-Index: sofortige Antwort, aber nur in indizierten Ordnern. Abwählen, um alles zu durchsuchen.	Usa l'indice di Windows: risposta immediata, ma solo nelle cartelle indicizzate. Deseleziona per cercare ovunque.
+{} résultat(s) — double-clic pour montrer dans le panneau	{} result(s) — double-click to show in the pane	{} resultado(s) — doble clic para mostrar en el panel	{} Treffer — Doppelklick zeigt sie im Bereich	{} risultato/i — doppio clic per mostrare nel riquadro
+Trouvés par l'index de Windows (500 au plus). Il manque quelque chose ? Décochez « Instantanée ».	Found by the Windows index (500 at most). Something missing? Untick “Instant”.	Encontrados por el índice de Windows (500 como máximo). ¿Falta algo? Desmarque «Instantánea».	Vom Windows-Index gefunden (höchstens 500). Fehlt etwas? „Sofort“ abwählen.	Trovati dall'indice di Windows (massimo 500). Manca qualcosa? Deseleziona «Istantanea».
+Dossier : {}	Folder: {}	Carpeta: {}	Ordner: {}	Cartella: {}
+Contenu (MD5)	Content (MD5)	Contenido (MD5)	Inhalt (MD5)	Contenuto (MD5)
+Nom sans extension	Name without extension	Nombre sin extensión	Name ohne Endung	Nome senza estensione
+Taille minimale (octets)	Minimum size (bytes)	Tamaño mínimo (bytes)	Mindestgröße (Bytes)	Dimensione minima (byte)
+% du fichier lu	% of the file read	% del archivo leído	% der Datei gelesen	% del file letto
+Chercher	Search	Buscar	Suchen	Cerca
+Cocher tout sauf le premier	Tick all but the first	Marcar todos menos el primero	Alle außer dem ersten ankreuzen	Seleziona tutti tranne il primo
+Supprimer {n} coché(s)…	Delete {n} ticked…	Eliminar {n} marcado(s)…	{n} angekreuzte löschen…	Elimina {n} selezionati…
+{} groupe(s) de doublons	{} group(s) of duplicates	{} grupo(s) de duplicados	{} Duplikatgruppe(n)	{} gruppo/i di duplicati
+Groupe {} — {}	Group {} — {}	Grupo {} — {}	Gruppe {} — {}	Gruppo {} — {}
+De	From	De	Von	Da
+Vers	To	A	Nach	A
+Comparer :	Compare:	Comparar:	Vergleichen:	Confronta:
+date et taille	date and size	fecha y tamaño	Datum und Größe	data e dimensione
+plus récent	newer	más reciente	neuer	più recente
+nom seul	name only	solo nombre	nur Name	solo nome
+Dans les deux sens	Both directions	En los dos sentidos	In beide Richtungen	In entrambe le direzioni
+Supprimer en trop dans « Vers »	Delete extras in “To”	Eliminar sobrantes en «A»	Überzählige in „Nach“ löschen	Elimina gli extra in «A»
+Fichiers existants seulement	Existing files only	Solo archivos existentes	Nur vorhandene Dateien	Solo file esistenti
+Ignorer les secondes	Ignore seconds	Ignorar los segundos	Sekunden ignorieren	Ignora i secondi
+Compenser l'heure d'été	Compensate daylight saving time	Compensar el horario de verano	Sommerzeit ausgleichen	Compensa l'ora legale
+Exclure les cachés	Exclude hidden	Excluir ocultos	Versteckte ausschließen	Escludi nascosti
+Comparer	Compare	Comparar	Vergleichen	Confronta
+Synchroniser {n} élément(s)	Synchronize {n} item(s)	Sincronizar {n} elemento(s)	{n} Element(e) synchronisieren	Sincronizza {n} elemento/i
+Les dossiers sont déjà identiques.	The folders are already identical.	Las carpetas ya son idénticas.	Die Ordner sind bereits identisch.	Le cartelle sono già identiche.
+copier  De → Vers	copy  From → To	copiar  De → A	kopieren  Von → Nach	copia  Da → A
+copier  Vers → De	copy  To → From	copiar  A → De	kopieren  Nach → Von	copia  A → Da
+supprimer de Vers	delete from To	eliminar de A	in Nach löschen	elimina da A
+{} / {n}   {}   —   ← →  Espace : pause  Échap ou clic : fermer	{} / {n}   {}   —   ← →  Space: pause  Esc or click: close	{} / {n}   {}   —   ← →  Espacio: pausa  Esc o clic: cerrar	{} / {n}   {}   —   ← →  Leertaste: Pause  Esc oder Klick: schließen	{} / {n}   {}   —   ← →  Spazio: pausa  Esc o clic: chiudi
+Épinglés de Windows	Windows pinned	Anclados de Windows	In Windows angeheftet	Elementi aggiunti di Windows
+Cloud (OneDrive, Dropbox…)	Cloud (OneDrive, Dropbox…)	Nube (OneDrive, Dropbox…)	Cloud (OneDrive, Dropbox…)	Cloud (OneDrive, Dropbox…)
+Bibliothèques	Libraries	Bibliotecas	Bibliotheken	Raccolte di Windows
+Mes dossiers	My folders	Mis carpetas	Meine Ordner	Le mie cartelle
+Indiquez une adresse comme ftp://serveur.exemple/dossier (ou sftp://…)	Enter an address like ftp://server.example/folder (or sftp://…)	Indique una dirección como ftp://servidor.ejemplo/carpeta (o sftp://…)	Adresse wie ftp://server.beispiel/ordner (oder sftp://…) eingeben	Indica un indirizzo come ftp://server.esempio/cartella (o sftp://…)
+N'écrivez pas le mot de passe : Windows le demandera	Don't type the password: Windows will ask for it	No escriba la contraseña: Windows la pedirá	Kein Passwort eintippen: Windows fragt danach	Non scrivere la password: la chiederà Windows
+Rubriques affichées (flèches : monter, descendre)	Shown sections (arrows: move up, down)	Secciones mostradas (flechas: subir, bajar)	Angezeigte Rubriken (Pfeile: hoch, runter)	Sezioni mostrate (frecce: su, giù)
+Fichiers récents (sous Accueil)	Recent files (under Home)	Archivos recientes (bajo Inicio)	Zuletzt verwendet (unter Start)	File recenti (sotto Home)
+Remettre un élément retiré	Restore a removed item	Recuperar un elemento quitado	Entferntes Element wiederherstellen	Ripristina un elemento rimosso
+Favori : {}	Favorite: {}	Favorito: {}	Favorit: {}	Preferito: {}
+Site : {s}	Site: {s}	Sitio: {s}	Seite: {s}	Sito: {s}
+Ajouter le dossier courant à « Mes dossiers »	Add the current folder to “My folders”	Añadir la carpeta actual a «Mis carpetas»	Aktuellen Ordner zu „Meine Ordner“ hinzufügen	Aggiungi la cartella corrente a «Le mie cartelle»
+Ajouter un site FTP…	Add an FTP site…	Añadir un sitio FTP…	FTP-Seite hinzufügen…	Aggiungi un sito FTP…
+Rétablir l'arborescence par défaut	Reset the tree to default	Restablecer el árbol	Baum auf Standard zurücksetzen	Ripristina l'albero predefinito
+Ouvrir dans l'autre panneau	Open in the other pane	Abrir en el otro panel	Im anderen Bereich öffnen	Apri nell'altro riquadro
+Retirer de l'arborescence	Remove from the tree	Quitar del árbol	Aus dem Baum entfernen	Rimuovi dall'albero
+Masquer « Fichiers récents »	Hide “Recent files”	Ocultar «Archivos recientes»	„Zuletzt verwendet“ ausblenden	Nascondi «File recenti»
+Renommer la collection…	Rename collection…	Renombrar la colección…	Sammlung umbenennen…	Rinomina raccolta…
+Supprimer la collection	Delete collection	Eliminar la colección	Sammlung löschen	Elimina raccolta
+Monter la rubrique	Move section up	Subir la sección	Rubrik nach oben	Sposta su la sezione
+Descendre la rubrique	Move section down	Bajar la sección	Rubrik nach unten	Sposta giù la sezione
+Masquer la rubrique	Hide section	Ocultar la sección	Rubrik ausblenden	Nascondi sezione
+Pour le remettre : menu en haut de l'arborescence → Fichiers récents	To bring it back: menu at the top of the tree → Recent files	Para recuperarlo: menú arriba del árbol → Archivos recientes	Zurückholen: Menü oben im Baum → Zuletzt verwendet	Per ripristinarlo: menu in cima all'albero → File recenti
+{n} script(s) ajouté(s) : clic droit → Scripts pour les lancer	{n} script(s) added: right-click → Scripts to run them	{n} script(s) añadido(s): clic derecho → Scripts para ejecutarlos	{n} Skript(e) hinzugefügt: Rechtsklick → Skripte zum Starten	{n} script aggiunto/i: clic destro → Script per avviarli
+{n} scripts ajoutés : refaites un clic droit → Scripts	{n} scripts added: right-click → Scripts again	{n} scripts añadidos: vuelva a hacer clic derecho → Scripts	{n} Skripte hinzugefügt: erneut Rechtsklick → Skripte	{n} script aggiunti: rifai clic destro → Script
+Dossier inaccessible : {}	Folder not accessible: {}	Carpeta inaccesible: {}	Ordner nicht zugänglich: {}	Cartella inaccessibile: {}
+Fichiers récents	Recent files	Archivos recientes	Zuletzt verwendet	File recenti
+Aucun dossier épinglé	No pinned folder	Ninguna carpeta anclada	Kein angehefteter Ordner	Nessuna cartella aggiunta
+Aucun favori	No favorite	Ningún favorito	Keine Favoriten	Nessun preferito
+Aucun ordinateur visible	No computer visible	Ningún equipo visible	Kein Computer sichtbar	Nessun computer visibile
+Se connecter…	Connect…	Conectar…	Verbinden…	Connetti…
+Cloud	Cloud	Nube	Cloud	Cloud
+Aucune bibliothèque	No library	Ninguna biblioteca	Keine Bibliothek	Nessuna raccolta
+Ouvrir dans le panneau actif	Open in the active pane	Abrir en el panel activo	Im aktiven Bereich öffnen	Apri nel riquadro attivo
+Retirer ce site	Remove this site	Quitar este sitio	Diese Seite entfernen	Rimuovi questo sito
+Ajouter un site…	Add a site…	Añadir un sitio…	Seite hinzufügen…	Aggiungi un sito…
+Clic droit pour créer une collection	Right-click to create a collection	Clic derecho para crear una colección	Rechtsklick, um eine Sammlung zu erstellen	Clic destro per creare una raccolta
+Clic droit sur un dossier pour l'ajouter	Right-click a folder to add it	Clic derecho en una carpeta para añadirla	Rechtsklick auf einen Ordner zum Hinzufügen	Clic destro su una cartella per aggiungerla
+Collection : {name}	Collection: {name}	Colección: {name}	Sammlung: {name}	Raccolta: {name}
+Lecture non disponible sur ce système	Playback not available on this system	Reproducción no disponible en este sistema	Wiedergabe auf diesem System nicht verfügbar	Riproduzione non disponibile su questo sistema
+Lecture impossible	Can't play this file	No se puede reproducir	Wiedergabe nicht möglich	Impossibile riprodurre
+mémoire	memory	memoria	Speicher	memoria
+Titre	Title	Título	Titel	Titolo
+Sujet	Subject	Asunto	Betreff	Oggetto
+Auteurs	Authors	Autores	Autoren	Autori
+Commentaires	Comments	Comentarios	Kommentare	Commenti
+Mots clés	Keywords	Palabras clave	Stichwörter	Parole chiave
+Note (étoiles)	Rating (stars)	Valoración (estrellas)	Bewertung (Sterne)	Valutazione (stelle)
+Catégories	Categories	Categorías	Kategorien	Categorie
+Statut	Status	Estado	Status	Stato
+Société	Company	Empresa	Firma	Società
+Responsable	Manager	Responsable	Verantwortlich	Responsabile
+Langue	Language	Idioma	Sprache	Lingua
+Marque de l'appareil	Camera maker	Marca de la cámara	Kamerahersteller	Marca fotocamera
+Modèle de l'appareil	Camera model	Modelo de la cámara	Kameramodell	Modello fotocamera
+Objectif	Lens	Objetivo	Objektiv	Obiettivo
+Artiste	Artist	Artista	Interpret	Artista
+Artiste de l'album	Album artist	Artista del álbum	Albuminterpret	Artista dell'album
+Album	Album	Álbum	Album	Album
+Genre	Genre	Género	Genre	Genere
+Année	Year	Año	Jahr	Anno
+Piste	Track	Pista	Titelnummer	Traccia
+Compositeurs	Composers	Compositores	Komponisten	Compositori
+Chef d'orchestre	Conductor	Director de orquesta	Dirigent	Direttore d'orchestra
+Disque (partie d'un ensemble)	Disc (part of a set)	Disco (parte de un conjunto)	CD-Nummer (Teil eines Sets)	Disco (parte di un set)
+Battements par minute	Beats per minute	Pulsaciones por minuto	Schläge pro Minute	Battiti al minuto
+Ambiance	Mood	Ambiente	Stimmung	Atmosfera
+Paroles	Lyrics	Letra	Liedtext	Testo
+Sous-titre	Subtitle	Subtítulo	Untertitel	Sottotitolo
+Réalisateurs	Directors	Directores	Regie	Registi
+Producteurs	Producers	Productores	Produzenten	Produttori
+Scénaristes	Writers	Guionistas	Drehbuchautoren	Sceneggiatori
+Éditeur	Publisher	Editor	Herausgeber	Editore
+Encodé par	Encoded by	Codificado por	Kodiert von	Codificato da
+Modification des métadonnées : Windows seulement	Editing metadata: Windows only	Editar metadatos: solo Windows	Metadaten bearbeiten: nur Windows	Modifica metadati: solo Windows
+Ce fichier n'accepte pas de métadonnées (ou il est protégé)	This file doesn't accept metadata (or it is protected)	Este archivo no admite metadatos (o está protegido)	Diese Datei akzeptiert keine Metadaten (oder ist geschützt)	Questo file non accetta metadati (o è protetto)
+{label} : non pris en charge par ce type de fichier ({})	{label}: not supported by this file type ({})	{label}: no compatible con este tipo de archivo ({})	{label}: von diesem Dateityp nicht unterstützt ({})	{label}: non supportato da questo tipo di file ({})
+Enregistrement impossible : {}	Couldn't save: {}	No se pudo guardar: {}	Speichern nicht möglich: {}	Impossibile salvare: {}
+interrompu : l'archive n'a pas été modifiée	interrupted: the archive wasn't modified	interrumpido: el archivo no se modificó	abgebrochen: Archiv wurde nicht geändert	interrotto: l'archivio non è stato modificato
+Seuls les fichiers ZIP peuvent être modifiés	Only ZIP files can be modified	Solo se pueden modificar archivos ZIP	Nur ZIP-Dateien können geändert werden	Si possono modificare solo i file ZIP
+Cette archive est en lecture seule	This archive is read-only	Este archivo es de solo lectura	Dieses Archiv ist schreibgeschützt	Questo archivio è di sola lettura
+Impossible de remplacer l'archive (est-elle ouverte ailleurs ?) : {e}	Couldn't replace the archive (is it open elsewhere?): {e}	No se pudo reemplazar el archivo (¿está abierto en otro sitio?): {e}	Archiv konnte nicht ersetzt werden (anderswo geöffnet?): {e}	Impossibile sostituire l'archivio (è aperto altrove?): {e}
+« {name} » existe déjà dans l'archive	“{name}” already exists in the archive	«{name}» ya existe en el archivo	„{name}“ existiert bereits im Archiv	«{name}» esiste già nell'archivio
+Ce nom existe déjà dans l'archive	This name already exists in the archive	Este nombre ya existe en el archivo	Dieser Name existiert bereits im Archiv	Questo nome esiste già nell'archivio
+Une archive ne peut pas être ajoutée à elle-même	An archive can't be added to itself	No se puede añadir un archivo a sí mismo	Ein Archiv kann nicht sich selbst hinzugefügt werden	Un archivio non può essere aggiunto a se stesso
+pas	step	paso	Schritt	passo
+{} sur {}	{} of {}	{} de {}	{} von {}	{} di {}
+introuvable	not found	no encontrado	nicht gefunden	non trovato
+octet	byte	byte	Byte	byte
+octets	bytes	bytes	Bytes	byte
+MAJUSCULES	UPPERCASE	MAYÚSCULAS	GROSSBUCHSTABEN	MAIUSCOLO
+minuscules	lowercase	minúsculas	kleinbuchstaben	minuscolo
+{} fichiers	{} files	{} archivos	{} Dateien	{} file
+taille	size	tamaño	Größe	dimensione
+contenu	content	contenido	Inhalt	contenuto
+Afficher dans OpenPane	Show in OpenPane	Mostrar en OpenPane	In OpenPane anzeigen	Mostra in OpenPane
+Ajouter OpenPane au clic droit de Windows	Add OpenPane to the Windows right-click menu	Añadir OpenPane al clic derecho de Windows	OpenPane ins Windows-Rechtsklickmenü einfügen	Aggiungi OpenPane al clic destro di Windows
+Sur les fichiers, les dossiers, les disques et le Bureau. Sous Windows 11 : dans « Afficher plus d'options ».	On files, folders, drives and the desktop. On Windows 11: under “Show more options”.	En archivos, carpetas, discos y el escritorio. En Windows 11: en «Mostrar más opciones».	Bei Dateien, Ordnern, Laufwerken und dem Desktop. Unter Windows 11: bei „Weitere Optionen anzeigen“.	Su file, cartelle, dischi e desktop. In Windows 11: in «Mostra altre opzioni».
+OpenPane est dans le clic droit de Windows	OpenPane is in the Windows right-click menu	OpenPane está en el clic derecho de Windows	OpenPane ist im Windows-Rechtsklickmenü	OpenPane è nel clic destro di Windows
+OpenPane n'est plus dans le clic droit de Windows	OpenPane is no longer in the Windows right-click menu	OpenPane ya no está en el clic derecho de Windows	OpenPane ist nicht mehr im Windows-Rechtsklickmenü	OpenPane non è più nel clic destro di Windows

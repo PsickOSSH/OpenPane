@@ -1,0 +1,23 @@
+# Fichiers produits par la compilation
+/target/
+**/target/
+# L'installateur se publie dans les Releases, pas dans le code
+/installer/output/
+
+# Captures d'écran d'essai (elles montrent vos dossiers personnels)
+/shots/
+
+# Notes de travail, gardées sur votre PC
+/A-FAIRE.md
+/MECHANICS.md
+/mechanics.json
+
+# Fichiers temporaires de Windows et des éditeurs
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.tmp
+*.log
