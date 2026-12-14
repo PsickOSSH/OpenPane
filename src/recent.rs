@@ -80,6 +80,19 @@ fn from_windows() -> Vec<PathBuf> {
         .collect()
 }
 
+/// Dossier désigné par un raccourci Windows, pour l'ouvrir dans l'application.
+pub fn folder_behind(link: &std::path::Path) -> Option<PathBuf> {
+    if !link.extension().is_some_and(|x| x.eq_ignore_ascii_case("lnk")) {
+        return None;
+    }
+    target_of(link).filter(|t| t.is_dir())
+}
+
+#[cfg(not(windows))]
+fn target_of(_: &std::path::Path) -> Option<PathBuf> {
+    None
+}
+
 /// Fichier désigné par un raccourci Windows.
 #[cfg(windows)]
 fn target_of(link: &std::path::Path) -> Option<PathBuf> {
@@ -104,6 +117,29 @@ fn target_of(link: &std::path::Path) -> Option<PathBuf> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[cfg(windows)]
+    #[test]
+    fn a_shortcut_to_a_folder_leads_to_it() {
+        let root = crate::archive::temp_dir("raccourci").unwrap();
+        let folder = root.join("cible");
+        std::fs::create_dir(&folder).unwrap();
+        let link = root.join("vers la cible.lnk");
+        let script = "$l = (New-Object -ComObject WScript.Shell).CreateShortcut($env:OPENPANE_LINK); \
+                      $l.TargetPath = $env:OPENPANE_TARGET; $l.Save()";
+        let made = std::process::Command::new("powershell.exe")
+            .args(["-NoProfile", "-Command", script])
+            .env("OPENPANE_LINK", &link)
+            .env("OPENPANE_TARGET", &folder)
+            .status()
+            .unwrap();
+        assert!(made.success());
+        // Le dossier temporaire peut être écrit sous deux formes : on compare les vrais chemins.
+        let found = folder_behind(&link).expect("le dossier visé");
+        assert_eq!(std::fs::canonicalize(found).unwrap(), std::fs::canonicalize(&folder).unwrap());
+        assert_eq!(folder_behind(&folder), None);
+        std::fs::remove_dir_all(root).unwrap();
+    }
 
     #[test]
     fn the_last_opened_comes_first_without_duplicates() {

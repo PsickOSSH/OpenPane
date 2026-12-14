@@ -979,6 +979,13 @@ impl App {
             return;
         }
         let on_phone = crate::phone::is_phone(&e.path);
+        // Un raccourci vers un dossier s'ouvre ici : Windows l'enverrait à l'Explorateur.
+        if archive.is_none() && !on_phone && !vfs::is_ftp(&e.path) {
+            if let Some(folder) = crate::recent::folder_behind(&e.path) {
+                self.panes[side].tab_mut().navigate(folder);
+                return;
+            }
+        }
         if archive.is_none() && !on_phone && !vfs::is_ftp(&e.path) && vfs::is_archive_name(&e.path) {
             match self.archive_open {
                 ArchiveOpen::Browse => self.panes[side].tab_mut().navigate(e.path.clone()),
