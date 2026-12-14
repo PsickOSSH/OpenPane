@@ -255,6 +255,20 @@ fn deletion_report(meter: Meter, bar: bool, emptying: bool) -> crate::recycle::R
     })
 }
 
+/// Windows refuse-t-il que l'on crée un fichier (ou un dossier) ici ? On essaie, puis on retire.
+fn locked(folder: Option<&Path>, for_folder: bool) -> bool {
+    let Some(folder) = folder.filter(|f| cfg!(windows) && f.is_dir()) else { return false };
+    let probe = folder.join(format!(".openpane-droits-{}", std::process::id()));
+    let made = if for_folder { fs::create_dir(&probe) } else { File::options().write(true).create_new(true).open(&probe).map(drop) };
+    match made {
+        Ok(()) => {
+            let _ = if for_folder { fs::remove_dir(&probe) } else { fs::remove_file(&probe) };
+            false
+        }
+        Err(e) => e.kind() == io::ErrorKind::PermissionDenied,
+    }
+}
+
 fn unix_now() -> i64 {
     SystemTime::now().duration_since(SystemTime::UNIX_EPOCH).map(|d| d.as_secs() as i64).unwrap_or(0)
 }
@@ -327,6 +341,12 @@ fn run(job: Job, ctx: &mut Ctx) -> Option<Undo> {
     match job {
         Job::Transfer { items, moving, conflict } => {
             ctx.conflict = conflict;
+            // Ce qui touche un dossier où vous n'avez pas le droit d'écrire est confié à Windows,
+            // qui demande l'autorisation d'administrateur.
+            let (protected, items): (Vec<Pair>, Vec<Pair>) = items.into_iter().partition(|p| {
+                let folder = p.from.is_dir();
+                locked(p.to.parent(), folder) || (moving && locked(p.from.parent(), folder))
+            });
             // Un déplacement sur le même lecteur est instantané : pas de total.
             let drive = |p: &Path| p.components().next().map(|c| c.as_os_str().to_ascii_lowercase());
             let by_bytes = !moving || items.iter().any(|p| drive(&p.from) != drive(&p.to));
@@ -347,6 +367,25 @@ fn run(job: Job, ctx: &mut Ctx) -> Option<Undo> {
                     ctx.meter.add(1);
                 }
             }
+            if !protected.is_empty() && !ctx.cancelled() {
+                ctx.progress(tr("En attente de l'autorisation d'administrateur…"));
+                let tasks: Vec<_> = protected
+                    .into_iter()
+                    .map(|p| {
+                        // Copier sur place : un nom libre, comme d'habitude.
+                        let to = if same_path(&p.from, &p.to) { free_name(&p.to) } else { p.to };
+                        if moving {
+                            crate::elevated::Task::Move(p.from, to)
+                        } else {
+                            crate::elevated::Task::Copy(p.from, to)
+                        }
+                    })
+                    .collect();
+                match crate::elevated::run(&tasks) {
+                    Ok(()) => ctx.count += tasks.len(),
+                    Err(e) => ctx.errors.push(e),
+                }
+            }
             if !moving {
                 return created_undo(ctx);
             }
@@ -361,6 +400,16 @@ fn run(job: Job, ctx: &mut Ctx) -> Option<Undo> {
             let since = unix_now() - 2;
             let mut gone = Vec::new();
             if permanent {
+                let (protected, items): (Vec<PathBuf>, Vec<PathBuf>) = items.into_iter().partition(|p| locked(p.parent(), p.is_dir()));
+                if !protected.is_empty() {
+                    ctx.progress(tr("En attente de l'autorisation d'administrateur…"));
+                    let tasks: Vec<_> =
+                        protected.into_iter().map(|item| crate::elevated::Task::Delete { item, permanent: true }).collect();
+                    match crate::elevated::run(&tasks) {
+                        Ok(()) => ctx.count += tasks.len(),
+                        Err(e) => ctx.errors.push(e),
+                    }
+                }
                 ctx.total_items(items.len() as u64);
                 for p in items {
                     if ctx.cancelled() {

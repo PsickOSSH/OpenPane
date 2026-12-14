@@ -250,21 +250,35 @@ pub fn open_with_system(path: &Path) -> Result<(), String> {
     open_default(path)
 }
 
-/// Ouvre un fichier avec le programme associé.
+/// Ouvre un fichier avec le programme associé, exactement comme « Ouvrir » du clic droit : les
+/// avertissements de Windows (programme inconnu, demande d'administrateur) s'affichent.
 #[cfg(windows)]
 pub fn open_default(path: &Path) -> Result<(), String> {
-    use windows_sys::Win32::UI::Shell::ShellExecuteW;
+    use windows::core::PCWSTR;
+    use windows::Win32::Foundation::ERROR_CANCELLED;
+    use windows::Win32::UI::Shell::{ShellExecuteExW, SEE_MASK_INVOKEIDLIST, SHELLEXECUTEINFOW};
+    use windows::Win32::UI::WindowsAndMessaging::{GetForegroundWindow, SW_SHOWNORMAL};
+
     let file = wide(path);
     let dir = wide(path.parent().unwrap_or(path));
-    let verb: Vec<u16> = "open\0".encode_utf16().collect();
-    // SAFETY: toutes les chaînes sont terminées par zéro.
-    let r = unsafe {
-        ShellExecuteW(std::ptr::null_mut(), verb.as_ptr(), file.as_ptr(), std::ptr::null(), dir.as_ptr(), 1)
+    // Une adresse Internet n'est pas un fichier : Windows l'ouvre directement.
+    let address = path.as_os_str().to_string_lossy().starts_with("https://");
+    let mut info = SHELLEXECUTEINFOW {
+        cbSize: std::mem::size_of::<SHELLEXECUTEINFOW>() as u32,
+        fMask: if address { 0 } else { SEE_MASK_INVOKEIDLIST },
+        // SAFETY: la fenêtre au premier plan porte les avertissements de Windows.
+        hwnd: unsafe { GetForegroundWindow() },
+        lpFile: PCWSTR(file.as_ptr()),
+        lpDirectory: if address { PCWSTR::null() } else { PCWSTR(dir.as_ptr()) },
+        nShow: SW_SHOWNORMAL.0,
+        ..Default::default()
     };
-    if r as usize > 32 {
-        Ok(())
-    } else {
-        Err(tr("Windows n'a pas pu ouvrir ce fichier").into())
+    // SAFETY: structure complète, chaînes terminées par zéro et vivantes pendant l'appel.
+    match unsafe { ShellExecuteExW(&mut info) } {
+        Ok(()) => Ok(()),
+        // La personne a répondu « Non » : ce n'est pas une erreur.
+        Err(e) if e.code() == ERROR_CANCELLED.to_hresult() => Ok(()),
+        Err(_) => Err(tr("Windows n'a pas pu ouvrir ce fichier").into()),
     }
 }
 
@@ -295,5 +309,26 @@ pub fn root_dir() -> PathBuf {
         PathBuf::from("C:\\")
     } else {
         PathBuf::from("/")
+    }
+}
+
+#[cfg(all(test, windows))]
+mod launch_tests {
+    /// Lance vraiment un petit programme d'essai : `cargo test really_launches -- --ignored`.
+    #[test]
+    #[ignore]
+    fn really_launches() {
+        let root = crate::archive::temp_dir("lancement").unwrap();
+        let script = root.join("essai à lancer.cmd");
+        std::fs::write(&script, "@echo off\r\necho ok> fait.txt\r\n").unwrap();
+        super::open_default(&script).unwrap();
+        let mark = root.join("fait.txt");
+        for _ in 0..50 {
+            if mark.exists() {
+                break;
+            }
+            std::thread::sleep(std::time::Duration::from_millis(100));
+        }
+        assert!(mark.exists(), "le programme a tourné, dans son dossier");
     }
 }

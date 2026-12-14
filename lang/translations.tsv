@@ -954,3 +954,5 @@ Envoi à la corbeille : {name}	Moving to the Recycle Bin: {name}	Enviando a la p
  — reste {} min {:02} s	 — {} min {:02} s left	 — quedan {} min {:02} s	 — noch {} Min. {:02} s	 — restano {} min {:02} s
 Suppression : {name}	Deleting: {name}	Eliminando: {name}	Löschen: {name}	Eliminazione: {name}
 Vidage interrompu : une partie reste dans la corbeille	Emptying stopped: some items are still in the Recycle Bin	Vaciado interrumpido: parte sigue en la papelera	Leeren abgebrochen: ein Teil bleibt im Papierkorb	Svuotamento interrotto: parte resta nel Cestino
+En attente de l'autorisation d'administrateur…	Waiting for administrator permission…	Esperando el permiso de administrador…	Warten auf Administratorberechtigung…	In attesa dell'autorizzazione di amministratore…
+Autorisation d'administrateur refusée ou opération interrompue	Administrator permission refused or operation stopped	Permiso de administrador rechazado u operación interrumpida	Administratorberechtigung verweigert oder Vorgang abgebrochen	Autorizzazione di amministratore negata o operazione interrotta

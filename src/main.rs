@@ -14,6 +14,7 @@ mod defaultmgr;
 mod dialogs;
 mod docview;
 mod emptybin;
+mod elevated;
 mod colorrules;
 mod columns;
 mod compare;

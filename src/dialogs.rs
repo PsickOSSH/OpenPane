@@ -71,6 +71,16 @@ pub(crate) fn rename_entry(app: &mut App, entry: &Entry, name: &str) {
                 app.labels_renamed(&entry.path, &to);
                 app.remember(Undo::Rename(vec![(entry.path.clone(), to)]));
             }
+            // Faute de droits : Windows les demande et renomme lui-même.
+            Err(e) if crate::elevated::refused(&e) => {
+                match crate::elevated::run(&[crate::elevated::Task::Rename(entry.path.clone(), name.to_string())]) {
+                    Ok(()) => {
+                        app.path_renamed(&entry.path, &to);
+                        app.labels_renamed(&entry.path, &to);
+                    }
+                    Err(e) => app.say(e),
+                }
+            }
             Err(e) => app.say(e),
         }
         app.refresh_all();

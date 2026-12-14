@@ -41,7 +41,7 @@ fn run(items: &[PathBuf], report: Report, bin: bool) -> Result<(), String> {
     use windows::Win32::System::Com::{CoCreateInstance, CoInitializeEx, IBindCtx, CLSCTX_ALL, COINIT_APARTMENTTHREADED};
     use windows::Win32::UI::Shell::{
         FileOperation, IFileOperation, IFileOperationProgressSink, IShellItem, SHCreateItemFromParsingName, FOFX_EARLYFAILURE,
-        FOFX_RECYCLEONDELETE, FOF_ALLOWUNDO, FOF_NOCONFIRMATION, FOF_NOERRORUI, FOF_SILENT, FOF_WANTNUKEWARNING,
+        FOFX_RECYCLEONDELETE, FOFX_SHOWELEVATIONPROMPT, FOF_ALLOWUNDO, FOF_NOCONFIRMATION, FOF_NOERRORUI, FOF_SILENT, FOF_WANTNUKEWARNING,
     };
 
     let fail = |e: windows::core::Error| e.message();
@@ -52,7 +52,9 @@ fn run(items: &[PathBuf], report: Report, bin: bool) -> Result<(), String> {
         let mut flags = FOF_SILENT | FOF_NOCONFIRMATION | FOF_NOERRORUI;
         if bin {
             // Jamais de suppression définitive sans demander.
-            flags |= FOF_ALLOWUNDO | FOFX_RECYCLEONDELETE | FOF_WANTNUKEWARNING | FOFX_EARLYFAILURE;
+            flags |= FOF_ALLOWUNDO | FOFX_RECYCLEONDELETE | FOF_WANTNUKEWARNING | FOFX_EARLYFAILURE
+                // Faute de droits : Windows demande l'autorisation d'administrateur.
+                | FOFX_SHOWELEVATIONPROMPT;
         }
         work.SetOperationFlags(flags).map_err(fail)?;
         let listener: IFileOperationProgressSink = sink::Sink(report).into();
