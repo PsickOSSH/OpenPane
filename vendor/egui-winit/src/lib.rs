@@ -424,7 +424,7 @@ impl State {
             }
             WindowEvent::HoveredFile(path) => {
                 self.egui_input.hovered_files.push(egui::HoveredFile {
-                    path: Some(stage_temp_drop(path)),
+                    path: Some(path.clone()),
                     ..Default::default()
                 });
                 EventResponse {
@@ -442,7 +442,8 @@ impl State {
             WindowEvent::DroppedFile(path) => {
                 self.egui_input.hovered_files.clear();
                 self.egui_input.dropped_files.push(egui::DroppedFile {
-                    path: Some(path.clone()),
+                    // Tout de suite : 7-Zip efface ses fichiers dès que le dépôt est fini.
+                    path: Some(stage_temp_drop(path)),
                     ..Default::default()
                 });
                 EventResponse {

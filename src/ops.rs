@@ -118,6 +118,10 @@ pub struct Progress {
     pub done: u64,
     /// 0 = inconnu.
     pub total: u64,
+    /// `done` et `total` sont les unités de travail de Windows (suppression), pas des octets.
+    pub work: bool,
+    /// Fichiers et dossiers que Windows a commencé à traiter.
+    pub handled: u64,
     /// Le total compte des éléments (déplacement instantané), pas des octets.
     pub items: bool,
 }
@@ -218,6 +222,37 @@ impl Ctx {
             self.created.push(p.to_path_buf());
         }
     }
+}
+
+/// Traduit les nouvelles de Windows en barre de progression ; `bar` : suivre aussi son
+/// avancement (sinon la barre compte les éléments demandés).
+fn deletion_report(meter: Meter, bar: bool, emptying: bool) -> crate::recycle::Report {
+    use crate::recycle::Step;
+    Box::new(move |step| {
+        if let Ok(mut state) = meter.progress.lock() {
+            match step {
+                Step::Item { name, permanent } => {
+                    state.handled += 1;
+                    state.current = if emptying {
+                        tf!("Suppression : {name}")
+                    } else if permanent {
+                        tf!("Suppression définitive (trop gros pour la corbeille) : {name}")
+                    } else {
+                        tf!("Envoi à la corbeille : {name}")
+                    };
+                }
+                Step::Work { done, total } if bar && total > 0 => {
+                    state.work = true;
+                    state.done = done;
+                    state.total = total;
+                }
+                Step::Work { .. } => {}
+            }
+        }
+        meter.wake(false);
+        // Pause et « Interrompre » agissent aussi ici.
+        meter.go_on()
+    })
 }
 
 fn unix_now() -> i64 {
@@ -346,10 +381,12 @@ fn run(job: Job, ctx: &mut Ctx) -> Option<Undo> {
                         break;
                     }
                     ctx.progress(tf!("Envoi à la corbeille : {}", group[0].display()));
-                    if crate::recycle::delete(group).is_ok() {
+                    // Avec un seul paquet, la barre suit ce que Windows dit de son avancement.
+                    let report = deletion_report(ctx.meter.clone(), items.len() <= 100, false);
+                    if crate::recycle::delete_reporting(group, report).is_ok() {
                         ctx.count += group.len();
                         gone.extend_from_slice(group);
-                    } else {
+                    } else if !ctx.cancelled() {
                         // Un élément pose problème : un par un, pour dire lequel.
                         for p in group {
                             if fs::symlink_metadata(p).is_err() {
@@ -433,7 +470,12 @@ fn run(job: Job, ctx: &mut Ctx) -> Option<Undo> {
         }
         Job::EmptyTrash => {
             ctx.progress(tr("Vidage de la corbeille…"));
-            match crate::recycle::empty() {
+            // La barre part de zéro, avant même que Windows ait compté.
+            if let Ok(mut state) = ctx.meter.progress.lock() {
+                state.work = true;
+                state.total = 1;
+            }
+            match crate::recycle::empty_reporting(deletion_report(ctx.meter.clone(), true, true)) {
                 Ok(count) => ctx.count = count,
                 Err(e) => ctx.errors.push(e),
             }

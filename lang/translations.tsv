@@ -933,3 +933,24 @@ Ajouter OpenPane au clic droit de Windows	Add OpenPane to the Windows right-clic
 Sur les fichiers, les dossiers, les disques et le Bureau. Sous Windows 11 : dans « Afficher plus d'options ».	On files, folders, drives and the desktop. On Windows 11: under “Show more options”.	En archivos, carpetas, discos y el escritorio. En Windows 11: en «Mostrar más opciones».	Bei Dateien, Ordnern, Laufwerken und dem Desktop. Unter Windows 11: bei „Weitere Optionen anzeigen“.	Su file, cartelle, dischi e desktop. In Windows 11: in «Mostra altre opzioni».
 OpenPane est dans le clic droit de Windows	OpenPane is in the Windows right-click menu	OpenPane está en el clic derecho de Windows	OpenPane ist im Windows-Rechtsklickmenü	OpenPane è nel clic destro di Windows
 OpenPane n'est plus dans le clic droit de Windows	OpenPane is no longer in the Windows right-click menu	OpenPane ya no está en el clic derecho de Windows	OpenPane ist nicht mehr im Windows-Rechtsklickmenü	OpenPane non è più nel clic destro di Windows
+La vérification a échoué	The check failed	La comprobación falló	Die Prüfung ist fehlgeschlagen	Verifica non riuscita
+Impossible de joindre GitHub : {e}	Couldn't reach GitHub: {e}	No se pudo contactar con GitHub: {e}	GitHub nicht erreichbar: {e}	Impossibile contattare GitHub: {e}
+Réponse de GitHub illisible	Unreadable answer from GitHub	Respuesta de GitHub ilegible	Antwort von GitHub nicht lesbar	Risposta di GitHub illeggibile
+Aucune version publiée pour le moment	No version published yet	Aún no hay ninguna versión publicada	Noch keine Version veröffentlicht	Nessuna versione pubblicata per ora
+GitHub a refusé la demande (code {status})	GitHub refused the request (code {status})	GitHub rechazó la petición (código {status})	GitHub hat die Anfrage abgelehnt (Code {status})	GitHub ha rifiutato la richiesta (codice {status})
+Version {}	Version {}	Versión {}	Version {}	Versione {}
+Rechercher une mise à jour	Check for updates	Buscar actualizaciones	Nach Updates suchen	Cerca aggiornamenti
+Chercher les mises à jour au démarrage	Check for updates at startup	Buscar actualizaciones al iniciar	Beim Start nach Updates suchen	Cerca aggiornamenti all'avvio
+Mise à jour disponible : version {}	Update available: version {}	Actualización disponible: versión {}	Update verfügbar: Version {}	Aggiornamento disponibile: versione {}
+Vous avez la version {VERSION}.	You have version {VERSION}.	Tiene la versión {VERSION}.	Sie haben Version {VERSION}.	Hai la versione {VERSION}.
+Nouveautés	What's new	Novedades	Neuerungen	Novità
+Aucune note pour cette version.	No notes for this version.	Sin notas para esta versión.	Keine Hinweise zu dieser Version.	Nessuna nota per questa versione.
+Télécharger	Download	Descargar	Herunterladen	Scarica
+Plus tard	Later	Más tarde	Später	Più tardi
+Vous avez la dernière version	You have the latest version	Tiene la última versión	Sie haben die neueste Version	Hai l'ultima versione
+Recherche de mise à jour	Update check	Búsqueda de actualizaciones	Update-Suche	Ricerca aggiornamenti
+Envoi à la corbeille : {name}	Moving to the Recycle Bin: {name}	Enviando a la papelera: {name}	In den Papierkorb: {name}	Spostamento nel Cestino: {name}
+{} élément(s) traité(s)	{} item(s) processed	{} elemento(s) procesado(s)	{} Element(e) verarbeitet	{} elemento/i elaborato/i
+ — reste {} min {:02} s	 — {} min {:02} s left	 — quedan {} min {:02} s	 — noch {} Min. {:02} s	 — restano {} min {:02} s
+Suppression : {name}	Deleting: {name}	Eliminando: {name}	Löschen: {name}	Eliminazione: {name}
+Vidage interrompu : une partie reste dans la corbeille	Emptying stopped: some items are still in the Recycle Bin	Vaciado interrumpido: parte sigue en la papelera	Leeren abgebrochen: ein Teil bleibt im Papierkorb	Svuotamento interrotto: parte resta nel Cestino

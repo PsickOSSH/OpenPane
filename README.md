@@ -34,6 +34,12 @@ A free, open source dual-pane file manager for Windows, written in Rust with
 - Can replace Explorer to open folders, drives and the Recycle Bin
 - Color labels, OneDrive and Git badges
 
+**Updates**
+- Checks the GitHub releases at startup (can be turned off in *Settings*), shows the new version
+  and its release notes, and opens the installer download when you ask for it
+- To publish a new version: raise `version` in `Cargo.toml`, build the installer, then create a
+  release tagged `v<version>` with the installer attached
+
 **Customization**
 - Follows the system language by default, changeable in *Settings → Language*
 - Light, dark or system theme

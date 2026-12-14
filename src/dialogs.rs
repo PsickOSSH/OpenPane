@@ -32,6 +32,8 @@ pub enum Dialog {
     ConfirmZipDelete { archive: PathBuf, members: Vec<String> },
     ConfirmPhoneDelete { items: Vec<PathBuf> },
     ConfirmEmptyTrash,
+    /// Réponse à la recherche d'une mise à jour.
+    Update(Result<crate::update::Release, String>),
     /// Avertissement avant d'afficher la taille des dossiers.
     ConfirmFolderSizes,
     ConfirmUndo { what: String },
@@ -42,6 +44,37 @@ pub enum Dialog {
 
 fn same_name(a: &Path, b: &Path) -> bool {
     a.to_string_lossy().to_lowercase() == b.to_string_lossy().to_lowercase()
+}
+
+/// Renomme un élément, où qu'il soit : disque, ZIP, serveur ou téléphone.
+pub(crate) fn rename_entry(app: &mut App, entry: &Entry, name: &str) {
+    if crate::phone::is_phone(&entry.path) {
+        if name != entry.name {
+            app.queue(Job::Phone(crate::phone::Op::Rename { item: entry.path.clone(), name: name.to_string() }));
+        }
+    } else if let Some((archive, inner)) = vfs::inside_archive(&entry.path) {
+        if name != entry.name {
+            let change = crate::zipedit::Change::Rename { from: inner, name: name.to_string() };
+            app.queue(Job::ZipEdit { archive, change });
+        }
+    } else if let Some((site, remote)) = vfs::ftp_split(&entry.path) {
+        if name != entry.name {
+            let parent = remote.rsplit_once('/').map(|p| p.0).unwrap_or("");
+            let to = crate::ftp::join(parent, name);
+            app.queue(Job::RemoteRename { site, from: remote, to });
+        }
+    } else if name != entry.name {
+        let to = entry.path.with_file_name(name);
+        match rename_batch(&[(entry.path.clone(), to.clone())]) {
+            Ok(()) => {
+                app.path_renamed(&entry.path, &to);
+                app.labels_renamed(&entry.path, &to);
+                app.remember(Undo::Rename(vec![(entry.path.clone(), to)]));
+            }
+            Err(e) => app.say(e),
+        }
+        app.refresh_all();
+    }
 }
 
 /// Renomme un lot en deux temps (les échanges de noms sont permis) ; tout ou rien.
@@ -195,33 +228,7 @@ pub fn show(app: &mut App, ctx: &egui::Context) {
                 let (ok, cancel) = buttons(ui, tr("Renommer"), check.is_ok());
                 close |= cancel;
                 if (ok || enter) && check.is_ok() {
-                    if crate::phone::is_phone(&entry.path) {
-                        if *name != entry.name {
-                            app.queue(Job::Phone(crate::phone::Op::Rename { item: entry.path.clone(), name: name.clone() }));
-                        }
-                    } else if let Some((archive, inner)) = vfs::inside_archive(&entry.path) {
-                        if *name != entry.name {
-                            let change = crate::zipedit::Change::Rename { from: inner, name: name.clone() };
-                            app.queue(Job::ZipEdit { archive, change });
-                        }
-                    } else if let Some((site, remote)) = vfs::ftp_split(&entry.path) {
-                        if *name != entry.name {
-                            let parent = remote.rsplit_once('/').map(|p| p.0).unwrap_or("");
-                            let to = crate::ftp::join(parent, name);
-                            app.queue(Job::RemoteRename { site, from: remote, to });
-                        }
-                    } else if *name != entry.name {
-                        let to = entry.path.with_file_name(name.as_str());
-                        match rename_batch(&[(entry.path.clone(), to.clone())]) {
-                            Ok(()) => {
-                                app.path_renamed(&entry.path, &to);
-                                app.labels_renamed(&entry.path, &to);
-                                app.remember(Undo::Rename(vec![(entry.path.clone(), to)]));
-                            }
-                            Err(e) => app.say(e),
-                        }
-                        app.refresh_all();
-                    }
+                    rename_entry(app, entry, name);
                     close = true;
                 }
             }
@@ -453,9 +460,14 @@ pub fn show(app: &mut App, ctx: &egui::Context) {
             }
             Dialog::CopyTo { files, dest, moving } => {
                 ui.heading(if *moving { tr("Déplacer vers") } else { tr("Copier vers") });
-                let enter = field(ui, dest);
+                let mut enter = false;
+                ui.horizontal(|ui| {
+                    enter = field(ui, dest);
+                    // Disques, dossiers, téléphones et serveurs.
+                    crate::picker::browse_server_or_disk(ui, "copy-to", dest, None);
+                });
                 let target = PathBuf::from(dest.trim());
-                let exists = vfs::is_ftp(&target) || (target.is_absolute() && target.is_dir());
+                let exists = vfs::is_ftp(&target) || crate::phone::is_phone(&target) || (target.is_absolute() && target.is_dir());
                 if !exists {
                     ui.colored_label(theme::alert(), tr("Indiquez un dossier existant"));
                 }
@@ -735,8 +747,47 @@ pub fn show(app: &mut App, ctx: &egui::Context) {
                     close = true;
                 }
             }
+            Dialog::Update(answer) => {
+                use crate::update::{newer, VERSION};
+                match answer {
+                    Ok(release) if newer(&release.version, VERSION) => {
+                        ui.heading(tf!("Mise à jour disponible : version {}", release.version));
+                        ui.label(RichText::new(tf!("Vous avez la version {VERSION}.")).color(theme::dim()));
+                        ui.add_space(6.0);
+                        ui.label(RichText::new(tr("Nouveautés")).strong());
+                        egui::ScrollArea::vertical().id_salt("release-notes").max_height(280.0).show(ui, |ui| {
+                            let notes = if release.notes.is_empty() { tr("Aucune note pour cette version.") } else { release.notes.as_str() };
+                            ui.label(notes);
+                        });
+                        ui.add_space(10.0);
+                        match choices(ui, "update", &[(tr("Télécharger"), true), (tr("Plus tard"), true)], 0) {
+                            Some(0) => {
+                                if let Err(e) = crate::fs::open_default(Path::new(&release.download)) {
+                                    app.say(e);
+                                }
+                                close = true;
+                            }
+                            Some(_) => close = true,
+                            None => {}
+                        }
+                    }
+                    Ok(_) => {
+                        ui.heading(tr("Vous avez la dernière version"));
+                        ui.label(tf!("Version {}", VERSION));
+                        ui.add_space(10.0);
+                        close |= choices(ui, "update-none", &[(tr("Fermer"), true)], 0).is_some();
+                    }
+                    Err(e) => {
+                        ui.heading(tr("Recherche de mise à jour"));
+                        ui.colored_label(theme::alert(), e.as_str());
+                        ui.add_space(10.0);
+                        close |= choices(ui, "update-failed", &[(tr("Fermer"), true)], 0).is_some();
+                    }
+                }
+            }
             Dialog::Help => {
                 ui.heading(tf!("{APP_NAME} — gestionnaire de fichiers libre"));
+                ui.label(tf!("Version {}", crate::update::VERSION));
                 ui.label(tr("Le panneau bleu est la source, le rouge la destination."));
                 ui.add_space(6.0);
                 egui::Grid::new("help").num_columns(2).striped(true).show(ui, |ui| {

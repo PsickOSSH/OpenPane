@@ -58,9 +58,11 @@ mod scan;
 mod stdprops;
 mod store;
 mod shellmenu;
+mod slowrename;
 mod theme;
 mod tools;
 mod tree;
+mod update;
 mod vfs;
 mod video;
 mod winclip;
@@ -97,6 +99,7 @@ fn main() -> eframe::Result<()> {
     let mut look = None;
     let mut picked = None;
     let mut panels = false;
+    let mut checking = false;
     let mut empty_trash = false;
     let mut comparing = false;
     let mut group: Option<String> = None;
@@ -155,6 +158,9 @@ fn main() -> eframe::Result<()> {
             if let Some(code) = args.next().and_then(|v| v.into_string().ok()) {
                 i18n::set(&code);
             }
+        } else if a == "--update-check" {
+            // Cherche une mise à jour et montre la réponse (essais).
+            checking = true;
         } else if a == "--panels" {
             // Ouvre l'aperçu et les métadonnées.
             panels = true;
@@ -277,6 +283,10 @@ fn main() -> eframe::Result<()> {
                 let here = window.panes[side].tab().path.clone();
                 window.panes[1 - side].tab_mut().navigate(here);
                 window.run(command, side);
+            }
+            // Au démarrage, sauf réglage contraire ; jamais pendant une capture d'essai.
+            if checking || (window.check_updates && !window.is_capture()) {
+                window.updates.check(&cc.egui_ctx, checking);
             }
             Ok(Box::new(window))
         }),

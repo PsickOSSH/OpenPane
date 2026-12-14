@@ -154,6 +154,7 @@ pub struct App {
     /// Rectangle de sélection en cours, et zones qui déplacent un fichier.
     pub marquee: Option<crate::marquee::Marquee>,
     pub handles: Vec<Rect>,
+    pub slow_rename: crate::slowrename::SlowRename,
     release_pointer: bool,
     pasted: bool,
     close_warned: bool,
@@ -173,6 +174,9 @@ pub struct App {
     pub folder_columns: crate::columns::FolderColumns,
     /// Pastilles Git (désactivées au départ).
     pub git_badges: bool,
+    /// Chercher les mises à jour au démarrage.
+    pub check_updates: bool,
+    pub updates: crate::update::Updates,
     /// Comparaison des deux panneaux : pour chacun, les noms présents de l'autre côté.
     pub compare: Option<[crate::compare::Names; 2]>,
     /// Taille des dossiers toujours affichée (calculée en arrière-plan).
@@ -264,6 +268,7 @@ impl App {
         let mut split = 0.5f32;
         let mut show_folder_sizes = false;
         let mut git_badges = false;
+        let mut check_updates = true;
         let mut folder_columns = crate::columns::FolderColumns::default();
         let mut remember_views = true;
         let mut color_rules = Vec::new();
@@ -281,6 +286,7 @@ impl App {
                     "remember_views" => remember_views = on,
                     "folder_sizes" => show_folder_sizes = on,
                     "git_badges" => git_badges = on,
+                    "updates" => check_updates = on,
                     "foldercolumns" => folder_columns.load(v),
                     "split" => split = v.parse::<f32>().map_or(0.5, |s| s.clamp(0.05, 0.95)),
                     "folderview" => folder_views.load(v),
@@ -407,6 +413,7 @@ impl App {
             drop_zones: Vec::new(),
             marquee: None,
             handles: Vec::new(),
+            slow_rename: Default::default(),
             release_pointer: false,
             pasted: false,
             close_warned: false,
@@ -423,6 +430,8 @@ impl App {
             folder_sizes: Default::default(),
             compare: None,
             git_badges,
+            check_updates,
+            updates: Default::default(),
             folder_columns,
             split,
             remember_views,
@@ -530,6 +539,7 @@ impl App {
         text.push_str(&format!("split={:.3}\n", self.split));
         text.push_str(&format!("folder_sizes={}\n", u8::from(self.show_folder_sizes)));
         text.push_str(&format!("git_badges={}\n", u8::from(self.git_badges)));
+        text.push_str(&format!("updates={}\n", u8::from(self.check_updates)));
         for button in &self.buttons {
             text.push_str(&button.line());
             text.push('\n');
@@ -1859,6 +1869,15 @@ impl App {
                     }
                 }
                 ui.separator();
+                ui.label(tf!("Version {}", crate::update::VERSION));
+                if ui.button(tr("Rechercher une mise à jour")).clicked() {
+                    self.updates.check(ui.ctx(), true);
+                    ui.close_menu();
+                }
+                if ui.checkbox(&mut self.check_updates, tr("Chercher les mises à jour au démarrage")).changed() {
+                    self.save_config();
+                }
+                ui.separator();
                 ui.label(tr("Thème"));
                 for (choice, label) in [
                     (egui::ThemePreference::System, tr("Celui de Windows")),
@@ -2649,7 +2668,7 @@ impl App {
     }
 
     fn keyboard(&mut self, ctx: &egui::Context) {
-        if self.dialog.is_some() || self.tools.open() || self.asking() || ctx.wants_keyboard_input() {
+        if self.dialog.is_some() || self.tools.open() || self.asking() || crate::slowrename::editing(self) || ctx.wants_keyboard_input() {
             return;
         }
         let side = self.active;
@@ -2825,6 +2844,11 @@ impl App {
         }
     }
 
+    /// Lancée seulement pour enregistrer une image de la fenêtre.
+    pub fn is_capture(&self) -> bool {
+        self.shot.is_some()
+    }
+
     fn screenshot(&mut self, ctx: &egui::Context) {
         let Some(path) = self.shot.clone() else { return };
         self.frames += 1;
@@ -2942,6 +2966,12 @@ impl App {
         // La dernière zone dessinée est la plus précise (un dossier dans une liste).
         let target = at.and_then(|p| self.drop_zones.iter().rev().find(|(r, _)| r.contains(p)).map(|(_, d)| d.clone()));
         let target = target.unwrap_or_else(|| self.panes[self.active].tab().path.clone());
+        // Fichiers sortis d'une archive d'un autre programme (7-Zip) : c'est une extraction, il
+        // n'y a rien à déplacer ni à demander.
+        let extracted = std::env::temp_dir().join("openpane-drop");
+        if files.iter().all(|f| f.starts_with(&extracted)) && !fs::is_trash(&target) {
+            return self.transfer(&files, &target, false);
+        }
         self.drop_files(&files, &target, winclip::shift_down());
     }
 
@@ -3133,6 +3163,13 @@ impl eframe::App for App {
         }
         // Les zones sont celles de l'affichage précédent : c'est ce que l'on voyait.
         self.incoming_files(ctx);
+        // La réponse sur les mises à jour attend que les autres fenêtres soient fermées.
+        self.updates.poll();
+        if self.dialog.is_none() {
+            if let Some(answer) = self.updates.ready.take() {
+                self.dialog = Some(Dialog::Update(answer));
+            }
+        }
         self.drop_zones.clear();
         self.keyboard(ctx);
         if let Some(text) = self.tools.clipboard_text.take() {
@@ -3204,6 +3241,7 @@ impl eframe::App for App {
 
         self.drag_label(ctx);
         self.outgoing_files(ctx);
+        crate::slowrename::end_frame(self, ctx);
         dialogs::show(self, ctx);
         crate::tools::show(self, ctx);
         if let Some(job) = self.tools.queued.take() {

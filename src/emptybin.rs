@@ -4,6 +4,7 @@
 use crate::i18n::tr;
 use std::path::PathBuf;
 use std::sync::mpsc::{channel, Receiver};
+use std::sync::{Arc, Mutex};
 use std::time::{Duration, Instant};
 
 use eframe::egui;
@@ -13,9 +14,17 @@ use crate::theme;
 enum State {
     /// Nombre d'éléments dans la corbeille.
     Ask(usize),
-    Working(Receiver<Result<usize, String>>),
+    Working(Receiver<Result<usize, String>>, Arc<Mutex<Seen>>),
     Done(Instant, usize),
     Failed(String),
+}
+
+/// Où en est le vidage.
+#[derive(Default)]
+struct Seen {
+    done: u64,
+    total: u64,
+    name: String,
 }
 
 struct Window {
@@ -69,11 +78,24 @@ impl Window {
     fn start(&mut self, ctx: &egui::Context) {
         let (send, receive) = channel();
         let ctx = ctx.clone();
+        let seen = Arc::new(Mutex::new(Seen::default()));
+        let shared = seen.clone();
         std::thread::spawn(move || {
-            let _ = send.send(crate::recycle::empty());
+            let wake = ctx.clone();
+            let report: crate::recycle::Report = Box::new(move |step| {
+                if let Ok(mut seen) = shared.lock() {
+                    match step {
+                        crate::recycle::Step::Item { name, .. } => seen.name = name,
+                        crate::recycle::Step::Work { done, total } => (seen.done, seen.total) = (done, total),
+                    }
+                }
+                wake.request_repaint_after(Duration::from_millis(50));
+                true
+            });
+            let _ = send.send(crate::recycle::empty_reporting(report));
             ctx.request_repaint();
         });
-        self.state = State::Working(receive);
+        self.state = State::Working(receive, seen);
     }
 
     /// Mode capture : enregistre l'image de la fenêtre puis quitte, sans rien supprimer.
@@ -104,7 +126,7 @@ impl Window {
 
 impl eframe::App for Window {
     fn update(&mut self, ctx: &egui::Context, _: &mut eframe::Frame) {
-        if let State::Working(receive) = &self.state {
+        if let State::Working(receive, _) = &self.state {
             // On ne ferme pas au milieu d'une suppression.
             if ctx.input(|i| i.viewport().close_requested()) {
                 ctx.send_viewport_cmd(egui::ViewportCommand::CancelClose);
@@ -135,18 +157,13 @@ impl eframe::App for Window {
                     start = ok;
                     close |= cancel;
                 }
-                State::Working(_) => {
+                State::Working(_, seen) => {
                     ui.heading(tr("Vidage de la corbeille…"));
                     ui.add_space(14.0);
-                    // Windows ne dit pas où il en est : barre animée, sans pourcentage.
-                    let (rect, _) = ui.allocate_exact_size(egui::vec2(ui.available_width(), 10.0), egui::Sense::hover());
-                    let t = (ui.input(|i| i.time) * 0.8).fract() as f32;
-                    let width = rect.width() * 0.3;
-                    let left = rect.left() - width + (rect.width() + width) * t;
-                    ui.painter().rect_filled(rect, 5.0, ui.visuals().extreme_bg_color);
-                    let moving = egui::Rect::from_min_size(egui::pos2(left, rect.top()), egui::vec2(width, rect.height()));
-                    ui.painter().rect_filled(moving.intersect(rect), 5.0, theme::accent());
-                    ctx.request_repaint();
+                    let (done, total, name) = seen.lock().map(|s| (s.done, s.total, s.name.clone())).unwrap_or_default();
+                    let part = if total > 0 { (done as f64 / total as f64).clamp(0.0, 1.0) as f32 } else { 0.0 };
+                    ui.add(egui::ProgressBar::new(part).show_percentage());
+                    ui.add(egui::Label::new(name).truncate());
                 }
                 State::Done(at, n) => {
                     ui.heading(tr("Corbeille vidée"));
@@ -164,7 +181,7 @@ impl eframe::App for Window {
             }
         });
 
-        let working = matches!(self.state, State::Working(_));
+        let working = matches!(self.state, State::Working(..));
         if start {
             self.start(ctx);
         } else if close || (!working && ctx.input(|i| i.key_pressed(egui::Key::Escape))) {

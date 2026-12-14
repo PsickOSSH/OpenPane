@@ -113,7 +113,14 @@ pub fn panel(app: &mut App, ctx: &egui::Context) {
             }
             let seconds = job.started.elapsed().as_secs_f64().max(0.5);
             let speed = (state.done as f64 / seconds) as u64;
-            if state.total > 0 && state.items {
+            if state.work {
+                let mut text = tf!("{} élément(s) traité(s)", state.handled);
+                if state.done > 0 && state.done < state.total && !paused {
+                    let left = (seconds * (state.total - state.done) as f64 / state.done as f64) as u64;
+                    text.push_str(&tf!(" — reste {} min {:02} s", left / 60, left % 60));
+                }
+                ui.label(text);
+            } else if state.total > 0 && state.items {
                 ui.label(tf!("{} sur {} élément(s)", state.done, state.total));
             } else if state.total > 0 {
                 let mut text = tf!("{} sur {}", format_size(state.done), format_size(state.total));

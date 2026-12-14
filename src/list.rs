@@ -454,15 +454,23 @@ fn draw_details(app: &mut App, ui: &mut Ui, body: Rect, side: usize) {
 }
 
 /// `handle` : l'icône et le nom, d'où un glisser emporte le fichier.
-fn item_events(app: &mut App, ui: &mut Ui, resp: &egui::Response, side: usize, i: usize, e: &Entry, handle: Rect) {
+/// `name_at` : la place du nom, pour le renommer sur place.
+#[allow(clippy::too_many_arguments)]
+fn item_events(app: &mut App, ui: &mut Ui, resp: &egui::Response, side: usize, i: usize, e: &Entry, handle: Rect, name_at: Rect) {
     app.handles.push(handle.intersect(ui.clip_rect()));
     let (ctrl, shift) = ui.input(|i| (i.modifiers.command, i.modifiers.shift));
     if resp.clicked() {
+        let tab = app.panes[side].tab();
+        let alone = !ctrl && !shift && app.active == side && tab.selected.len() == 1 && tab.selected.contains(&e.path);
+        let on_name = resp.interact_pointer_pos().is_some_and(|p| handle.contains(p));
+        crate::slowrename::clicked(app, ui, e, alone, on_name);
         app.panes[side].tab_mut().click(i, ctrl, shift);
     }
     if resp.double_clicked() {
+        crate::slowrename::cancel(app);
         app.open(side, e);
     }
+    crate::slowrename::row(app, ui, side, e, name_at);
     if e.is_dir && !vfs::is_virtual_item(&e.path) {
         app.drop_zones.push((resp.rect.intersect(ui.clip_rect()), e.path.clone()));
     }
@@ -661,7 +669,8 @@ fn draw_row(app: &mut App, ui: &mut Ui, side: usize, i: usize, c: &Cols) {
     }
     let end = (r.left() + indent + 43.0 * z + text_width(ui, &name)).min(name_cell.right());
     let handle = Rect::from_min_max(pos2(r.left() + indent, r.top()), pos2(end, r.bottom()));
-    item_events(app, ui, &resp, side, i, &entry, handle);
+    let name_at = Rect::from_min_max(pos2(r.left() + indent + 35.0 * z, r.top()), pos2(name_cell.right(), r.bottom()));
+    item_events(app, ui, &resp, side, i, &entry, handle, name_at);
 }
 
 /// Place libre d'un disque, relue au plus toutes les 5 secondes.
@@ -784,7 +793,12 @@ fn draw_grid(app: &mut App, ui: &mut Ui, body: Rect, side: usize, cell: egui::Ve
                         let end = (r.left() + 30.0 * z + text_width(ui, &e.name)).min(r.right());
                         Rect::from_min_max(r.min, pos2(end, r.bottom()))
                     };
-                    item_events(app, ui, &resp, side, i, &e, handle);
+                    let name_at = if thumbs {
+                        Rect::from_min_max(pos2(r.left() + 2.0, r.bottom() - 24.0 * z), pos2(r.right() - 2.0, r.bottom()))
+                    } else {
+                        Rect::from_min_max(pos2(r.left() + 22.0 * z, r.top()), r.max)
+                    };
+                    item_events(app, ui, &resp, side, i, &e, handle, name_at);
                 }
             });
         }

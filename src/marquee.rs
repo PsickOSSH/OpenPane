@@ -244,6 +244,45 @@ mod tests {
         std::fs::remove_dir_all(root).unwrap();
     }
 
+    /// Deux clics lents sur un nom ouvrent la saisie ; taper puis Entrée renomme.
+    #[test]
+    fn a_second_slow_click_renames_in_place() {
+        let root = crate::archive::temp_dir("renommeclic").unwrap();
+        std::fs::write(root.join("a.txt"), "x").unwrap();
+        let mut app = App::new(Some(root.join("inutile.png")), Some(root.clone()));
+        app.options.show_hidden = false;
+        app.panes[0].tabs.truncate(1);
+        app.panes[0].active = 0;
+        app.active = 0;
+        let mut w = Window { ctx: egui::Context::default(), app, time: 0.0 };
+        w.app.panes[0].tab_mut().view = ViewMode::Details;
+        w.frame(Vec::new());
+        w.frame(Vec::new());
+        let at = pos2(55.0, 26.0 + 1.0 + 23.0 + 9.5);
+        let click = |w: &mut Window| {
+            w.button(at, true);
+            w.button(at, false);
+            for _ in 0..10 {
+                w.frame(Vec::new());
+            }
+        };
+        click(&mut w);
+        assert!(!crate::slowrename::editing(&w.app), "un seul clic ne fait que sélectionner");
+        click(&mut w);
+        assert!(crate::slowrename::editing(&w.app), "le second clic ouvre la saisie");
+        w.frame(vec![egui::Event::Text("b".into())]);
+        w.frame(vec![egui::Event::Key {
+            key: egui::Key::Enter,
+            physical_key: None,
+            pressed: true,
+            repeat: false,
+            modifiers: Default::default(),
+        }]);
+        w.frame(Vec::new());
+        assert!(root.join("b.txt").is_file() && !root.join("a.txt").exists(), "renommé, extension gardée");
+        std::fs::remove_dir_all(root).unwrap();
+    }
+
     /// Joue de vrais événements de souris sur un panneau.
     #[test]
     fn drag_rectangle_selects_and_names_still_move_files() {
