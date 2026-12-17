@@ -419,7 +419,7 @@ fn browse(ui: &mut Ui, salt: &str, value: &mut String, mode: Mode, save_ext: Opt
                 });
                 ui.separator();
                 ui.vertical(|ui| {
-                    ui.add(egui::TextEdit::singleline(&mut state.filter).hint_text(tr("Filtrer les noms…")).desired_width(f32::INFINITY));
+                    ui.add(egui::TextEdit::singleline(&mut state.filter).hint_text(crate::theme::example(tr("Filtrer les noms…"))).desired_width(f32::INFINITY));
                     ui.add_space(4.0);
                     egui::ScrollArea::vertical().id_salt("picker-list").max_height(size.y - 30.0).auto_shrink([false, false]).show(ui, |ui| {
                         ui.spacing_mut().item_spacing.y = 1.0;
@@ -493,7 +493,7 @@ fn browse(ui: &mut Ui, salt: &str, value: &mut String, mode: Mode, save_ext: Opt
                 // Nouveau dossier : seulement sur le disque.
                 let on_disk = !is_list(&state.dir) && state.dir.is_dir();
                 if let Some(mut name) = state.new_folder.clone() {
-                    ui.add(egui::TextEdit::singleline(&mut name).hint_text(tr("Nom du dossier")).desired_width(180.0));
+                    ui.add(egui::TextEdit::singleline(&mut name).hint_text(crate::theme::example(tr("Nom du dossier"))).desired_width(180.0));
                     if ui.add_enabled(crate::rules::validate_name(&name).is_ok(), egui::Button::new(tr("Créer"))).clicked() {
                         let path = state.dir.join(&name);
                         match std::fs::create_dir(&path) {

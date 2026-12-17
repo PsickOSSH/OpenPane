@@ -508,14 +508,14 @@ pub fn metadata(app: &mut App, ui: &mut Ui) {
                             edit.values[i] = if stars == 0 { String::new() } else { stars.to_string() };
                         }
                         winmeta::Kind::Number => {
-                            ui.add(egui::TextEdit::singleline(&mut edit.values[i]).hint_text(hint).desired_width(width));
+                            ui.add(egui::TextEdit::singleline(&mut edit.values[i]).hint_text(crate::theme::example(hint)).desired_width(width));
                             edit.values[i].retain(|c| c.is_ascii_digit());
                         }
                         winmeta::Kind::List => {
-                            ui.add(egui::TextEdit::singleline(&mut edit.values[i]).hint_text(if several_values { tr("valeurs multiples") } else { tr("séparés par ;") }).desired_width(width));
+                            ui.add(egui::TextEdit::singleline(&mut edit.values[i]).hint_text(crate::theme::example(if several_values { tr("valeurs multiples") } else { tr("séparés par ;") })).desired_width(width));
                         }
                         winmeta::Kind::Text => {
-                            ui.add(egui::TextEdit::singleline(&mut edit.values[i]).hint_text(hint).desired_width(width));
+                            ui.add(egui::TextEdit::singleline(&mut edit.values[i]).hint_text(crate::theme::example(hint)).desired_width(width));
                         }
                     }
                 });
@@ -545,7 +545,7 @@ pub fn metadata(app: &mut App, ui: &mut Ui) {
                         ui.horizontal(|ui| {
                             label_cell(ui, label);
                             let width = (ui.available_width() - 6.0).max(20.0);
-                            ui.add(egui::TextEdit::singleline(value).hint_text(tr("JJ/MM/AAAA HH:MM:SS")).desired_width(width));
+                            ui.add(egui::TextEdit::singleline(value).hint_text(crate::theme::example(tr("JJ/MM/AAAA HH:MM:SS"))).desired_width(width));
                         });
                     }
                 });

@@ -212,7 +212,7 @@ pub fn show(app: &mut App, ui: &mut Ui, extra: &mut Extra) -> bool {
                 ui.end_row();
                 ui.label(tr("Dossier de sortie"));
                 ui.horizontal(|ui| {
-                    ui.add(egui::TextEdit::singleline(destination).hint_text(tr("dossier de l'image")).desired_width(300.0));
+                    ui.add(egui::TextEdit::singleline(destination).hint_text(crate::theme::example(tr("dossier de l'image"))).desired_width(300.0));
                         crate::picker::browse_server_or_disk(ui, "convert", destination, None);
                 });
                 ui.end_row();
@@ -540,7 +540,7 @@ pub fn show(app: &mut App, ui: &mut Ui, extra: &mut Extra) -> bool {
                 for (i, (id, label)) in crate::fs::OPENER_KINDS.iter().enumerate() {
                     ui.label(tr(label));
                     ui.horizontal(|ui| {
-                        ui.add(egui::TextEdit::singleline(&mut values[i]).hint_text(tr("programme de Windows")).desired_width(300.0));
+                        ui.add(egui::TextEdit::singleline(&mut values[i]).hint_text(crate::theme::example(tr("programme de Windows"))).desired_width(300.0));
                         crate::picker::browse_program(ui, &format!("opener-{id}"), &mut values[i]);
                         if ui.button(tr("Par défaut")).clicked() {
                             values[i].clear();

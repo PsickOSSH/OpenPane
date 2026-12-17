@@ -143,16 +143,16 @@ impl Editor {
         ui.separator();
         egui::Grid::new("new-button").num_columns(2).spacing([10.0, 6.0]).show(ui, |ui| {
             ui.label(tr("Nom du bouton"));
-            ui.add(egui::TextEdit::singleline(&mut self.name).hint_text(tr("Ouvrir dans le bloc-notes")).desired_width(340.0));
+            ui.add(egui::TextEdit::singleline(&mut self.name).hint_text(crate::theme::example(tr("Ouvrir dans le bloc-notes"))).desired_width(340.0));
             ui.end_row();
             ui.label(tr("Programme"));
             ui.horizontal(|ui| {
-                ui.add(egui::TextEdit::singleline(&mut self.program).hint_text("C:\\Windows\\notepad.exe").desired_width(340.0));
+                ui.add(egui::TextEdit::singleline(&mut self.program).hint_text(crate::theme::example("C:\\Windows\\notepad.exe")).desired_width(340.0));
                 crate::picker::browse_program(ui, "custom-button", &mut self.program);
             });
             ui.end_row();
             ui.label(tr("Paramètres (facultatif)"));
-            ui.add(egui::TextEdit::singleline(&mut self.arguments).hint_text("{fichier}").desired_width(340.0));
+            ui.add(egui::TextEdit::singleline(&mut self.arguments).hint_text(crate::theme::example("{fichier}")).desired_width(340.0));
             ui.end_row();
         });
         ui.label(RichText::new(tr("{fichier} : le fichier sélectionné · {fichiers} : tous · {dossier} : le dossier affiché. Vide : les fichiers sélectionnés.")).color(theme::dim()));

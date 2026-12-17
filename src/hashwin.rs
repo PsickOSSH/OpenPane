@@ -159,7 +159,7 @@ pub fn show(window: &mut HashWindow, ctx: &egui::Context, copy: &mut Option<Stri
             });
             ui.horizontal(|ui| {
                 ui.label(tr("Valeur attendue :"));
-                ui.add(egui::TextEdit::singleline(&mut window.expected).hint_text(tr("collez l'empreinte donnée par le site")).desired_width(480.0));
+                ui.add(egui::TextEdit::singleline(&mut window.expected).hint_text(crate::theme::example(tr("collez l'empreinte donnée par le site"))).desired_width(480.0));
             });
             ui.separator();
             egui::ScrollArea::vertical().auto_shrink([false, false]).show(ui, |ui| {

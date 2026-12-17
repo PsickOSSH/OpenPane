@@ -176,6 +176,8 @@ pub struct App {
     pub git_badges: bool,
     /// Chercher les mises à jour au démarrage.
     pub check_updates: bool,
+    /// Largeur de l'arborescence, gardée d'un lancement à l'autre.
+    tree_width: f32,
     pub updates: crate::update::Updates,
     /// Comparaison des deux panneaux : pour chacun, les noms présents de l'autre côté.
     pub compare: Option<[crate::compare::Names; 2]>,
@@ -215,6 +217,42 @@ pub struct App {
     menu: Option<(Receiver<Choice>, Vec<tree::Action>)>,
     /// Dossier et noms présents à l'ouverture du menu « vide », pour repérer un « Nouveau ».
     before_menu: Option<(PathBuf, HashSet<std::ffi::OsString>)>,
+}
+
+/// Hauteur de la barre Fichier / Édition / Outils / Paramètres.
+const MENU_BAR: f32 = 33.0;
+
+/// Un menu de cette barre. Trop haut pour la fenêtre, il défile : sans cela egui le remonterait
+/// par-dessus la barre.
+fn top_menu(ui: &mut Ui, title: &str, add: impl FnOnce(&mut Ui)) {
+    ui.menu_button(title, |ui| {
+        let room = (ui.ctx().screen_rect().height() - MENU_BAR - 24.0).max(80.0);
+        egui::ScrollArea::vertical().max_height(room).min_scrolled_height(room).show(ui, add);
+    });
+}
+
+/// Largeur de l'arborescence tant qu'on ne l'a pas changée.
+const TREE_WIDTH: f32 = 353.0;
+
+/// Largeurs permises à cette image : une seule juste après un double-clic sur sa bordure.
+fn tree_width_range(ctx: &egui::Context) -> std::ops::RangeInclusive<f32> {
+    if ctx.data_mut(|d| d.remove_temp::<bool>(egui::Id::new("tree-reset"))).is_some() {
+        TREE_WIDTH..=TREE_WIDTH
+    } else {
+        150.0..=600.0
+    }
+}
+
+/// Un double-clic sur la bordure de droite de l'arborescence lui rend sa largeur d'origine.
+fn watch_tree_edge(ctx: &egui::Context, panel: Rect) {
+    let hit = ctx.input(|i| {
+        i.pointer.button_double_clicked(egui::PointerButton::Primary)
+            && i.pointer.interact_pos().is_some_and(|p| (p.x - panel.right()).abs() <= 6.0 && panel.y_range().contains(p.y))
+    });
+    if hit {
+        ctx.data_mut(|d| d.insert_temp(egui::Id::new("tree-reset"), true));
+        ctx.request_repaint();
+    }
 }
 
 fn join_paths(files: &[PathBuf]) -> String {
@@ -269,6 +307,7 @@ impl App {
         let mut show_folder_sizes = false;
         let mut git_badges = false;
         let mut check_updates = true;
+        let mut tree_width = 353.0_f32;
         let mut folder_columns = crate::columns::FolderColumns::default();
         let mut remember_views = true;
         let mut color_rules = Vec::new();
@@ -287,6 +326,7 @@ impl App {
                     "folder_sizes" => show_folder_sizes = on,
                     "git_badges" => git_badges = on,
                     "updates" => check_updates = on,
+                    "tree_width" => tree_width = v.parse::<f32>().map_or(353.0, |w| w.clamp(150.0, 600.0)),
                     "foldercolumns" => folder_columns.load(v),
                     "split" => split = v.parse::<f32>().map_or(0.5, |s| s.clamp(0.05, 0.95)),
                     "folderview" => folder_views.load(v),
@@ -431,6 +471,7 @@ impl App {
             compare: None,
             git_badges,
             check_updates,
+            tree_width,
             updates: Default::default(),
             folder_columns,
             split,
@@ -508,6 +549,7 @@ impl App {
             },
         );
         text.push_str(&format!("lang={}\n", crate::i18n::choice()));
+        text.push_str(&format!("tree_width={:.0}\n", self.tree_width));
         for (side, pane) in self.panes.iter().enumerate() {
             // Les serveurs FTP ne sont pas rouverts : leur mot de passe n'est pas gardé.
             let kept: Vec<(usize, &crate::pane::Tab)> =
@@ -1703,7 +1745,7 @@ impl App {
             ui.spacing_mut().item_spacing.x = 4.0;
             // Menus sans cadre, comme une barre de menus ordinaire.
             ui.visuals_mut().widgets.inactive.weak_bg_fill = Color32::TRANSPARENT;
-            ui.menu_button(tr("Fichier"), |ui| {
+            top_menu(ui, tr("Fichier"), |ui| {
                 ui.set_min_width(240.0);
                 self.menu_item(ui, tr("Nouvel onglet"), tr("Ctrl+T"), Cmd::NewTab, side);
                 self.menu_item(ui, tr("Fermer l'onglet"), tr("Ctrl+W"), Cmd::CloseTab, side);
@@ -1717,7 +1759,7 @@ impl App {
                     ui.ctx().send_viewport_cmd(egui::ViewportCommand::Close);
                 }
             });
-            ui.menu_button(tr("Édition"), |ui| {
+            top_menu(ui, tr("Édition"), |ui| {
                 ui.set_min_width(300.0);
                 self.menu_item(ui, tr("Copier"), tr("Ctrl+C"), Cmd::ClipCopy, side);
                 self.menu_item(ui, tr("Couper"), tr("Ctrl+X"), Cmd::ClipCut, side);
@@ -1738,7 +1780,7 @@ impl App {
                 self.menu_item(ui, tr("Sélectionner : absents en face"), "", Cmd::SelectNotInOther, side);
                 self.menu_item(ui, tr("Sélectionner les dossiers vides"), "", Cmd::SelectEmptyFolders, side);
             });
-            ui.menu_button(tr("Outils"), |ui| {
+            top_menu(ui, tr("Outils"), |ui| {
                 ui.set_min_width(260.0);
                 if ui.button(tr("Scripts et extensions…")).clicked() {
                     self.scripts = crate::scripts::list();
@@ -1770,7 +1812,7 @@ impl App {
                     self.menu_item(ui, tr("Relancer en administrateur"), "", Cmd::Admin, side);
                 }
             });
-            ui.menu_button(tr("Paramètres"), |ui| {
+            top_menu(ui, tr("Paramètres"), |ui| {
                 ui.set_min_width(280.0);
                 let mut hidden = self.options.show_hidden;
                 if ui.checkbox(&mut hidden, tr("Afficher les éléments cachés")).changed() {
@@ -1989,7 +2031,7 @@ impl App {
                 let hint = tf!("Rechercher dans {}", vfs::display(&self.panes[side].tab().path));
                 let field = ui.add_sized(
                     vec2(272.0, 22.0),
-                    egui::TextEdit::singleline(&mut self.search).hint_text(egui::RichText::new(hint).italics()),
+                    egui::TextEdit::singleline(&mut self.search).hint_text(egui::RichText::new(hint).italics().color(crate::theme::dim())),
                 );
                 if field.lost_focus() && ui.input(|i| i.key_pressed(Key::Enter)) && !self.search.is_empty() {
                     self.run(Cmd::Find, side);
@@ -3208,9 +3250,9 @@ impl eframe::App for App {
         }
         crate::jobs::panel(self, ctx);
         if self.show_tree {
-            egui::SidePanel::left("tree")
-                .default_width(353.0)
-                .width_range(150.0..=600.0)
+            let panel = egui::SidePanel::left("tree")
+                .default_width(self.tree_width)
+                .width_range(tree_width_range(ctx))
                 .frame(egui::Frame::new().fill(theme::chrome()))
                 .show(ctx, |ui| {
                     let (head, title) = ui.allocate_exact_size(vec2(ui.available_width(), 23.0), Sense::click());
@@ -3233,6 +3275,10 @@ impl eframe::App for App {
                     }
                     tree::draw(self, ui);
                 });
+            self.tree_width = panel.response.rect.width().round();
+            if self.dialog.is_none() {
+                watch_tree_edge(ctx, panel.response.rect);
+            }
         }
         self.panels.drawn = false;
         self.side_panels(ctx);
@@ -3265,6 +3311,86 @@ impl eframe::App for App {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_tall_menu_opens_below_the_bar() {
+        let ctx = egui::Context::default();
+        let mut time = 0.0;
+        let mut frame = |events: Vec<egui::Event>| {
+            time += 0.5;
+            let input = egui::RawInput {
+                screen_rect: Some(Rect::from_min_size(egui::Pos2::ZERO, vec2(900.0, 480.0))),
+                time: Some(time),
+                events,
+                ..Default::default()
+            };
+            let mut content = None;
+            let _ = ctx.run(input, |ctx| {
+                egui::TopBottomPanel::top("menu").exact_height(MENU_BAR).frame(egui::Frame::new()).show(ctx, |ui| {
+                    ui.horizontal_centered(|ui| {
+                        top_menu(ui, "Menu", |ui| {
+                            content = Some(ui.clip_rect());
+                            for i in 0..60 {
+                                let _ = ui.button(format!("Ligne {i}"));
+                            }
+                        });
+                    });
+                });
+            });
+            content
+        };
+        frame(Vec::new());
+        let at = pos2(20.0, MENU_BAR / 2.0);
+        let button = |pressed| egui::Event::PointerButton { pos: at, button: egui::PointerButton::Primary, pressed, modifiers: Default::default() };
+        frame(vec![egui::Event::PointerMoved(at)]);
+        frame(vec![button(true)]);
+        frame(vec![button(false)]);
+        for _ in 0..4 {
+            frame(Vec::new());
+        }
+        let shown = frame(Vec::new()).expect("le menu est ouvert");
+        assert!(shown.top() >= 20.0, "le menu commence sous les titres : {shown:?}");
+        assert!(shown.bottom() <= 480.0, "et tient dans la fenêtre : {shown:?}");
+    }
+
+    #[test]
+    fn double_click_on_the_tree_edge_restores_its_width() {
+        let ctx = egui::Context::default();
+        let mut time = 0.0;
+        let mut frame = |events: Vec<egui::Event>| {
+            time += 0.05;
+            let input = egui::RawInput {
+                screen_rect: Some(Rect::from_min_size(egui::Pos2::ZERO, vec2(1400.0, 800.0))),
+                time: Some(time),
+                events,
+                ..Default::default()
+            };
+            let mut width = 0.0;
+            let _ = ctx.run(input, |ctx| {
+                let panel = egui::SidePanel::left("tree")
+                    .default_width(500.0)
+                    .width_range(tree_width_range(ctx))
+                    .frame(egui::Frame::new())
+                    .show(ctx, |ui| {
+                        ui.allocate_space(ui.available_size());
+                    });
+                width = panel.response.rect.width().round();
+                watch_tree_edge(ctx, panel.response.rect);
+            });
+            width
+        };
+        frame(Vec::new());
+        assert_eq!(frame(Vec::new()), 500.0);
+        let at = pos2(500.0, 400.0);
+        let button = |pressed| egui::Event::PointerButton { pos: at, button: egui::PointerButton::Primary, pressed, modifiers: Default::default() };
+        frame(vec![egui::Event::PointerMoved(at)]);
+        for _ in 0..2 {
+            frame(vec![button(true)]);
+            frame(vec![button(false)]);
+        }
+        frame(Vec::new());
+        assert_eq!(frame(Vec::new()), TREE_WIDTH);
+    }
 
     fn frame(ctx: &egui::Context, app: &mut App, draw: impl FnOnce(&mut App, &egui::Context)) {
         let input = egui::RawInput {

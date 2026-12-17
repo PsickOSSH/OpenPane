@@ -515,6 +515,12 @@ pub fn tool_button_state(ui: &mut Ui, kind: Icon, label: &str, enabled: bool, on
     resp
 }
 
+/// Texte d'exemple d'un champ vide. La couleur est donnée ici : celle du thème, imposée à tous
+/// les textes, le ferait passer pour une vraie saisie.
+pub fn example(text: impl Into<String>) -> egui::RichText {
+    egui::RichText::new(text).color(dim())
+}
+
 fn visuals(light: bool) -> egui::Visuals {
     // Les couleurs sont lues selon le drapeau : on le positionne le temps de les relever.
     let before = is_light();

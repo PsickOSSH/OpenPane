@@ -307,7 +307,7 @@ fn find_window(app: &mut App, ctx: &egui::Context) {
         ui.label(tf!("Dans : {}", f.spec.root.display()));
         egui::Grid::new("find").num_columns(2).show(ui, |ui| {
             ui.label(tr("Nom"));
-            let a = ui.add(egui::TextEdit::singleline(&mut f.spec.name).hint_text(tr("*.txt, rapport, jpg png…")).desired_width(360.0));
+            let a = ui.add(egui::TextEdit::singleline(&mut f.spec.name).hint_text(crate::theme::example(tr("*.txt, rapport, jpg png…"))).desired_width(360.0));
             ui.end_row();
             ui.label(tr("Contenant le texte"));
             let b = ui.add(egui::TextEdit::singleline(&mut f.spec.containing).desired_width(360.0));

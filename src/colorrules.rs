@@ -131,8 +131,16 @@ impl Editor {
         ui.label(RichText::new(tr("Le nom prend la couleur de la première règle qui correspond.")).color(theme::dim()));
         ui.add_space(6.0);
         let mut remove = None;
+        let mut swap = None;
+        let count = app.color_rules.len();
         for (i, rule) in app.color_rules.iter().enumerate() {
             ui.horizontal(|ui| {
+                if theme::icon_button(ui, theme::Icon::Up, i > 0, false, tr("Monter")).clicked() {
+                    swap = Some((i, i - 1));
+                }
+                if theme::icon_button(ui, theme::Icon::Down, i + 1 < count, false, tr("Descendre")).clicked() {
+                    swap = Some((i, i + 1));
+                }
                 if ui.button(tr("Retirer")).clicked() {
                     remove = Some(i);
                 }
@@ -151,7 +159,7 @@ impl Editor {
                     }
                 }
             });
-            ui.add(egui::TextEdit::singleline(&mut self.value).hint_text(info(self.kind).3).desired_width(160.0));
+            ui.add(egui::TextEdit::singleline(&mut self.value).hint_text(crate::theme::example(info(self.kind).3)).desired_width(160.0));
         });
         ui.horizontal(|ui| {
             for (i, (name, ..)) in COLORS.iter().enumerate() {
@@ -162,6 +170,10 @@ impl Editor {
         if ui.add_enabled(valid(self.kind, &self.value), egui::Button::new(tr("Ajouter la règle"))).clicked() {
             app.color_rules.push(Rule { kind: self.kind, value: self.value.trim().to_string(), color: self.color });
             self.value.clear();
+            app.save_config();
+        }
+        if let Some((a, b)) = swap {
+            app.color_rules.swap(a, b);
             app.save_config();
         }
         if let Some(i) = remove {
